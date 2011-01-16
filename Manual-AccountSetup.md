@@ -33,8 +33,7 @@ The following chapters describe the steps necessary to set up an account using t
 
 The following two images show all the IMAP related settings. Later we describe them in detail.
 
-[[/screenshots/smaller/account_setup_step3_imap_incoming_server_1.png|float|align=left]]
-[[/screenshots/smaller/account_setup_step3_imap_incoming_server_2.png]]
+[[/screenshots/smaller/account_setup_step3_imap_incoming_server_1.png|float|align=left]][[/screenshots/smaller/account_setup_step3_imap_incoming_server_2.png]]
 
 **Username**: This is the username that's needed to authenticate to the IMAP server. The field is initialized with the user part of your email address. But often the username you have to use is equal to your email address.
 
