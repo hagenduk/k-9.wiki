@@ -2,7 +2,7 @@
 
 When starting K-9 Mail for the first time you are greeted with a welcome screen. Click "Next" to start the account creation wizard.
 
-[[/screenshots/smaller/welcome_screen.png]]
+[[/screenshots/smaller/welcome_screen.png|/screenshots/smaller/welcome_screen.png]]
 
 If you already set up K-9 Mail and want to create another account, press the menu button and select "Add account"
 
