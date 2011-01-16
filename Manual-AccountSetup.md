@@ -42,7 +42,7 @@ The following two images show all the IMAP related settings. Later we describe t
 
 **IMAP server**: This is the hostname or IP address of your IMAP server.
 
-**Security type**: This is the method of encryption that should be used when connecting to your IMAP server. Available options are:
+**Security type**: This specifies the cryptographic protocol that should be used when connecting to your IMAP server. Available options are:
 
 * None: This doesn't use any transport security at all.
 * SSL (if available): SSL/TLS is used but the certificate isn't checked.
@@ -79,21 +79,79 @@ Continue with the chapter *Configuring the outgoing server*.
 
 ## Configuring the outgoing server
 
+To be able to send mail K-9 Mail needs to know the settings to your provider's SMTP server. In this step of the account creation process you have to provide those details. Below is an explanation of the different settings.
+
 [[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_1.png|float|align-left]]
 [[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_2.png]]
 
-[[/screenshots/smaller/account_setup_step4.5_smtp_checking_outgoing_server_settings.png]]
+**SMTP server**: This is the hostname or IP address of your SMTP server.
 
-...
+**Security type**: This specifies the cryptographic protocol that should be used when connecting to your SMTP server. Available options are:
+
+* None: This doesn't use any transport security at all.
+* SSL (if available): SSL/TLS is used but the certificate isn't checked.
+* **SSL (always)**: SSL/TLS is used and it's checked if the certificate is valid.
+* TLS (if available): The STARTTLS method is used if available; the certificate isn't checked. If STARTTLS is not available, no encryption is used at all.
+* **TLS (always)**: The STARTTLS method is used and the certificate is checked for validity.
+
+**Port**: The port number your provider's SMTP is listening on. If the default setting doesn't work for you, try using *587*.
+
+**Require sign-in**: Tells K-9 Mail whether or not to authenticate to the server. In almost all cases this needs to remain checked.
+
+**Authentication type**: This specifies which authentication method to use. Available options are:
+
+* **PLAIN**: This is the default method. You shouldn't need to change this.
+* **CRAM_MD5**: Use this if your server doesn't support transport security but supports the CRAM_MD5 authentication method.
+
+**Username**: The username that's needed to authenticate to the SMTP server. This is usually equal to the username of the incoming server.
+
+**Password**: The password that's needed to authenticate to the SMTP server. This is usually equal to the username of the incoming server.
+
+To complete the outgoing server configuration click "Next". And again, K-9 Mail tries to connect to the server to verify the settings you just entered.
+
+[[/screenshots/smaller/account_setup_step4.5_smtp_checking_outgoing_server_settings.png]]
 
 ## Account options
 
+After successfully setting up the incoming and outgoing servers, you can now configure some basic settings on how often K-9 Mail checks for new messages, if you want to be notified of new mail, etc.
+
 [[/screenshots/smaller/account_setup_step5_account_options.png]]
 
-...
+**Folder poll frequency**: Here you specify in what interval K-9 Mail should check the incoming server to see if there are new messages. Available options are:
+
+* Never
+* Every minute
+* Every 5 minutes
+* Every 10 minutes
+* Every 15 minutes
+* Every 30 minutes
+* Every hour
+* Every 2 hours
+* Every 3 hours
+* Every 6 hours
+* Every 12 hours
+* Every 24 hours
+
+**Enable push mail for this account**: This option is only available for IMAP accounts. When it is enabled a long-living connection to the IMAP server is established so K-9 Mail can be notified by the server when a new message arrived.
+
+**Number of messages to display**: ...
+
+* 25 messages
+* 50 messages
+* 100 messages
+* 250 messages
+* 500 messages
+* 1000 messages
+* all messages
+
+**Notify me when mail arrives**: ...
+
+**Notify me while mail is being checked**: ...
 
 ## Last step
 
 [[/screenshots/smaller/account_setup_step6_account_name.png]]
 
-...
+**Give this account a name** (optional): ...
+
+**Type your name**: ...
