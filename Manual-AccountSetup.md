@@ -33,7 +33,8 @@ The following chapters describe the steps necessary to set up an account using t
 
 The following two images show all the IMAP related settings. Later we describe them in detail.
 
-[[/screenshots/smaller/account_setup_step3_imap_incoming_server_1.png|float|align=left]][[/screenshots/smaller/account_setup_step3_imap_incoming_server_2.png]]
+[[/screenshots/smaller/account_setup_step3_imap_incoming_server_1.png|float|align=left]]
+[[/screenshots/smaller/account_setup_step3_imap_incoming_server_2.png]]
 
 **Username**: This is the username that's needed to authenticate to the IMAP server. The field is initialized with the user part of your email address. But often the username you have to use is equal to your email address.
 
@@ -64,6 +65,8 @@ The following two images show all the IMAP related settings. Later we describe t
 
 After clicking "Next" K-9 Mail tries to connect to the server to verify the settings. This means you need to have a working network connection to continue the setup.
 
+[[/screenshots/smaller/account_setup_step3.5_imap_checking_incoming_server_settings.png]]
+
 Continue with the chapter *Configuring the outgoing server*.
 
 ### POP3
@@ -76,12 +79,21 @@ Continue with the chapter *Configuring the outgoing server*.
 
 ## Configuring the outgoing server
 
+[[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_1.png|float|align-left]]
+[[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_2.png]]
+
+[[/screenshots/smaller/account_setup_step4.5_smtp_checking_outgoing_server_settings.png]]
+
 ...
 
 ## Account options
 
+[[/screenshots/smaller/account_setup_step5_account_options.png]]
+
 ...
 
 ## Last step
+
+[[/screenshots/smaller/account_setup_step6_account_name.png]]
 
 ...
