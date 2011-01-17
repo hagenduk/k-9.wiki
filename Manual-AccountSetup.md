@@ -134,7 +134,7 @@ After successfully setting up the incoming and outgoing servers, you can now con
 
 **Enable push mail for this account**: This option is only available for IMAP accounts. When it is enabled a long-living connection to the IMAP server is established so K-9 Mail can be notified by the server when a new message arrived.
 
-**Number of messages to display**: ...
+**Number of messages to display**: This value determines how many messages are downloaded and displayed. Available options are:
 
 * 25 messages
 * 50 messages
@@ -144,14 +144,18 @@ After successfully setting up the incoming and outgoing servers, you can now con
 * 1000 messages
 * all messages
 
-**Notify me when mail arrives**: ...
+Higher values have some performance implications. Read the description of the setting *Local folder size* in chapter [[Account settings|Manual-AccountSettings]] for more information.
 
-**Notify me while mail is being checked**: ...
+**Notify me when mail arrives**: If this is checked you are notified when a new message was downloaded. Notification type (LED, vibration) and ringtone can be configured later. See *Notifications* in chapter [[Account settings|Manual-AccountSettings]].
+
+**Notify me while mail is being checked**: If this option is enabled K-9 Mail will inform the user when an account is being synchronized by displaying a message in the Android title bar.
 
 ## Last step
 
+To complete the account creation you have to fill out the following two fields:
+
 [[/screenshots/smaller/account_setup_step6_account_name.png]]
 
-**Give this account a name** (optional): ...
+**Give this account a name** (optional): This is the name of the account that will be displayed in the account list. If you leave this field empty the email address associated with this account will be used.
 
-**Type your name**: ...
+**Type your name**: This will be used as your name for messages sent using this account.
