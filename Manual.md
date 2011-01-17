@@ -6,7 +6,7 @@ Table of contents:
   * Features
   * Contributors
 * Installing K-9 Mail
-* Setting up an email account
+* [[Setting up an email account|Manual-AccountSetup]]
   * IMAP
   * POP3
   * WebDAV (Exchange)
