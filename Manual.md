@@ -26,7 +26,7 @@ Table of contents:
 * Community
   * Mailing list
   * IRC
-* How to report a bug
+* Debugging
   * Recording a debug log
   * Getting the message source
   * Reporting a bug
