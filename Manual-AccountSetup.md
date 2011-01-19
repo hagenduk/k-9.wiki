@@ -16,7 +16,7 @@ The buttons "Manual setup" and "Next" become only activated after a correctly fo
 
 [[/screenshots/smaller/account_setup_step1_filled_in.png|align=left]]
 
-If you choose "Next" and the domain part of your email address is known to K-9 Mail, the connection settings for the incoming and outgoing server are automatically set up for you. This is the case for some large email providers, e.g. Gmail, Hotmail, and Yahoo!
+If you choose "Next" and the domain part of your email address is known to K-9 Mail, the connection settings for the incoming and outgoing server are automatically set up for you. This is the case for some large email providers, e.g. Gmail, Yahoo!, and AOL
 
 ## Configuring the incoming server
 
