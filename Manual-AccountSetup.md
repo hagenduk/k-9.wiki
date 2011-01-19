@@ -2,19 +2,19 @@
 
 When starting K-9 Mail for the first time you are greeted with a welcome screen. Click "Next" to start the account creation wizard.
 
-[[/screenshots/smaller/welcome_screen.png]]
+[[/screenshots/smaller/welcome_screen.png|align=left]]
 
 If you already set up K-9 Mail and want to create another account, press the menu button and select "Add account"
 
-[[/screenshots/smaller/account_list_add_account.png]]
+[[/screenshots/smaller/account_list_add_account.png|align=left]]
 
 First you are asked for your email address and password.
 
-[[/screenshots/smaller/account_setup_step1_empty.png]]
+[[/screenshots/smaller/account_setup_step1_empty.png|align=left]]
 
 The buttons "Manual setup" and "Next" become only activated after a correctly formatted email address and a password have been typed in.
 
-[[/screenshots/smaller/account_setup_step1_filled_in.png]]
+[[/screenshots/smaller/account_setup_step1_filled_in.png|align=left]]
 
 If you choose "Next" and the domain part of your email address is known to K-9 Mail, the connection settings for the incoming and outgoing server are automatically set up for you. This is the case for some large email providers, e.g. Gmail, Hotmail, and Yahoo!
 
@@ -22,7 +22,7 @@ If you choose "Next" and the domain part of your email address is known to K-9 M
 
 If the domain is unknown to K-9 Mail or the "Manual setup" button is used, you have to manually enter your server settings. But first you are asked for the account type. Available options are POP3, IMAP, and WebDAV (supported by Exchange versions up to 2007).
 
-[[/screenshots/smaller/account_setup_step2_account_type_selection.png]]
+[[/screenshots/smaller/account_setup_step2_account_type_selection.png|align=left]]
 
 All of these are names of protocols to access your mailbox. If your email provider supports it, we strongly recommend you use IMAP. It is superior to the others and well supported by K-9 Mail.
 
@@ -34,7 +34,7 @@ The following chapters describe the steps necessary to set up an account using t
 The following two images show all the IMAP related settings. Later we describe them in detail.
 
 [[/screenshots/smaller/account_setup_step3_imap_incoming_server_1.png|float|align=left]]
-[[/screenshots/smaller/account_setup_step3_imap_incoming_server_2.png]]
+[[/screenshots/smaller/account_setup_step3_imap_incoming_server_2.png|align=left]]
 
 **Username**: This is the username that's needed to authenticate to the IMAP server. The field is initialized with the user part of your email address. But often the username you have to use is equal to your email address.
 
@@ -65,7 +65,7 @@ The following two images show all the IMAP related settings. Later we describe t
 
 After clicking "Next" K-9 Mail tries to connect to the server to verify the settings. This means you need to have a working network connection to continue the setup.
 
-[[/screenshots/smaller/account_setup_step3.5_imap_checking_incoming_server_settings.png]]
+[[/screenshots/smaller/account_setup_step3.5_imap_checking_incoming_server_settings.png|align=left]]
 
 Continue with the chapter *Configuring the outgoing server*.
 
@@ -82,7 +82,7 @@ Continue with the chapter *Configuring the outgoing server*.
 To be able to send mail K-9 Mail needs to know the settings to your provider's SMTP server. In this step of the account creation process you have to provide those details. Below is an explanation of the different settings.
 
 [[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_1.png|float|align-left]]
-[[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_2.png]]
+[[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_2.png|align=left]]
 
 **SMTP server**: This is the hostname or IP address of your SMTP server.
 
@@ -109,13 +109,13 @@ To be able to send mail K-9 Mail needs to know the settings to your provider's S
 
 To complete the outgoing server configuration click "Next". And again, K-9 Mail tries to connect to the server to verify the settings you just entered.
 
-[[/screenshots/smaller/account_setup_step4.5_smtp_checking_outgoing_server_settings.png]]
+[[/screenshots/smaller/account_setup_step4.5_smtp_checking_outgoing_server_settings.png|align=left]]
 
 ## Account options
 
 After successfully setting up the incoming and outgoing servers, you can now configure some basic settings on how often K-9 Mail checks for new messages, if you want to be notified of new mail, etc.
 
-[[/screenshots/smaller/account_setup_step5_account_options.png]]
+[[/screenshots/smaller/account_setup_step5_account_options.png|align=left]]
 
 **Folder poll frequency**: Here you specify in what interval K-9 Mail should check the incoming server to see if there are new messages. Available options are:
 
@@ -154,7 +154,7 @@ Higher values have some performance implications. Read the description of the se
 
 To complete the account creation you have to fill out the following two fields:
 
-[[/screenshots/smaller/account_setup_step6_account_name.png]]
+[[/screenshots/smaller/account_setup_step6_account_name.png|align=left]]
 
 **Give this account a name** (optional): This is the name of the account that will be displayed in the account list. If you leave this field empty the email address associated with this account will be used.
 
