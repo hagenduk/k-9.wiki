@@ -1,3 +1,5 @@
+# K-9 Mail Community
+
 ## Mailing List
 
 A mailing list for discussion about K-9 Mail has been set up using Google Groups. Here you can ask questions, keep up to date with changes to the software, and provide feedback that can help shape future development. The group is open to all K-9 Mail users, and developers also participate.
