@@ -6,7 +6,7 @@ Table of contents:
   * Features
   * Contributors
 * Installing K-9 Mail
-* [[Setting up an email account|Manual-AccountSetup]]
+* [Setting up an email account](Manual-AccountSetup)
   * IMAP
   * POP3
   * WebDAV (Exchange)
@@ -19,11 +19,11 @@ Table of contents:
 * Working with folder classes
 * Composing messages
 * Integration with Android
-* [[Settings|Manual-Settings]]
-  * [[Global settings|Manual-GlobalSettings]]
-  * [[Account settings|Manual-AccountSettings]]
-  * [[Folder settings|Manual-FolderSettings]]
-* [[Community|Manual-Community]]
+* [Settings](Manual-Settings)
+  * [Global settings](Manual-GlobalSettings)
+  * [Account settings](Manual-AccountSettings)
+  * [Folder settings](Manual-FolderSettings)
+* [Community](Manual-Community)
   * Mailing list
   * IRC
 * Debugging
