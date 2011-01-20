@@ -19,11 +19,11 @@ Table of contents:
 * Working with folder classes
 * Composing messages
 * Integration with Android
-* Settings
-  * Global settings
-  * Account settings
-  * Folder settings
-* Community
+* [[Settings|Manual-Settings]]
+  * [[Global settings|Manual-GlobalSettings]]
+  * [[Account settings|Manual-AccountSettings]]
+  * [[Folder settings|Manual-FolderSettings]]
+* [[Community|Manual-Community]]
   * Mailing list
   * IRC
 * Debugging
