@@ -1,6 +1,6 @@
 # K-9 Global Settings
 
-This part of the K-9 Manual is yet to be written. It will cover the various sections of the *Global Settings* panel.
+This part of the K-9 Manual is incomplete. It will cover the various sections of the *Global Settings* panel.
 
 ## Display
 The Display settings provide a lot of flexibility to control the global appearance of the app, as well as each of the main views, such as the account list, message lists and message display.
