@@ -38,3 +38,22 @@ This is a page intended for developers to sketch and discuss ideas for new featu
 # New setup wizard
 
 See [issue 2331](https://code.google.com/p/k9mail/issues/detail?id=2331)
+
+# S/MIME Support
+
+# PGP/Mime Support
+
+# Tablet UI
+
+# Content-based message filtering
+
+# Full MIME message storage
+
+# Exchange ActiveSync implementation
+
+# On-device security 
+
+* Password-locked accounts
+* Encrypted databases
+
+# Saved searches / "Virtual folders"
