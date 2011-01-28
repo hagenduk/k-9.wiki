@@ -57,3 +57,5 @@ See [issue 2331](https://code.google.com/p/k9mail/issues/detail?id=2331)
 * Encrypted databases
 
 # Saved searches / "Virtual folders"
+
+# Threading
