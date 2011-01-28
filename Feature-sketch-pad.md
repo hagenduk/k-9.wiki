@@ -39,6 +39,10 @@ This is a page intended for developers to sketch and discuss ideas for new featu
 
 See [issue 2331](https://code.google.com/p/k9mail/issues/detail?id=2331)
 
+# Full MIME message storage
+
+Needs a new database structure. Is a requirement for S/MIME and PGP/MIME.
+
 # S/MIME Support
 
 # PGP/Mime Support
@@ -47,12 +51,11 @@ See [issue 2331](https://code.google.com/p/k9mail/issues/detail?id=2331)
 
 # Content-based message filtering
 
-# Full MIME message storage
-
 # Exchange ActiveSync implementation
 
 # On-device security 
 
+* Application locked by master password
 * Password-locked accounts
 * Encrypted databases
 
