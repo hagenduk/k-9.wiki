@@ -43,15 +43,31 @@ See [issue 2331](https://code.google.com/p/k9mail/issues/detail?id=2331)
 
 Needs a new database structure. Is a requirement for S/MIME and PGP/MIME.
 
+# PGP/MIME Support
+
+Hand proper MIME message to APG.
+
 # S/MIME Support
 
-# PGP/Mime Support
+Once PGP/MIME is working. APG will probably include support for S/MIME, too.
 
 # Tablet UI
 
+* With 2+ panes: drag and drop to move a message to another folder would be nice
+
 # Content-based message filtering
 
+Filter should be able trigger the following actions:
+
+* Move message
+* Suppress notification
+* Custom notification
+* Custom (chip?) color for a message
+* Set message flags
+
 # Exchange ActiveSync implementation
+
+Integrate AOSP code.
 
 # On-device security 
 
@@ -62,3 +78,10 @@ Needs a new database structure. Is a requirement for S/MIME and PGP/MIME.
 # Saved searches / "Virtual folders"
 
 # Threading
+
+# Import/export account settings
+
+# Support for proxy servers
+
+* This will enable users to e.g. use TOR ([Orbot](https://www.torproject.org/docs/android.html.en))
+* Extra warning if not using any transport encryption
