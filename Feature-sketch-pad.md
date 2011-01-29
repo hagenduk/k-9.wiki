@@ -34,6 +34,9 @@ This is a page intended for developers to sketch and discuss ideas for new featu
   * Show pending actions (button to cancel them)
   * Filter list by type
 
+**Related issues in the bug tracker:**
+
+* [#2904 - No (error) feedback when retrieving emails](https://code.google.com/p/k9mail/issues/detail?id=2904)
 
 # New setup wizard
 
