@@ -88,3 +88,9 @@ Integrate AOSP code.
 
 * This will enable users to e.g. use TOR ([Orbot](https://www.torproject.org/docs/android.html.en))
 * Extra warning if not using any transport encryption
+
+# Don't disclose sensitive information in debug logs
+
+* Don't log (complete) account names as they could be a valid email address
+* Do some extra work to make sure no message contents or headers are written to the log (IMAP responses)
+* Obfuscate folder names?
