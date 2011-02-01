@@ -1,4 +1,4 @@
-#summary K-9 Code Style
+#K-9 Code Style
 
 Indentation and formatting are enforced by software:
 

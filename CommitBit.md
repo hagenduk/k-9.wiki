@@ -1,4 +1,4 @@
-#summary Getting a commit bit for K-9
+#Getting a commit bit for K-9
 
 = Introduction =
 

@@ -1,4 +1,4 @@
-#summary How to build the project
+#How to build the project
 
 = Introduction =
 

@@ -1,4 +1,4 @@
-#summary Advice on how to configure K-9 Mail to work with Exchange
+#Advice on how to configure K-9 Mail to work with Exchange
 #labels Featured
 
 K-9 uses WebDAV to communicate with Exchange. As of Exchange 2010, WebDAV is no longer supported. For this reason, K-9 is unable to work with Exchange 2010 at this time. It will be a major effort to correct this issue.

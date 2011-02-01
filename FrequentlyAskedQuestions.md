@@ -1,4 +1,4 @@
-#summary K-9 Mail frequently asked questions
+#K-9 Mail frequently asked questions
 #labels Phase-Support,Featured
 
 == How do I prevent K-9 Mail from reporting unread messages I already read from my desktop? I'm using POP3. ==

@@ -1,4 +1,4 @@
-#summary Unsorted List of K-9 Mail Major Features (Esp. The Ones Not In The Stock Email Client)
+#Unsorted List of K-9 Mail Major Features (Esp. The Ones Not In The Stock Email Client)
 
   * Push IMAP support
   * WebDAV support

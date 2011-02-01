@@ -1,4 +1,4 @@
-#summary Show users how to find out which version of K-9 Mail they're running.
+#Show users how to find out which version of K-9 Mail they're running.
 
 = Introduction =
 

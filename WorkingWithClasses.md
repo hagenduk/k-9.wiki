@@ -1,4 +1,4 @@
-#summary How to use K-9's folder class system
+#How to use K-9's folder class system
 #labels Featured
 
 = Working with the folder class system =

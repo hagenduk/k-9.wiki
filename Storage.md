@@ -1,4 +1,4 @@
-#summary How K-9 Mail uses your device storage
+#How K-9 Mail uses your device storage
 #labels Phase-Design
 
 = Introduction =

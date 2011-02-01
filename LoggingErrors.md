@@ -1,4 +1,4 @@
-#summary Instructions for users to use debug mode to log errors.
+#Instructions for users to use debug mode to log errors.
 
 = Introduction =
 

@@ -1,4 +1,4 @@
-#summary Intents used and provided
+#Intents used and provided
 
 
 = WORK IN PROGRESS =

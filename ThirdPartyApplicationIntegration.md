@@ -1,4 +1,4 @@
-#summary How to integrate your application with K-9 Mail
+#How to integrate your application with K-9 Mail
 #labels Phase-Design,Phase-Implementation,Phase-Support
 
 = Who should read this documentation? =

@@ -1,4 +1,4 @@
-#summary Changes in each revision of K-9
+#Changes in each revision of K-9
 #labels Featured
 
 = K-9 Mail 3.600 (To be released) =
