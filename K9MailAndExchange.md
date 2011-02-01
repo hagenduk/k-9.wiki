@@ -15,21 +15,17 @@ The parts of K-9 that connect and authenticate with Exchange where rewritten in 
   # On the next screen, press the 'Exchange (WebDAV)' button.
   # Enter your Exchange server configuration as follows:
 
-{{{
-Username: domain\username
-WebDAV (Exchange) server: mail.company.com
-Security type: select your security type, hopefully 'SSL (always)'
-Port: populated automatically
-}}}
-
+> Username: domain\username
+> WebDAV (Exchange) server: mail.company.com
+> Security type: select your security type, hopefully 'SSL (always)'
+> Port: populated automatically
+> 
 The following options are "advanced" options, and most users should not need to change them from the defaults.
 
-{{{
-WebDAV (Exchange) path: defaults to /Exchange
-Authentication path: defaults to /exchweb/bin/auth/owaauth.dll, /owa/auth/owaauth.dll has also been verified to work
-Mailbox path: enter your mailbox alias only if it differs from your username
-}}}
-
+> WebDAV (Exchange) path: defaults to /Exchange
+> Authentication path: defaults to /exchweb/bin/auth/owaauth.dll, /owa/auth/owaauth.dll has also been verified to work
+> Mailbox path: enter your mailbox alias only if it differs from your username
+> 
 If you receive a 501 error in your logcat output after K-9 authenticates successfully, try setting your 'Mailbox path' to your email address. This appears to be necessary for Exchange 2007 installs that where not migrated from Exchange 2003. Note that WebDAV is not enabled by default on the Exchange server in this scenario and must be enabled for K-9 to work.
 
 # Versions prior to 3.400  #
@@ -38,11 +34,10 @@ K-9 Mail is only known to work with Microsoft Exchange 2003 with "basic authenti
 
 ## Regular login  ##
 Let's say this is how you login to the Exchange webmail interface / Outlook Web Access:
-{{{
-URL is https://mail.dracofox.com
-username is dragon@dracofox.com
-}}}
 
+> URL is https://mail.dracofox.com
+> username is dragon@dracofox.com
+ 
 You can tell if it is basic authentication if a dialog box appears for the username and password.  If the login is just on a web page, without a dialog box, then your site uses form-based authentication.  (It is currently unknown if the guidelines given here work with form-based authentication.)
 
 Once you login, you will see the browser show a URL like:
@@ -50,21 +45,20 @@ https://mail.dracofox.com/exchange//
 
 ## K-9 Mail configuration  ##
 OK, here's how to configure K-9 Mail:
-{{{
-Username = dragon@dracofox.com
-Password = whatever your password is
-WebDAV (Exchange) server = mail.dracofox.com
-Security type = SSL (if available)
-Port = 443
-WebDAV (Exchange) path = exchange/dragon
-}}}
 
+> Username = dragon@dracofox.com
+> Password = whatever your password is
+> WebDAV (Exchange) server = mail.dracofox.com
+> Security type = SSL (if available)
+> Port = 443
+> WebDAV (Exchange) path = exchange/dragon
+ 
 The word "exchange" in the "WebDAV (Exchange) path" is copied from the last part of the URL shown in the browser when you login to Outlook Web Access the normal way.
 
 # Alternate  #
 
 These alternate instructions were submitted in Issue 1631 by Der.Harry.Karl.
-{{{
+
 1. Enter your usual username and pass
 2. Enter your Exchange server domain name, eg. "exchange.domain.com"
 3. Activate SSL if necessary
@@ -81,7 +75,6 @@ Testing this with some other Exchange setups I could find out that
 especially failing to enter the right auth path leads to errors.
 Another vaild entry I found was: "owa/auth/owaauth.dll"
 
-}}}
 
 
 # Hosted Exchange  #

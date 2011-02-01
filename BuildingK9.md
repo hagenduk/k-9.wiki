@@ -11,9 +11,8 @@ K-9 Mail runs on Android 1.5 and newer versions. Currently SDK 2.2 is needed to 
 ## To build  ##
 
   * Create a file called 'local.properties' at the root of the source tree with the following entry 
-{{{
-sdk.dir=/path/to/android-sdk-linux
-}}}
+
+> sdk.dir=/path/to/android-sdk-linux
 
   * `# ant debug`
 
@@ -25,10 +24,8 @@ sdk.dir=/path/to/android-sdk-linux
 
 You'll need a few new entries in your local.properties:
 
-{{{
-gcode-user=yourname
-gcode-pass=your-secret-token
-}}}
+> gcode-user=yourname
+> gcode-pass=your-secret-token
 
 You'll also need googlecode_upload.pl from http://search.cpan.org/dist/Google-Code-Upload/
 
@@ -44,12 +41,10 @@ You'll need Eclipse with the Android Development Tools plugin installed. Follow 
 
 Building K-9 can take up to 1 GB of memory. You have to allow Eclipse to use this amount of memory or you will get out-of-memory errors when the Android compilers are run. In order to do this, edit your eclipse.ini file and make sure the following arguments are present:
 
-{{{
--vmargs
--Xms128m
--Xmx1024m
-}}}
-
+> -vmargs
+> -Xms128m
+> -Xmx1024m
+ 
 You can also pass these parameters to Eclipse on the command line. Now...
 
   # Inside your working copy, make sure you have a directory named 'gen'
