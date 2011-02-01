@@ -1,3 +1,6 @@
 While students are welcome to apply with their own well-formed project ideas, here are some for inspiration:
 
-* ideas go here
+* My awesome example feature request, which should include a link to a bugreport or feature request if one exists.
+** Requires: knowledge of Java and the Android SDK
+** Difficulty: easy/medium/hard
+** Mentor interested in this project: include a name and email address here if applicable.  You can propose an idea without necessarily being willing to mentor it.
