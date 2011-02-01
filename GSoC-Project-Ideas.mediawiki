@@ -6,4 +6,34 @@ While students are welcome to apply with their own well-formed project ideas, he
 * link to a bugreport or feature request if one exists.
 * '''Requires''': knowledge of Java and the Android SDK
 * '''Difficulty''': easy/medium/hard
-* '''Mentor interested in this project''': include a name and email address here if applicable.  You can propose an idea without necessarily being willing to mentor it.
+* '''Mentor(s) interested in this project''': include a name and email address here if applicable.  You can propose an idea without necessarily being willing to mentor it.
+
+
+== Overhaul database ==
+
+* '''Description''': Overhaul database to enable the following features:
+*# Messages:
+*#* Store complete MIME structure
+*#* Not exactly new but very important: support partially downloaded messages (and message parts)
+*#* Support threading
+*#* Support easy displaying of message/rfc822 messages
+*#* Support easy displaying of messages contained in a Multipart/digest part
+*#* Support S/MIME
+*#* Support PGP/MIME
+*# Folders:
+*#* Support folder hierarchy
+*#* Support local folders
+*# All data:
+*#* Expose tables (global settings, accounts, folders, messages) via a [[ContentProvider|http://developer.android.com/reference/android/content/ContentProvider.html]] and only use that ContentProvider to access the database
+*#* Expose the ContentProvider to third-party applications, but with strict access control (permissions, e.g. read messages, write messages)
+*#* Support import/export of settings
+* '''Bonus points''': Show "database upgrade" screen when upgrading the database (see [[issue 1601|https://code.google.com/p/k9mail/issues/detail?id=1601]]).
+* Issue tracker:
+** [[Issue 258|https://code.google.com/p/k9mail/issues/detail?id=258]]
+** [[Issue 631|https://code.google.com/p/k9mail/issues/detail?id=631]]
+** [[Issue 2017|https://code.google.com/p/k9mail/issues/detail?id=2017]]
+** [[Issue 17|https://code.google.com/p/k9mail/issues/detail?id=17]]
+* '''Requires''': knowledge of Java and the Android SDK, database design
+* '''Difficulty''': hard
+* '''Mentor(s) interested in this project''':
+** cketti &lt;cketti (at) gmail (dot) com&gt; (might apply as student, though)
