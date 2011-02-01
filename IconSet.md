@@ -1,12 +1,12 @@
 # icon set requirements and plans
 
-= Icons =
+# Icons  #
 
-== Launcher ==
+## Launcher  ##
  * main launcher icon, obviously
  * shortcut launcher icon(s)? -- perhaps could select that, or several colours available to reflect the account's colour
 
-== Option Menu ==
+## Option Menu  ##
 All the icons that can show up in the option menu, I'd suggest they follow the grey bevel style guides Android has for them.
 http://developer.android.com/intl/zh-TW/guide/practices/ui_guidelines/icon_design.html#menustructure
 
@@ -29,7 +29,7 @@ Perhaps we also should keep the default Android icons where that makes sense (ab
  * delete
  * accounts
 
-== Image Buttons ==
+## Image Buttons  ##
  * previous message
  * next message
  * trash
@@ -47,7 +47,7 @@ Perhaps we also should keep the default Android icons where that makes sense (ab
    * star
    * cancel
 
-== Graphics ==
+## Graphics  ##
  * folder
  * message
  * star (various sizes: list, message view, perhaps elsewhere)

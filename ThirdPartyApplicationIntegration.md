@@ -1,23 +1,23 @@
 #How to integrate your application with K-9 Mail
 #labels Phase-Design,Phase-Implementation,Phase-Support
 
-= Who should read this documentation? =
+# Who should read this documentation?  #
 
 Application developers willing to integrate their application with K-9 in order to retrieve messages, programatically configure K-9, etc.
 
-= Introduction =
+# Introduction  #
 
 K-9 Mail API is built upon Android:
  * [http://developer.android.com/guide/topics/intents/intents-filters.html Intents broadcasting]
  * [http://developer.android.com/guide/topics/providers/content-providers.html Content Providers]
 
-= Intents =
+# Intents  #
 
 See [Intents]
 
-= Content Providers =
+# Content Providers  #
 
-== Requirements ==
+## Requirements  ##
 
 Due to the shared nature of content providers, applications querying a !ContentProvider have to be *fair* in their use of the obtained Cursor instance.
 
@@ -31,7 +31,7 @@ Failure to comply to these rules is likely to result in other applications using
 Application developers need to keep in mind that each content provider invocation can be a costly and lengthly operation: if you don't want your application to appear to be unresponsive while waiting for a content resolver response (and possibly trigger the *Application Not Responding* (ANR) dialog), you have to properly use multithreading in order not to hog your application UI thread. More on that at [http://developer.android.com/guide/practices/design/responsiveness.html].
 Please note that just firing up Threads to invoke K-9 content provider isn't enough to properly implement multithreading: chances are that you need to properly serialize/throttle your invocations not to overwhelm the system with fast-paced `query()`.
 
-== URIs ==
+## URIs  ##
 (work in progress, URIs may evolve)
 
 
@@ -66,7 +66,7 @@ Please note that just firing up Threads to invoke K-9 content provider isn't eno
 
 
 
-== Motivations behind usage restriction ==
+## Motivations behind usage restriction  ##
 
 Below is an excerpt from an e-mail I made on 2010-10-17 -- fiouzy
 

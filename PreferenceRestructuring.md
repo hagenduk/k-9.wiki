@@ -1,8 +1,8 @@
-= Preference Restructuring =
+# Preference Restructuring  #
 
-= Current (3.0) =
+# Current (3.0)  #
 
-== Preferences ==
+## Preferences  ##
  * *Global Preferences* `Section`
   * Language `Spinner`
   * Theme `Spinner`
@@ -49,7 +49,7 @@
   * Enable debug logging `CheckBox` _Log extra diagnostic information_
   * Log sensitive information `CheckBox` _May show passwords in logs_
 
-== Account settings `(wrong title: General settings)` ==
+## Account settings `(wrong title: General settings)`  ##
 
  * *General settings* `Section`
   * Account name `Spinner`
@@ -131,7 +131,7 @@
   * Sync notifications `CheckBox` _Notify in status bar while mail is checked_
   * Notification opens unrea- `CheckBox`
 
-== Folder settings ==
+## Folder settings  ##
 
  * *FOLDER NAME* `Section`
   * Show in top group `CheckBox` _Show near the top of the folder list_
@@ -140,15 +140,15 @@
   * Folder push class `Spinner`
   * Integrate `CheckBox` _Unread messages are shown in Integrated Inbox_
 
-= Planned =
+# Planned  #
 
-== Preferences ==
+## Preferences  ##
 
-== Account settings ==
+## Account settings  ##
 
-== Folder settings ==
+## Folder settings  ##
 
-= Suggestions =
+# Suggestions  #
 
 I'd like to move
  * *Viewing messages* `Section`

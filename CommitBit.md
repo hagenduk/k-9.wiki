@@ -1,6 +1,6 @@
 #Getting a commit bit for K-9
 
-= Introduction =
+# Introduction  #
 
 To get a commit bit for K-9, there are a few hoops you need to jump through:
 

@@ -15,7 +15,7 @@ When in doubt,  try to follow the Android code style guide but mainly the code s
 
 http://source.android.com/source/code-style.html
 
-== EOL ==
+## EOL  ##
 We're trying to make sure all source and resource files consistently use LFs as line delimiters to avoid merge conflicts. For this someone should now and then run:
 {{{
 svn propset svn:eol-style LF -R src res/values* res/layout* res/menu res/xml
@@ -24,7 +24,7 @@ to set the property for newly created files.
 
 This should be synchronized with the committers, as it could cause merge problems.
 
-=== mixed EOLs ===
+### mixed EOLs  ###
 Some files may be inconsistent already, using a mix of LF and CRLF (or possibly even CR). SVN can't automatically fix those, so here's a script to find them (./check_eols.py) and also to fix them (./check_eols.py fix).
 {{{
 #!/usr/bin/python

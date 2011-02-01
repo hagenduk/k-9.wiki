@@ -3,13 +3,13 @@
 
 K-9 uses WebDAV to communicate with Exchange. As of Exchange 2010, WebDAV is no longer supported. For this reason, K-9 is unable to work with Exchange 2010 at this time. It will be a major effort to correct this issue.
 
-= K-9 version 3.401 and later =
+# K-9 version 3.401 and later  #
 
 These instructions apply to K-9 version 3.401 and later. Please see below for the original instructions that apply to versions prior to 3.400. Versions prior to 3.401 are known to have issues with Exchange.
 
 The parts of K-9 that connect and authenticate with Exchange where rewritten in version 3.400. These changes where tested with Exchange 2007 using form-based authentication. The following is a basic description of these options. For a more in depth discussion of how K-9 communicates with Exchange, see the following [http://codethis.wordpress.com/2011/01/07/an-inside-look-at-exchange-support-in-k-9-mail/ blog post].
 
-== Configuring K-9 ==
+## Configuring K-9  ##
 
   # When creating a new account, enter your email address and password in the corresponding fields and press Next.
   # On the next screen, press the 'Exchange (WebDAV)' button.
@@ -32,11 +32,11 @@ Mailbox path: enter your mailbox alias only if it differs from your username
 
 If you receive a 501 error in your logcat output after K-9 authenticates successfully, try setting your 'Mailbox path' to your email address. This appears to be necessary for Exchange 2007 installs that where not migrated from Exchange 2003. Note that WebDAV is not enabled by default on the Exchange server in this scenario and must be enabled for K-9 to work.
 
-= Versions prior to 3.400 =
+# Versions prior to 3.400  #
 
 K-9 Mail is only known to work with Microsoft Exchange 2003 with "basic authentication".   If you have configuration advice that you can provide for other environments, we'd appreciate the contribution.  
 
-== Regular login ==
+## Regular login  ##
 Let's say this is how you login to the Exchange webmail interface / Outlook Web Access:
 {{{
 URL is https://mail.dracofox.com
@@ -48,7 +48,7 @@ You can tell if it is basic authentication if a dialog box appears for the usern
 Once you login, you will see the browser show a URL like:
 https://mail.dracofox.com/exchange//
 
-== K-9 Mail configuration ==
+## K-9 Mail configuration  ##
 OK, here's how to configure K-9 Mail:
 {{{
 Username = dragon@dracofox.com
@@ -61,7 +61,7 @@ WebDAV (Exchange) path = exchange/dragon
 
 The word "exchange" in the "WebDAV (Exchange) path" is copied from the last part of the URL shown in the browser when you login to Outlook Web Access the normal way.
 
-= Alternate =
+# Alternate  #
 
 These alternate instructions were submitted in Issue 1631 by Der.Harry.Karl.
 {{{
@@ -84,7 +84,7 @@ Another vaild entry I found was: "owa/auth/owaauth.dll"
 }}}
 
 
-= Hosted Exchange =
+# Hosted Exchange  #
 
 These alternate instructions were submitted in Issue 1990 by Docsmooth2486.
 

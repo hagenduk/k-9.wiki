@@ -1,7 +1,7 @@
 #How to use K-9's folder class system
 #labels Featured
 
-= Working with the folder class system =
+# Working with the folder class system  #
 
 The most confusing aspect of K-9 is the use of Classes to control the display and synchronization behavior of accounts and folders.  The goal of the Class system is to provide an easy way for a person with a large number of folders to accomplish either of these two goals:
 
@@ -39,12 +39,12 @@ There are four choices:
 
 
 
-== Examples ==
+## Examples  ##
 
 To show the utility of the various modes, it is probably best to show some use cases. In all cases, I have four folders available: Inbox, Janet, Carl and John.
 
 
-=== Use case 1: Just a few folders ===
+### Use case 1: Just a few folders  ###
 
 I want to see just my Inbox, Janet and Carl folders, and want all of those to be automatically synchronized. (Imagine I have 100 other folders that I do not want to see.)
 
@@ -55,7 +55,7 @@ I want to see just my Inbox, Janet and Carl folders, and want all of those to be
 {{{*}}} You could use All, instead, for the Account "Folder sync mode", because only displayed folders are automatically synchronized. However, if you switched to displaying all folders, K-9 would then automatically sync all folders, which might be time consuming and battery draining.
 
 
-=== Use case 2: All but a few folders ===
+### Use case 2: All but a few folders  ###
 
 I want to see and sync all of the folders, except for Carl. (Imagine I have 100 other folders I want to see.)
 
@@ -64,7 +64,7 @@ I want to see and sync all of the folders, except for Carl. (Imagine I have 100 
 || *Sync mode/class* || _All except 2nd Class Folders_ || _Same as display class_ || _Same as display class_ || _Same as display class_ || _Same as display class_ ||
 
 
-=== Use case 3: A few folders, only some automatically synchronized ===
+### Use case 3: A few folders, only some automatically synchronized  ###
 
 I want to see only my Inbox, Carl and John folders, but I do not want the Carl folder to be automatically synchronized.
 
@@ -74,7 +74,7 @@ I want to see only my Inbox, Carl and John folders, but I do not want the Carl f
 || *Sync mode/class* || _Only 1st Class folders_ || _Same as display class_ || _Same as display class_ || _2nd Class_ || _Same as display class_ ||
 
 
-=== Use case 4: A few core folders, sometimes a few more ===
+### Use case 4: A few core folders, sometimes a few more  ###
 
 I want to normally only see my Carl and Janet folders, often want to see my Inbox, but never want to see my John folder.  All displayed folders are automatically synchronized.
 
@@ -85,7 +85,7 @@ I want to normally only see my Carl and Janet folders, often want to see my Inbo
 {{{*}}} To easily show the Inbox, and the imaginary other folders I want to sometimes see, just change the Account's "Folder display mode" to _1st and 2nd Class folders_.
 
 
-=== Use case 5: A few core folders, sometimes a few more, only the core folders are ever synchronized ===
+### Use case 5: A few core folders, sometimes a few more, only the core folders are ever synchronized  ###
 
 I want to normally only see my Carl and Janet folders, often want to see my Inbox, never want to see my John folder, but only Carl and Janet are automatically synchronized.
 

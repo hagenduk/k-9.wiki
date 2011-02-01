@@ -1,4 +1,4 @@
-= Products / Projects that are based on K-9 Mail =
+# Products / Projects that are based on K-9 Mail  #
 
 http://code.google.com/p/vf-pamc/ A K9mail based android email client for the vodafone 360 mail service
 

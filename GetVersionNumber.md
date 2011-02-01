@@ -1,17 +1,17 @@
 #Show users how to find out which version of K-9 Mail they're running.
 
-= Introduction =
+# Introduction  #
 
 For [http://code.google.com/p/k9mail/issues/list bug reports] it's important for the developers to know which version of K-9 Mail you're using. This is especially true if you attach [LoggingErrors debug logs], since these tell us in which line of the source code the error occured. And because we're continually working on improving K-9 Mail these line numbers change frequently.
 
 Follow the instructions below to find out the exact version number of the K-9 Mail you're running.
 
 
-= Details =
+# Details  #
 
 There are at least two ways to find out the K-9 Mail version number. You can check the about box of the application or you can use the application management tool of Android.
 
-== About Box ==
+## About Box  ##
 
   # Start K-9 Mail
   # Go to the accounts screen
@@ -19,7 +19,7 @@ There are at least two ways to find out the K-9 Mail version number. You can che
   # The K-9 Mail version is shown in the second line
 
 
-== Settings / Manage applications (deprecated) ==
+## Settings / Manage applications (deprecated)  ##
 
 As of version 3.112 this method reveals the build number, not the K-9 Mail version number. It's a 5-digit number, e.g. 10013, that's unrelated to the version number.
 

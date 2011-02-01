@@ -1,12 +1,12 @@
 #K-9 Mail frequently asked questions
 #labels Phase-Support,Featured
 
-== How do I prevent K-9 Mail from reporting unread messages I already read from my desktop? I'm using POP3. ==
+## How do I prevent K-9 Mail from reporting unread messages I already read from my desktop? I'm using POP3.  ##
 
 This is a POP3 limitation: that protocol doesn't report/support READ/UNREAD status.
 IMAP addresses this limitation.
 
-== How do I change my Signature? ==
+## How do I change my Signature?  ##
 
 Do the following to replace
 default signature in K-9 with your personal signature for any email
@@ -24,12 +24,12 @@ line break, and enter your desired signature. Choose radio button to
 place Signature position before or after quoted text.
 
 
-== How can I configure the _Archive_, _Drafts_, _Sent_, _Spam_ and _Trash_ folders? ==
+## How can I configure the _Archive_, _Drafts_, _Sent_, _Spam_ and _Trash_ folders?  ##
 
 "Account settings" (via long click or Menu) > "Folders" ("Incoming server" in pre-3.400 versions)
 
 
-== How can I attach `*.xyz` files? ==
+## How can I attach `*.xyz` files?  ##
 
 K-9 Mail uses the standard Android way to inherit external app features (`Intents`) : you need a file manager application in order to choose any file.
 
@@ -37,17 +37,17 @@ Compatible file manager:
  * *[http://www.openintents.org/en/filemanager OI File Manager]* ([http://code.google.com/p/openintents/ open source])
 
 
-== Why aren't my settings saved? ==
+## Why aren't my settings saved?  ##
 
 Please use the `Back` key in order to trigger settings save.
 
 
-== K-9 is taking ages to fetch messages, help! ==
+## K-9 is taking ages to fetch messages, help!  ##
 
 Some device have very [Storage#Performance_issues inefficient storage]. Try switching storage (3.400+ only).
 
 
-== Why K-9 is using so much bandwidth to sync my POP mail? ==
+## Why K-9 is using so much bandwidth to sync my POP mail?  ##
 
 K-9 normally doesn't take much bandwidth. It is comparable to other Android mail applications such as
 GMail. However, there may be some situations where K-9 can consume up to 150k of bandwidth everytime an
@@ -61,12 +61,12 @@ To prevent that to happen, you simply have to move all these messages in another
 We don't recommand to keep all your incoming messages into the inbox of your POP account.
 
 
-== K-9 is crashing, please help! ==
+## K-9 is crashing, please help!  ##
 
 If you can't find a similar problem at http://code.google.com/p/k9mail/issues/list, please file a new issue and provide a [LoggingErrors debug log] and detailed steps on how to reproduce the problem if possible.
 
 
-== Where is the source code? ==
+## Where is the source code?  ##
 
 [http://k9mail.googlecode.com/svn/k9mail/trunk/]
 
