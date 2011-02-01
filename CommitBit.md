@@ -1,7 +1,5 @@
 #Getting a commit bit for K-9
 
-# Introduction  #
-
 To get a commit bit for K-9, there are a few hoops you need to jump through:
 
 * Submit several patches via the k-9 bug tracker which Jesse or other Cabal members find to be of sufficient quality and sanity OR otherwise prove yourself 
