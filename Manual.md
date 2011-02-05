@@ -27,7 +27,7 @@ Table of contents:
   * Mailing list
   * IRC
 * Debugging
-  * Recording a debug log
+  * [Recording a debug log](LoggingErrors)
   * Getting the message source
   * Reporting a bug
 * Development
