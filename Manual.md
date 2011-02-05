@@ -34,6 +34,6 @@ Table of contents:
   * [How to build K-9 Mail](BuildingK9)
   * Code style
   * Third-party application integration
-  * Localization
+  * [[Localization]]
 * Key bindings overview
 * [Frequently asked questions](FrequentlyAskedQuestions)
