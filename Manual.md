@@ -3,7 +3,7 @@ Table of contents:
 * Introduction
   * What is K-9 Mail?
   * History
-  * Features
+  * [Features](FeatureList)
   * Contributors
 * Installing K-9 Mail
 * [Setting up an email account](Manual-AccountSetup)
