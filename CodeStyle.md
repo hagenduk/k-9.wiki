@@ -2,16 +2,13 @@
 
 Indentation and formatting are enforced by software:
 
-    find src/com/fsck/ -name \*.java | xargs astyle --style=ansi --mode=java --indent-switches --indent=spaces=4 --convert-tabs --unpad=paren
+    astyle --style=java --indent=spaces=4 --brackets=attach --convert-tabs --suffix=none --recursive --delete-empty-lines --unpad-paren --pad-header --pad-oper "src/com/fsck/k9/*.java"
 
-
+We use Astyle 1.24
 
 Indentation for things outside src/com/fsck is to be left alone.
 
-We use Astyle 1.23
-
-Try to follow the [http://source.android.com/source/code-style.html
- Android code style guide] wherever possible, but as a volunteer project, please read their admonition:
+Try to follow the [AOSP Java style guide](http://source.android.com/source/code-style.html) wherever possible, but as a volunteer project, please read their admonition:
 
 > The rules below are not guidelines or recommendations, but strict rules. Contributions to Android generally will not be accepted if they do not adhere to these rules.
 
