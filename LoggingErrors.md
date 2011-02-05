@@ -1,4 +1,4 @@
-#Instructions for users to use debug mode to log errors.
+#Recording a debug log
 
 # Introduction
 
