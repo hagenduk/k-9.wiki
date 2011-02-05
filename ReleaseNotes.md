@@ -1,141 +1,137 @@
-#Changes in each revision of K-9
-#labels Featured
+#Release Notes
 
-# K-9 Mail 3.600 (To be released)  #
+# K-9 Mail 3.600 (February 2, 2011)
 
+## Settings
 
-## Settings  ##
+* Restore "only vibrate once" vibration notification option.
+* Add a setting to enable Outlook-style message quoting.
+* Add a setting to allow users to always show email addresses instead of the "friendly" parts of email addresses.
+* Add a setting to disable unread count in notification bar.
+* Add a setting to change the font size of the message preview in the message list.  Fixes [issue 2788](http://code.google.com/p/k9mail/issues/detail?id=2788)
 
- * Restore "only vibrate once" vibration notification option.
- * Add a setting to enable Outlook-style message quoting.
- * Add a setting to allow users to always show email addresses instead of the "friendly" parts of email addresses.
- * Add a setting to disable unread count in notification bar.
- * Add a setting to change the font size of the message preview in the message list.  Fixes issue 2788
- * 
+## User Interface
 
-## User Interface  ##
+* Round account color chips
+* Be a little more graceful when scrolling horizontally in a (vertical) scroll view.  Not quite to the point of diagonal scrolling, but hopefully closer.
+* Visual cleanup to Message Lists, Message views 
+* Stop showing "Not polling" in the status header. Most of the time, this is because Push mail is enabled.
+* Improve the first page of the wizard on tablet-scale devices
 
- * Round account color chips
- * Be a little more graceful when scrolling horizontally in a (vertical) scroll view.  Not quite to the point of diagonal scrolling, but hopefully closer.
- * Visual cleanup to Message Lists, Message views 
- * Stop showing "Not polling" in the status header. Most of the time, this is because Push mail is enabled.
- * Improve the first page of the wizard on tablet-scale devices
+## I18N
+* Added a Brazilian Portugese translation from Marcio Viterbo
+* Updated Italian translation from Giuseppe Arrigo and Paolo Maccione. Fixes [issue 2778](http://code.google.com/p/k9mail/issues/detail?id=2778)
+* Updated Czech translation from lubekgc. Fixes [issue 2808](http://code.google.com/p/k9mail/issues/detail?id=2808)
+* Updated German translation with slightly modified version of the patch provided by OliverMe...@googlemail.com
+* Updated Italian translation from paolo.maccione
+* Updated Spanish translation from Adolfo Gutiérrez Ocaña
+* Improved emoji support for a wide variety of carriers. HIRANO Takahito
+* Support for emoji in message subjects. HIRANO Takahito
+* Allow emoji input on Japanese devices. HIRANO Takahito
+* Implement phonetic search of Contacts on Eclair and earlier.
 
-## I18N  ##
- * Added a Brazilian Portugese translation from Marcio Viterbo
- * Updated Italian translation from Giuseppe Arrigo and Paolo Maccione. Fixes issue 2778
- * Updated Czech translation from lubekgc.  Fixes issue 2808
- * Updated German translation with slightly modified version of the patch provided by OliverMe...@googlemail.com
- * Updated Italian translation from paolo.maccione
- * Updated Spanish translation from Adolfo Gutiérrez Ocaña
+## Internals
 
- * Improved emoji support for a wide variety of carriers. HIRANO Takahito
- * Support for emoji in message subjects. HIRANO Takahito
- * Allow emoji input on Japanese devices. HIRANO Takahito
- * Implement phonetic search of Contacts on Eclair and earlier.
+* Upgrade to a newer version of MIME4J to gain significant performance improvements from the past few years of development
+* Enable Strict Mode when a new "developer mode" is enabled and we're running on 2.3 or newer
+* Update URL regexes by importing from AOSP and then from IANA
+* Initial implementation of folder attributes on the folder, rather than in preferences
+* Improve generation of plain text versions of HTML mail
+* Improve generation of message previews
 
-## Internals  ##
+## Performance
 
- * Upgrade to a newer version of MIME4J to gain significant performance improvements from the past few years of development
- * Enable Strict Mode when a new "developer mode" is enabled and we're running on 2.3 or newer
- * Update URL regexes by importing from AOSP and then from IANA
- * Initial implementation of folder attributes on the folder, rather than in preferences
- * Improve generation of plain text versions of HTML mail
- * Improve generation of message previews
+* Improve performance of account statistics generation.
+* Call the routine to convert emoji to images only when a message actually contains emoji.
+* Batch storing of unsynced messages to speed up DB update (chunk size set to 5).
+* Execute LocalMessage.appendMessage() & LocalMessage.setFlag() in the same transaction for small message storing in order to speed up DB update.
 
-## Performance  ##
+## Security
+* Disable webview cache and javascript. 
 
- * Improve performance of account statistics generation.
- * Call the routine to convert emoji to images only when a message actually contains emoji.
- * Batch storing of unsynced messages to speed up DB update (chunk size set to 5).
- * Execute LocalMessage.appendMessage() & LocalMessage.setFlag() in the same transaction for small message storing in order to speed up DB update.
+## Notifications
 
-## Security  ##
- * Disable webview cache and javascript. 
+* When mail is sent successfully, cancel the "couldn't send mail" notification
+* Don't notify for new mail in a designated spam folder
+* Prevent new mail notifications for IMAP messages older than our most recent message.  
+* Use a heuristic to try to avoid notifying POP3 users about older mail messages
 
-## Notifications  ##
+## Sending mail
 
- * When mail is sent successfully, cancel the "couldn't send mail" notification
- * Don't notify for new mail in a designated spam folder
- * Prevent new mail notifications for IMAP messages older than our most recent message.  
- * Use a heuristic to try to avoid notifying POP3 users about older mail messages
+* Preserve HTML formatting when replying to or forwarding HTML mail
+* Clean up the display of quoted messages on the mail composition screen.
+* When editing a previously saved draft, only show the BCC field if it has entries other than the auto-bcc for that account.
+* Switch from generating X-User-Agent to User-Agent headers.  Fixes [issue 1917](http://code.google.com/p/k9mail/issues/detail?id=1917)
 
-## Sending mail  ##
+## Account setup
 
- * Preserve HTML formatting when replying to or forwarding HTML mail
- * Clean up the display of quoted messages on the mail composition screen.
- * When editing a previously saved draft, only show the BCC field if it has entries other than the auto-bcc for that account.
- * Switch from generating X-User-Agent to User-Agent headers.  Fixes issue 1917
- * 
+* Use full email addresses as usernames for alternate Yahoo! domains.
+* Add support for other Yahoo! domains (ymail.com, rocketmail.com)
+* Set up some reasonableish defaults for which folders to sync when creating a new account.
 
-## Account setup  ##
+## IMAP
 
- * Use full email addresses as usernames for alternate Yahoo! domains.
- * Add support for other Yahoo! domains (ymail.com, rocketmail.com)
- * Set up some reasonableish defaults for which folders to sync when creating a new account.
+* Correctly encode/escape strings when used in IMAP commands.  Fixes [issue 2832](http://code.google.com/p/k9mail/issues/detail?id=2832)
+* Escape backslashes in IMAP mailbox names
+* Fix for the "K9 skips every 101st message when fetching on IMAP" bug by e-t172 <e-...@akegroup.org>. Fixes [issue 2819](http://code.google.com/p/k9mail/issues/detail?id=2819)
+* Better handle the case where a list in an IMAP response is prematurely ended by CRLF. Fixes [issue 2852](http://code.google.com/p/k9mail/issues/detail?id=2852)
 
-## IMAP  ##
+## SMTP
 
- * Correctly encode/escape strings when used in IMAP commands.  Fixes issue 2832
- * Escape backslashes in IMAP mailbox names
- * Fix for the "K9 skips every 101st message when fetching on IMAP" bug by e-t172 <e-...@akegroup.org>. Fixes Issue 2819
- * Better handle the case where a list in an IMAP response is prematurely ended by CRLF.  Fixes issue 2852
-
-## SMTP  ##
-
- * Changed SMTP code to handle reply codes without additional text.  Fixes issue 2801
- * Try using IP addresses for EHLO if the local hostname is unavailable.  Only use a default hostname if the IP address is unavailable.  ref r2958, issue 2750.
+* Changed SMTP code to handle reply codes without additional text. Fixes [issue 2801](http://code.google.com/p/k9mail/issues/detail?id=2801)
+* Try using IP addresses for EHLO if the local hostname is unavailable. Only use a default hostname if the IP address is unavailable. ref r2958, [issue 2750](http://code.google.com/p/k9mail/issues/detail?id=2750).
    
-## Exchange  ##
+## Exchange
 
- * Fix usage of 'advanced' exchange settings.
- * Fix form based re-authentication when logon cookies had expired.
+* Fix usage of 'advanced' exchange settings.
+* Fix form based re-authentication when logon cookies had expired.
 
-## Behavior   ##
+## Behavior
 
- * Don't reset visible limits every time K-9 is opened, only when the user changes how many messages they want to be synced.
+* Don't reset visible limits every time K-9 is opened, only when the user changes how many messages they want to be synced.
 
-# K-9 Mail 3.403 (December 2010)  #
 
-## Internationalization  ##
+# K-9 Mail 3.403 (December 2010)
+
+## Internationalization
  
  * Italian translation updates from paolo.maccione
  * Fix for a settings crash in Italian locales
 
-# K-9 Mail 3.402 (December 2010)  #
+# K-9 Mail 3.402 (December 2010)
 
-## Internationalization  ##
+## Internationalization
 
  * Dutch translation updates from thayoung0
  * Italian translation updates from paolo.maccione
 
-## User Interface  ##
+## User Interface
 
  * Slightly better padding around checkboxes in the touchable view
  * When mail is sent successfully, cancel the "couldn't send mail" notification
 
-## Performance  ##
+## Performance
 
  * Execute .appendMessage() & .setFlag() in the same transaction for small messages to speed up DB update.
 
-## Stability  ##
+## Stability
 
  * Fix a couple NPEs
 
-## Exchange  ##
+## Exchange
 
  * Fix several Exchange authentication and reauthentication bugs.
 
-# K-9 Mail 3.400 (December, 2010)  # 
+# K-9 Mail 3.400 (December, 2010)
 
-## Internationalization  ##
+## Internationalization
 
  * Updated Spanish translation from javier.crespocarreno and bergonzini
  * Updated German translation from bobo_bb, therossoblu
  * Updated Japanese translation
  * Updated French translation
 
-## Sending mail  ##
+## Sending mail
 
  * Added a first pass implementation of being able to resend a message.
  * Try much harder to send outgoing mail 
@@ -147,14 +143,14 @@
  * Mark contacts as contacted when a mail is sent to them.  Fixes issue 2522
 
 
-## User interface  ##
+## User interface
 
  * Imported icon updates from Pierre-Luc Auclair
  * Animated the batch-operations toolbar (Imported from AOSP)
  * Pinch-to-zoom should now be more reliable. Patch by achen.code. Fixes isue 2720
  * In Message Lists, unread message senders are now more consistently shown in bold.  patch from achen.code.  Fixes Issue 2719
 
-## Message Storage  ##
+## Message Storage
 
  * Implement the ability to store messages on SD. You can find the toggle in Account Preferences under Storage.
  * Fixed significant bugs in how we garbage-collect deleted messages
@@ -162,7 +158,7 @@
  * Try to gracefully handle account DB corruption by deleting file on open exception. Updates issue 2537
  * Added the ability to completely wipe the locally cached messages of a single syncced folder.
 
-## Settings  ##
+## Settings
 
  * preliminary implementation of 'quiet time'
  * Replaced our color picker with a variant of android-color-picker 
@@ -170,26 +166,26 @@
  * Added a new preference to let users select how many lines to show in message-preview mode.
  * Moved our "pick a folder" preferences out of the account setup wizard, into the "Folders" section
 
-## Crashes Fixed  ##
+## Crashes Fixed
 
  * Fixed an NPE when toggling "batch" update buttons.
  * Fixed an NPE in account shortcuts
  * Guard against null content from html parts on reply/forward, which was causing a bunch of NPEs on the market.
 
-## IMAP  ## 
+## IMAP
 
  * We don't cache positive DNS lokups. We shouldn't cache negative DNS lookups either. (Should be extended to all protocols)
     
-## POP3  ##
+## POP3
 
  * Ignore messages without unique-id when parsing UIDL response Fixes issue 2731
 
-## Exchange / WebDAV  ##
+## Exchange / WebDAV
 
  * Exchange authenticaton and setup overhaul from Kris Wong
  * Applied WebDavStore_cleanup.diff to remove dead code in the WebDav store from Kris Wong 
 
-## API  ##
+## API
  *  Changed external intent (e.g. Intent.ACTION_SEND_TO) handling code in MessageCompose
     * only allow mailto URI for ACTION_VIEW and ACTION_SENDTO (as documented by AOSP)
     * allow additional recipients via "to" parameter in mailto URI
@@ -197,7 +193,7 @@
     * show CC and BCC text fields when one of those recipient types was set by the intent
     * use MIME type specified in intent for attachments (if present and doesn't contain a "*")
    
-## Internals  ##
+## Internals
 
  * No longer delete the Outbox every time it's empty
  * Significant automated code-cleanup from IntelliJ
@@ -205,45 +201,45 @@
  * Fix for "http:/"-links in plaintext -emails. (add http:// is a link has no schema)
 
 
-# K-9 3.207 (November 2010)  #
+# K-9 3.207 (November 2010)
 
-## Bugs Fixed  ##
+## Bugs Fixed
 
  * Force close when returning to message list
 
-# K-9 3.206 (November 2010)  #
+# K-9 3.206 (November 2010)
 
-## Bugs Fixed  ##
+## Bugs Fixed
 
  * Force close while composing messages
  * Crash while viewing certain HTML messages on Android 2.1 (Eclair.1)
 
 
-# K-9 2.205  # 
+# K-9 3.205
 
  * Not released
 
-# K-9 3.204 (October 2010)  # 
+# K-9 3.204 (October 2010)
 
-## Bugs fixed  ##
+## Bugs fixed
 
  * Fixed Force closes on Android 1.5 devices
 
-## Internationalization  ##
+## Internationalization
 
  * Updated Japanese Localization 
 
-# K-9 3.203 (October 2010)  #
+# K-9 3.203 (October 2010)
         
-## Syncing Mail  ##
+## Syncing Mail
 
  * K-9 now tries to send pending messages whenever we refresh pushers.  This should help with "stuck" unsent messages on push-only accounts.
   
-## Internationalization  ##
+## Internationalization
 
  * Updated French Localization
  
-## Bug fixes  ##
+## Bug fixes
 
  * Fixed a bug that caused display of some HTML messages on Android 1.6-2.1 devices to fail
  * Never show an undismissable  "new email" notification for a null account (like used to happen during setup)
@@ -252,42 +248,42 @@
  * Bugfixes for contact colorization in message lists.
     
 
-# K-9 3.202 (October 2010)  #
+# K-9 3.202 (October 2010)
 
-## User Interface  ##
+## User Interface
  
  * Add gmail-style "to me" and "cc me" indicators in messagelist
  * Previews for HTML-only messages
  * Improved accessibility for Next/Previous buttons in message lists
 
-## Performance  ##
+## Performance
 
  * When returning from a message view to a message list do our listview updates on a thread rather than on the main UI thread. This results in the list blinking with old data, but that's still a better user experience than the "frozen" behaviour in 3.200
  * When doing a message search, break it into "first 10" and "more" - because a long SQL query takes more time before starting to return results, K-9 was increasingly slow on large folders.
  * Workarounds for out-of-memory errors when HTMLifying plaintext messages.
 
-## Attachments  ##
+## Attachments
 
  * Updated MIME Type list with http://www.stdicon.com/mimetypes
  * It turns out that not every android release has a good extension to mimetype mapping. restore our previous hardcoded mime database as a fallback
  * Fix for NPE when changing identities
 
-## Internationalization  ##
+## Internationalization
 
  * Simplified Chinese translation -- zhangyin@research.neu.edu.cn
 
 
 
-# K-9 3.200 (October 2010)  #
+# K-9 3.200 (October 2010)
 
 
-## Features  ##
+## Features
 
  * The IDEAL Group have joined the K-9 dogwalkers and submitted their code to give K-9 suppport for screenreaders to be part of K-9 -- jessev
  * K-9 can now display Softbank, DoCoMo and KDDI Emoji (with the exception of 3 kddi glyphs that overlap with softbank).  -- jessev
  * BETA version of a new MessagingProvider to enable K-9 widgets. API MAY CHANGE IN FUTURE RELEASES -- stephane.lajeunesse, koxx33 and fiouzy
 
-## Selected Bug Fixes  ##
+## Selected Bug Fixes
 
  * Numerous internal performance and memory efficiency improvements -- everybody
  * Fixes for several storage "leaks" that could cause K-9 mailboxes to grow quite large over time -- jessev
@@ -344,7 +340,7 @@
  * Don't open unneeded connections to the server when the protocol doesn't support flags. This avoids unnecessary connections to POP3 servers.  Fixes issue 2046 -- cketti
 
 
-# K-9 3.0 (August 13, 2010)  #
+# K-9 3.0 (August 13, 2010)
 
 ## Major new features  ##
   * added launcher shortcuts to accounts, refs issue 1025 - thialfihar
@@ -420,7 +416,7 @@
   * Only ask for POP3 capabilities before authorization if TLS should be used. Always ask after authorization. - cketti
   * A race condition made the outgoing certificate being compared to the old incoming mHost, throwing an exception with an untrusted certificate dialogue to accept or decline. - jessev
 
-# K-9 2.800  #
+# K-9 2.800
 
 ## Account List  ##
  * Integrated Inbox for a unified view of messages across accounts -- danapple
@@ -518,7 +514,7 @@
  * Use android.text.util.Regex.EMAIL_ADDRESS_PATTERN for email address verification before account creation. -- cketti
  * Handle accounts with negative (invalid) saved display count values. -- danapple
 
-# K-9 2.600  #
+# K-9 2.600
 
 
  * Auto-complete for contacts from all address books (Android 2.0+) -cketti
@@ -551,14 +547,14 @@
  * Updated german translation -wertarbyte, henning.stummer
 
 
-# K-9 2.403  #
+# K-9 2.403
   * Checkbox rendering fixes on Android 1.5
   * Resolve an issue that caused search result action force-quits
 
-# K-9 2.401  #
+# K-9 2.401
   * Bugfixes for 2.0 -> 2.4 upgraders
 
-# K-9 2.400  #
+# K-9 2.400
 
 ## Significant new features  ##
   * It's much faster!
@@ -613,7 +609,7 @@
   * Killed a bunch of debug logging that clutters (and slows) production apps - jessev
   * Make it possible to instantiate a localFolder by id. - jessev
   * Incorrect (and ancient code) would accidentally clobber the wrong attachment (and only one, rather than all) when deleting a message. - jessev
-# UNRELEASED - K-9 2.200 (As of 2.108 / r1109)  #
+# UNRELEASED - K-9 2.200 (As of 2.108 / r1109)
 
 ## User-visible features  ##
 
@@ -652,7 +648,7 @@
   * The closest thing to bulk delete for POP3.  Stupid POP3 has no multiple delete command, but at least we can index UIDs in one shot. - danapple0
    
 ## Internals  ##
-  * 
+
   * Implement Bao-Long's suggestion to modify LocalStore.purgeToVisibleLimit only to work on undeleted messages. - danapple0
   * Fixed error handling code when trying to view a message that does not exists This code was lost during the merge of issue4-1.x branch - baolongnt
   * Made K-9's code consistent with astyle - jessev
@@ -672,7 +668,7 @@
   * Add "deleted" to our default database indexes. (wants some query analysis at the SQLite level) - jessev
 
 ## Build  ##
-  * 
+
   * Get K-9 building on Java 1.5 again - jessev
   * Make build-beta name beta builds more correctly - jessev
   * give myself a release-to-gcode target - jessev
@@ -685,7 +681,7 @@
 
 
 ## Issues fixed  ##
-  * 
+
   * Issue 860 - danapple0
   * Issue 856 - danapple0
   * Issue 844 - danapple0
@@ -705,7 +701,7 @@
   * Issue 673 - danapple0
 
 
-# K-9 2.0 (Android 1.5, 1.6, 2.0)  #
+# K-9 2.0 (Android 1.5, 1.6, 2.0)
 
   * 2.000
     * *Push mail for IMAP accounts* using IMAP IDLE - danapple0
@@ -871,7 +867,7 @@
     * Fix for hand-entered email recipients containing non-ascii characters - ludovic.lange.android
 
 
-# K-9 0.x Release Notes  #
+# K-9 0.x Release Notes
   
   * 0.114 (r631) - May 22nd 2009
     * Fixed NullPointerException when trying to send message with to text body (attachment only for example) - baolongnt
