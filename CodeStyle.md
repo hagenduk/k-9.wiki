@@ -4,13 +4,22 @@ Indentation and formatting are enforced by software:
 
     find src/com/fsck/ -name \*.java | xargs astyle --style=ansi --mode=java --indent-switches --indent=spaces=4 --convert-tabs --unpad=paren
 
+
+
 Indentation for things outside src/com/fsck is to be left alone.
 
 We use Astyle 1.23
 
-When in doubt,  try to follow the Android code style guide but mainly the code style should be CONSISTENT for it to be readable.
+Try to follow the [http://source.android.com/source/code-style.html
+ Android code style guide] wherever possible, but as a volunteer project, please read their admonition:
 
-http://source.android.com/source/code-style.html
+> The rules below are not guidelines or recommendations, but strict rules. Contributions to Android generally will not be accepted if they do not adhere to these rules.
+
+as
+
+> We would very much like it if you would try not to deviate too wildly from this standard. If you do, it makes our lives a bit harder. But we'd rather work with you to get your code into shape than have you not contribute.
+
+
 
 ## EOL  ##
 We're trying to make sure all source and resource files consistently use LFs as line delimiters to avoid merge conflicts. For this someone should now and then run:
