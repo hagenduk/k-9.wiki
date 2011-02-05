@@ -2,7 +2,7 @@
 
 Indentation and formatting are enforced by software:
 
-    astyle --style=java --indent=spaces=4 --brackets=attach --convert-tabs --suffix=none --recursive --delete-empty-lines --unpad-paren --pad-header --pad-oper "src/com/fsck/k9/*.java"
+    astyle --style=java --indent=spaces=4 --brackets=attach --convert-tabs   --unpad-paren --pad-header --pad-oper --suffix=none --recursive "src/com/fsck/k9/*.java"
 
 We use Astyle 1.24
 
