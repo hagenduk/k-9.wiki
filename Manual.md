@@ -36,3 +36,4 @@ Table of contents:
   * Third-party application integration
   * Localization
 * Key bindings overview
+* [Frequently asked questions](FrequentlyAskedQuestions)
