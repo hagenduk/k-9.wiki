@@ -1,5 +1,6 @@
-# Products/Projects that are based on K-9 Mail  #
+# Products/Projects that are based on K-9 Mail
 
-* [http://code.google.com/p/vf-pamc/](http://code.google.com/p/vf-pamc/) - "A K9mail based android email client for the vodafone 360 mail service"
+* [vf-pamc](http://code.google.com/p/vf-pamc/) - "A K9mail based android email client for the vodafone 360 mail service"
 * Notion Ink Adam's mail client
-* [http://www.appbrain.com/app/k9-for-pure-widget/org.koxx.k9ForPureWidget](http://www.appbrain.com/app/k9-for-pure-widget/org.koxx.k9ForPureWidget) - A fork of K-9 for the proprietary "Pure Messaging Widget"
+* [K9 for Pure widget ](http://www.appbrain.com/app/k9-for-pure-widget/org.koxx.k9ForPureWidget) - A fork of K-9 for the proprietary "Pure Messaging Widget"
+* [Secure9 Mail](https://code.google.com/p/secure9mail/) - "Secure9 Mail is an email client built on K9 Mail v2.9. It adds 128 and 256 bit AES encryption, as well as key management and key agreement through the Diffie-Hellman protocol."
