@@ -35,6 +35,13 @@ Compatible file managers:
 Please use the `Back` key to leave all settings screens in order to trigger settings save.
 
 
+## Why does "Mark all messages as read" say that there are messages I can't see?
+    
+K-9 lets you choose to only sync the most recent messages to your phone.
+This particuar feature operates on all messages, even if you've chosen 
+to sync only the last 10 messages to your phone.
+
+
 ## K-9 is taking ages to fetch messages, help!
 
 Some device have very [inefficient storage](Storage). Try switching storage (3.400+ only).
