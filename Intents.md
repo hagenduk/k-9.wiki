@@ -44,7 +44,7 @@ Use the URI contained in the `com.fsck.k9.intent.action.EMAIL_RECEIVED` intent, 
 
 # Intent Actions Used
 
-## Intent.ACTION_GET_CONTENT
+## android.intent.action.GET_CONTENT
 
 Used to fetch attach files to email messages
 
@@ -52,6 +52,15 @@ Used to fetch attach files to email messages
 
 * [OI File Manager](http://www.openintents.org/en/node/159)
 
+## android.intent.action.SEND
+
+Used when a message is shared
+
+### EXTRAs
+
+Used in addition to the [documented EXTRAs](http://developer.android.com/reference/android/content/Intent.html#ACTION_SEND):
+
+* com.fsck.k9.intent.extra.SENDER - a String[] holding e-mail addresses of the senders of the original message (version 3.703 and later)
 
 # Intent Actions Provided
 
