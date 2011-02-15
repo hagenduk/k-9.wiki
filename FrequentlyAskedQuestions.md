@@ -46,6 +46,9 @@ to sync only the last 10 messages to your phone.
 
 Some device have very [inefficient storage](Storage). Try switching storage (3.400+ only).
 
+## I'm having some trouble with a lot of concurrent connections to my IMAP server 
+
+You've turned on "push" mail and marked a lot of folders for push. IMAP push requires one connection per folder.
 
 ## Why K-9 is using so much bandwidth to sync my POP mail?
 
