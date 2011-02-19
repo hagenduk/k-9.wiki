@@ -16,7 +16,7 @@ Table of contents:
   * Reading messages
   * Deleting messages
   * Moving messages
-* Working with folder classes
+* [Working with folder classes](WorkingWithClasses)
 * Composing messages
 * Integration with Android
 * [Settings](Manual-Settings)
