@@ -5,6 +5,9 @@
 This is a POP3 limitation: that protocol doesn't report/support READ/UNREAD status.
 IMAP addresses this limitation.
 
+## Why can't I move K-9 Mail to the SD card?
+
+Google doesn't let programs installed on SD run as services, which we need to do in order to be able to fetch your mail.
 
 ## How do I change my Signature?
 
