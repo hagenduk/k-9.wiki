@@ -9,6 +9,16 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Mentor(s) interested in this project''': include a name and email address here if applicable.  You can propose an idea without necessarily being willing to mentor it.
 
 
+
+== Undo ==
+
+* '''Description''': undo for operations like delete/archive/send(?).
+* '''Requires''': knowledge of Java and the Android SDK
+* '''Difficulty''': medium
+* '''Mentor(s) interested in this project''': Jesse Vincent <ejesse@fsck.com>
+
+
+
 == Overhaul database ==
 
 * '''Description''': Overhaul database to enable the following features:
