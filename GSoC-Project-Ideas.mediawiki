@@ -47,3 +47,23 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Difficulty''': hard
 * '''Mentor(s) interested in this project''':
 ** cketti &lt;cketti (at) gmail (dot) com&gt; (might apply as student, though)
+
+== Implement missing IMAP features/extensions ==
+
+* '''Description''': There are some IMAP features we don't fully support yet. Also there exist a lot of IMAP extensions that could make life easier, especially on a mobile device. WIP
+** UIDVALIDITY handling
+** support for using different namespaces at the same time
+** enable creation/deletion/renaming of mailboxes (folders) (needs UI support)
+** enable (un)subscribing to folders (needs UI support)
+** server-side search (needs UI adjustments?)
+** support non-standard flags (needs UI support)
+** improve IMAP parser (add some context-sensitivity)
+** use NOTIFY extension if available
+** make use of UIDPLUS extension if available
+** use CATENATE extension (rfc4469) when storing a forwarded message with attachments in the sent folder
+* link to a bugreport or feature request if one exists.
+* '''Requires''': knowledge of Java and the Android SDK
+* '''Difficulty''': medium
+* '''Mentor(s) interested in this project''':
+** cketti
+
