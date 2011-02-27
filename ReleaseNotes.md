@@ -1,5 +1,37 @@
 #Release Notes
 
+# K-9 Mail 3.603 (February 27, 2011)
+
+## User Interface
+
+* Explicitly set focus to "To:" input field when composing or forwarding a message.
+
+## Sending Mail
+
+ * Don't double-quote empty strings in From addresses to deal with certain cranky servers
+
+## Connectivity
+
+ * Use SslCertificate that is part of the official Android API instead of BouncyCastle's X509Name (which is not shipped in Android 3.0) to verify domain names for SSL/TLS connections.
+
+## Exchange
+
+ * Several protocol fixes
+
+## IMAP
+
+ * Fix a bug with partitioning of IMAP FETCH commands
+
+## SMTP
+
+* Change our technique for sending \r\n at the end of SMTP commands to deal with a weird failure on honeycomb
+
+# K-9 Mail 3.601 (February 7, 2011)
+
+## Composing Mail
+
+ *  Add button to allow editing of quoted message in HTML mode by dropping user back to text mode.
+
 # K-9 Mail 3.600 (February 2, 2011)
 
 ## Settings
