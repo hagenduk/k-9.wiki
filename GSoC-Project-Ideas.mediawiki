@@ -8,16 +8,12 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Difficulty''': easy/medium/hard
 * '''Mentor(s) interested in this project''': include a name and email address here if applicable.  You can propose an idea without necessarily being willing to mentor it.
 
-
-
 == Undo ==
 
 * '''Description''': undo for operations like delete/archive/send(?).
 * '''Requires''': knowledge of Java and the Android SDK
 * '''Difficulty''': medium
 * '''Mentor(s) interested in this project''': Jesse Vincent jesse@fsck.com
-
-
 
 == Overhaul database ==
 
@@ -68,7 +64,6 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Mentor(s) interested in this project''':
 ** cketti
 
-
 == Improve security & privacy ==
 
 * database encryption (optional)
@@ -76,12 +71,17 @@ While students are welcome to apply with their own well-formed project ideas, he
 * prompt for server passwords and don't store them in the database (optional)
 * SSL/TLS: warn on every certificate change, show certificate details (especially the fingerprint) (optional)
 
-
 == Proper error reporting ==
 
 See "State and error reporting" here: [[Feature-sketch-pad]]
 
-
 == Setup wizard & auto-configuration ==
 
 * similar to Mozilla's auto-configuration
+
+== Microsoft Exchange ActiveSync Support == 
+
+* '''Description:''' K-9 is currently using WebDAV for Exchange support, which is very difficult to implement in a manner that supports all Exchange deployments. It is also obsolete as of version 2010. We would like to port the EAS support in the AOSP mail app to K-9.
+* '''Requires''': Knowledge of Java and the Android SDK. Basic Exchange knowledge would also be beneficial.
+* '''Difficulty''': Hard (scope currently unknown)
+* '''Mentor(s) interested in this project''': Kris Wong &lt;kris.p.wong at gmail dot com&gt;
