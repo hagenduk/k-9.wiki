@@ -68,3 +68,20 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Mentor(s) interested in this project''':
 ** cketti
 
+
+== Improve security & privacy ==
+
+* database encryption (optional)
+* secure application with password (even with unencrypted database) (optional)
+* prompt for server passwords and don't store them in the database (optional)
+* SSL/TLS: warn on every certificate change, show certificate details (especially the fingerprint) (optional)
+
+
+== Proper error reporting ==
+
+See "State and error reporting" here: [[Feature-sketch-pad]]
+
+
+== Setup wizard & auto-configuration ==
+
+* similar to Mozilla's auto-configuration
