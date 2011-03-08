@@ -70,6 +70,8 @@ While students are welcome to apply with their own well-formed project ideas, he
 * secure application with password (even with unencrypted database) (optional)
 * prompt for server passwords and don't store them in the database (optional)
 * SSL/TLS: warn on every certificate change, show certificate details (especially the fingerprint) (optional)
+* '''Mentor(s) interested in this project''':
+** achen
 
 == Proper error reporting ==
 
