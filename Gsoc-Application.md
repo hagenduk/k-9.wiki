@@ -51,60 +51,24 @@ Gtalk:
 
 Background  
 
-    * what are you studying? what
-classes have you learned a lot from?
+* What are you studying? what classes have you learned a lot from?
+* Do you have any relevant programming experience or sample code? (it's not the end of the world if you don't) 
+* Are you familiar with how open source projects work together? if you've written code for any, tell us; if not, tell us how you've been otherwise involved (ex. helping newbies on mailing lists, organizing installfests, etc.) 
+* Whether or not you're an experienced programmer, tell us about a major non-programming project you've worked on
+* What platform (operating system, distro etc.) do you use to code?  What do you like about it?
+* What programming languages are you comfortable writing in? Note which are your two favourites.  If you only have one favourite that's ok too.
+* Tell us a bit about your work experience; you can include a resume if you'd like, or just summarize the interesting parts 
 
-    * do you have any relevant
-programming experience or sample code?
-(it's not the end of the world if you
-don't) 
+### Project
 
-    * are you familiar with how open
-source projects work together? if you've
-written code for any, tell us; if not,
-tell us how you've been otherwise
-involved (ex. helping newbies on mailing
-lists, organizing installfests, etc.) 
+* Which of our projects are you interested in, or what awesome idea do you have that we didn't think of?  We're open to either. 
+* What do you hope to bring to the project? 
+* What do you hope to achieve? Write up:
+  1. a draft schedule for the summer 
+  2. a description of the scope of what you want to take on (deliverables)
+  3. some ideas on where you expect problems or can see things being time-consuming
 
-    * whether or not you're an
-experienced programmer, tell us about a
-major non-programming project you've
-worked on
-
-    * what platform (operating system,
-distro etc.) do you use to code?
-
-    * what programming languages are you
-comfortable writing in? Note which are
-your two favourites.  If you only have
-one favourite that's ok too. 
-
-    * tell us a bit about your work
-experience; you can include a resume if
-you'd like, or just summarize the
-interesting parts 
-
-Project
-
-    * Which of our projects are you
-interested in, or what awesome idea do
-you have that we didn't think of?  We're
-open to either. 
-
-    * What do you hope to bring to the
-project? 
-
-    * What do you hope to achieve? Write up:
-         1. a draft schedule for the summer 
-         2. a description of the scope
-of what you want to take on (deliverables)
-         3. some ideas on where you
-expect problems or can see things being
-time-consuming
-
-
-
-Pre-proposal Assignment
+### Pre-proposal Assignment
 
 Students are expected to have installed
 Eclipse with the Android libraries,
@@ -112,32 +76,27 @@ forked K-9 on Github, and submitted a
 "hello world" patch to a branch.
 
 
-Commitment
+### Commitment
 These are the things we need you to
 agree to in order for your project to
 succeed:
 
-    * be willing to devote a minimum of
-30 hours per week to this project
-    * send weekly progress updates (we
-will provide a template)
-    * tell us when you're struggling or
-stuck
-    * no really, tell us - we'll help
-    * check your code in often
+* be willing to devote a minimum of 30 hours per week to this project
+* send weekly progress updates (we will provide a template)
+* tell us when you're struggling or stuck
+* no really, tell us - we'll help
+* check your code in often
 
 In return, we promise to:
 
-    * answer your questions promptly and
-provide a supportive environment
-    * make sure our infrastructure works
-for you
-    * have a weekly chat (voice or text,
-whichever the student prefers) to talk
-about your progress and help make sure
+* answer your questions promptly and provide a supportive environment
+* make sure our infrastructure works for you
+* have a weekly interactive chat (voice or text, whichever you prefer) to talk about your progress and help make sure
 you're not stuck
 
 Do you agree to this commitment?
+
+
 
 
 ## How did you select mentors? Be specific.
