@@ -14,18 +14,18 @@ The parts of K-9 that connect and authenticate with Exchange where rewritten in 
 0. On the next screen, press the 'Exchange (WebDAV)' button.
 0. Enter your Exchange server configuration as follows:
    * **Username**: `domain\username`
-   * **WebDAV (Exchange) server**: `mail.company.com`
+   * **Exchange server**: `mail.company.com`
    * **Security type**: select your security type, hopefully 'SSL (always)'
    * **Port**: populated automatically
- 
-   The following options are "advanced" options, and most users should not need to change them from the defaults.
 
-   * **WebDAV (Exchange) path**: defaults to `/Exchange`
-   * **Authentication path**: defaults to `/exchweb/bin/auth/owaauth.dll`, `/owa/auth/owaauth.dll` has also been verified to work
-   * **Mailbox path**: enter your mailbox alias only if it differs from your username
+   The following options are "advanced" options, and most users should not need to change them from the defaults.
+   * **Mailbox alias**: enter your mailbox alias only if it differs from your username
+   * **OWA path**: leave this field blank - defaults to `/Exchange`
+   * **Authentication path**: leave this field blank - defaults to `/exchweb/bin/auth/owaauth.dll`
+
+NOTE: If you enter values into either 'OWA path' or 'Authentication path' and then open an issue, the first thing I will tell you is to leave them blank. Please, save me the trouble.
 
 If you receive a 501 error in your logcat output after K-9 authenticates successfully, try setting your 'Mailbox path' to your email address. This appears to be necessary for Exchange 2007 installs that where not migrated from Exchange 2003. Note that WebDAV is not enabled by default on the Exchange server in this scenario and must be enabled for K-9 to work.
-
 
 # Versions prior to 3.400  #
 
