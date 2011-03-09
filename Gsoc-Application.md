@@ -2,9 +2,11 @@ Name: K-9 Mail
 
 Description:
 
-K-9 is an opensource email client based on the Email application shipped with the initial release of Android.
+K-9 Mail is an open-source e-mail client with search, IMAP push email, multi-folder sync, flagging, filing, signatures, bcc-self, PGP, mail on SD & more!  It is based on the Email application shipped with the initial release of Android.
 
-K-9 is focused on making it easy to chew through large volumes of email. It's our hope that K9 leads to improvements in the core Android mail client.
+K-9 supports IMAP, POP3 and Exchange 2003/2007 (with WebDAV).
+
+With over 800,000 downloads and 350,000 active users, K-9 mail has a large, enthusiastic installbase.  It can be obtained from the Android Market here: <https://market.android.com/details?id=com.fsck.k9&feature=search_result>
 
 Homepage: https://github.com/k9mail
 
