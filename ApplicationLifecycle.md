@@ -40,7 +40,11 @@ Currently this is quite expensive as we open the database to read the global set
 
 ## MailService
 
-...
+Handles starting the poll service to check mail, canceling alarm timer to check mail, resetting push/poll schedule, restarting push, reschedule poll, refresh push connection, connectivity change.
+
+### Drawbacks
+
+Uses BootReceiver.scheduleIntent() which in turn sends a broadcast intent to itself to set an alarm timer to check for mail.
 
 ## PollService
 
