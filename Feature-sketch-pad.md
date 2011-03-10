@@ -23,6 +23,7 @@ This is a page intended for developers to sketch and discuss ideas for new featu
 * Uploading (e.g. a draft) progress
 * Pending actions
 * Compacting account
+* Attachment download progress
 
 **UI elements:**
 
