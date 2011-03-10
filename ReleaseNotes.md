@@ -1,5 +1,17 @@
 #Release Notes
 
+# K-9 Mail 3.604 (March 8, 2011)
+
+## Sending Mail
+
+* When an SMTP server sends a "permanent failure" error, K-9 stops trying to send the message
+* When K-9 fails to deliver a message 5 times in a row, K-9 will now wait until the app stops and starts before trying again
+* Error messages sent by SMTP servers should now actually be shown to the user in the Android Notification
+
+## IMAP
+
+* Slightly correct an IMAP command that made certain cranky servers cranky
+
 # K-9 Mail 3.603 (February 27, 2011)
 
 ## User Interface
