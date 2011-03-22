@@ -16,6 +16,8 @@ If you're interested in contributing, please [drop us a line](http://groups.goog
 
 Developers: Join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9).
 
+If you're interested in applying to the Google Summer of Code for K-9, have a look at [[GSoC-Project-Ideas]]
+
 ----
 Download K-9 Mail from the Android Market: 
 
