@@ -70,6 +70,7 @@ While students are welcome to apply with their own well-formed project ideas, he
 * secure application with password (even with unencrypted database) (optional)
 * prompt for server passwords and don't store them in the database (optional)
 * SSL/TLS: warn on every certificate change, show certificate details (especially the fingerprint) (optional)
+* check revocation state of certificates (in light of recent events: [[https://blog.torproject.org/blog/detecting-certificate-authority-compromises-and-web-browser-collusion]] and [[http://www.comodo.com/Comodo-Fraud-Incident-2011-03-23.html]])
 * '''Mentor(s) interested in this project''':
 ** achen
 
