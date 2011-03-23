@@ -49,7 +49,7 @@ To show the utility of the various modes, it is probably best to show some use c
 I want to see just my Inbox, Janet and Carl folders, and want all of those to be automatically synchronized. (Imagine I have 100 other folders that I do not want to see.)
 
 <table>
-<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </   td><td> *John* </td></tr>
+<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </td><td> *John* </td></tr>
 <tr><td> *Display mode/class* </td><td> _Only 1st Class folders_ </td><td> _1st Class_ </td><td> _1st Class_ </td><td> _1st Class_ </td><td> _None_ </td></tr>
 <tr><td> *Sync mode/class* </td><td> _Only 1st Class folders_{{{*}}} </td><td> _Same as display  class_ </td><td> _Same as display class_ </td><td> _Same as display class_ </td><td> _Same as    display class_ </td></tr>
 </table>
@@ -63,8 +63,8 @@ I want to see just my Inbox, Janet and Carl folders, and want all of those to be
 I want to see and sync all of the folders, except for Carl. (Imagine I have 100 other folders I want to see.)
 
 <table>
-<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </   td><td> *John* </td></tr>
-<tr><td> *Display mode/class* </td><td> _All except 2nd Class Folders_ </td><td> _None_ </       td><td> _None_ </td><td> _2nd Class_ </td><td> _None_ </td></tr>
+<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </td><td> *John* </td></tr>
+<tr><td> *Display mode/class* </td><td> _All except 2nd Class Folders_ </td><td> _None_ </td><td> _None_ </td><td> _2nd Class_ </td><td> _None_ </td></tr>
 <tr><td> *Sync mode/class* </td><td> _All except 2nd Class Folders_ </td><td> _Same as display   class_ </td><td> _Same as display class_ </td><td> _Same as display class_ </td><td> _Same as    display class_ </td></tr>
 </table>
 
@@ -76,7 +76,7 @@ I want to see only my Inbox, Carl and John folders, but I do not want the Carl f
 
 
 <table>
-<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </   td><td> *John* </td></tr>
+<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </td><td> *John* </td></tr>
 <tr><td> *Display mode/class* </td><td> _Only 1st Class folders_ </td><td> _1st Class_ </td><td> _None_ </td><td> _1st Class_ </td><td> _1st Class_ </td></tr>
 <tr><td> *Sync mode/class* </td><td> _Only 1st Class folders_ </td><td> _Same as display class_  </td><td> _Same as display class_ </td><td> _2nd Class_ </td><td> _Same as display class_ </td></tr>
 </table>
@@ -88,7 +88,7 @@ I want to see only my Inbox, Carl and John folders, but I do not want the Carl f
 I want to normally only see my Carl and Janet folders, often want to see my Inbox, but never want to see my John folder.  All displayed folders are automatically synchronized.
 
 <table>
-<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </   td><td> *John* </td></tr>
+<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </td><td> *John* </td></tr>
 <tr><td> *Display mode/class* </td><td> _Only 1st Class folders_{{{*}}} </td><td> _2nd Class_ </ td><td> _1st Class_ </td><td> _1st Class_ </td><td> _None_ </td></tr>
 <tr><td> *Sync mode/class* </td><td> _1st and 2nd Class folders_ </td><td> _Same as display      class_ </td><td> _Same as display class_ </td><td> _Same as display class_ </td><td> _Same as    display class_ </td></tr>
 </table>
@@ -102,8 +102,8 @@ I want to normally only see my Carl and Janet folders, often want to see my Inbo
 I want to normally only see my Carl and Janet folders, often want to see my Inbox, never want to see my John folder, but only Carl and Janet are automatically synchronized.
 
 <table>
-<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </   td><td> *John* </td></tr>
-<tr><td> *Display mode/class* </td><td> _Only 1st Class folders_{{{*}}} </td><td> _2nd Class_ </ td><td> _1st Class_ </td><td> _1st Class_ </td><td> _None_ </td></tr>
+<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </td><td> *John* </td></tr>
+<tr><td> *Display mode/class* </td><td> _Only 1st Class folders_{{{*}}} </td><td> _2nd Class_ </td><td> _1st Class_ </td><td> _1st Class_ </td><td> _None_ </td></tr>
 <tr><td> *Sync mode/class* </td><td> _Only 1st Class folders_ </td><td> _Same as display class_  </td><td> _Same as display class_ </td><td> _Same as display class_ </td><td> _Same as display   class_ </td></tr>                                                                                
 </table>
 
