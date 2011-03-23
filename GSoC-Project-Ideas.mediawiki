@@ -81,6 +81,7 @@ See "State and error reporting" here: [[Feature-sketch-pad]]
 == Setup wizard & auto-configuration ==
 
 * similar to Mozilla's auto-configuration
+* see [[issue 2331|https://code.google.com/p/k9mail/issues/detail?id=2331]]
 
 == Microsoft Exchange ActiveSync Support == 
 
