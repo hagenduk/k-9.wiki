@@ -48,9 +48,12 @@ To show the utility of the various modes, it is probably best to show some use c
 
 I want to see just my Inbox, Janet and Carl folders, and want all of those to be automatically synchronized. (Imagine I have 100 other folders that I do not want to see.)
 
-|| *Setting* || *Account* || *Inbox* || *Janet* || *Carl* || *John* ||
-|| *Display mode/class* || _Only 1st Class folders_ || _1st Class_ || _1st Class_ || _1st Class_ || _None_ ||
-|| *Sync mode/class* || _Only 1st Class folders_{{{*}}} || _Same as display class_ || _Same as display class_ || _Same as display class_ || _Same as display class_ ||
+<table>
+<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </   td><td> *John* </td></tr>
+<tr><td> *Display mode/class* </td><td> _Only 1st Class folders_ </td><td> _1st Class_ </td><td> _1st Class_ </td><td> _1st Class_ </td><td> _None_ </td></tr>
+<tr><td> *Sync mode/class* </td><td> _Only 1st Class folders_{{{*}}} </td><td> _Same as display  class_ </td><td> _Same as display class_ </td><td> _Same as display class_ </td><td> _Same as    display class_ </td></tr>
+</table>
+
 
 {{{*}}} You could use All, instead, for the Account "Folder sync mode", because only displayed folders are automatically synchronized. However, if you switched to displaying all folders, K-9 would then automatically sync all folders, which might be time consuming and battery draining.
 
@@ -59,9 +62,12 @@ I want to see just my Inbox, Janet and Carl folders, and want all of those to be
 
 I want to see and sync all of the folders, except for Carl. (Imagine I have 100 other folders I want to see.)
 
-|| *Setting* || *Account* || *Inbox* || *Janet* || *Carl* || *John* ||
-|| *Display mode/class* || _All except 2nd Class Folders_ || _None_ || _None_ || _2nd Class_ || _None_ ||
-|| *Sync mode/class* || _All except 2nd Class Folders_ || _Same as display class_ || _Same as display class_ || _Same as display class_ || _Same as display class_ ||
+<table>
+<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </   td><td> *John* </td></tr>
+<tr><td> *Display mode/class* </td><td> _All except 2nd Class Folders_ </td><td> _None_ </       td><td> _None_ </td><td> _2nd Class_ </td><td> _None_ </td></tr>
+<tr><td> *Sync mode/class* </td><td> _All except 2nd Class Folders_ </td><td> _Same as display   class_ </td><td> _Same as display class_ </td><td> _Same as display class_ </td><td> _Same as    display class_ </td></tr>
+</table>
+
 
 
 ### Use case 3: A few folders, only some automatically synchronized  ###
@@ -69,18 +75,24 @@ I want to see and sync all of the folders, except for Carl. (Imagine I have 100 
 I want to see only my Inbox, Carl and John folders, but I do not want the Carl folder to be automatically synchronized.
 
 
-|| *Setting* || *Account* || *Inbox* || *Janet* || *Carl* || *John* ||
-|| *Display mode/class* || _Only 1st Class folders_ || _1st Class_ || _None_ || _1st Class_ || _1st Class_ ||
-|| *Sync mode/class* || _Only 1st Class folders_ || _Same as display class_ || _Same as display class_ || _2nd Class_ || _Same as display class_ ||
+<table>
+<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </   td><td> *John* </td></tr>
+<tr><td> *Display mode/class* </td><td> _Only 1st Class folders_ </td><td> _1st Class_ </td><td> _None_ </td><td> _1st Class_ </td><td> _1st Class_ </td></tr>
+<tr><td> *Sync mode/class* </td><td> _Only 1st Class folders_ </td><td> _Same as display class_  </td><td> _Same as display class_ </td><td> _2nd Class_ </td><td> _Same as display class_ </td></tr>
+</table>
+
 
 
 ### Use case 4: A few core folders, sometimes a few more  ###
 
 I want to normally only see my Carl and Janet folders, often want to see my Inbox, but never want to see my John folder.  All displayed folders are automatically synchronized.
 
-|| *Setting* || *Account* || *Inbox* || *Janet* || *Carl* || *John* ||
-|| *Display mode/class* || _Only 1st Class folders_{{{*}}} || _2nd Class_ || _1st Class_ || _1st Class_ || _None_ ||
-|| *Sync mode/class* || _1st and 2nd Class folders_ || _Same as display class_ || _Same as display class_ || _Same as display class_ || _Same as display class_ ||
+<table>
+<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </   td><td> *John* </td></tr>
+<tr><td> *Display mode/class* </td><td> _Only 1st Class folders_{{{*}}} </td><td> _2nd Class_ </ td><td> _1st Class_ </td><td> _1st Class_ </td><td> _None_ </td></tr>
+<tr><td> *Sync mode/class* </td><td> _1st and 2nd Class folders_ </td><td> _Same as display      class_ </td><td> _Same as display class_ </td><td> _Same as display class_ </td><td> _Same as    display class_ </td></tr>
+</table>
+
 
 {{{*}}} To easily show the Inbox, and the imaginary other folders I want to sometimes see, just change the Account's "Folder display mode" to _1st and 2nd Class folders_.
 
@@ -89,9 +101,11 @@ I want to normally only see my Carl and Janet folders, often want to see my Inbo
 
 I want to normally only see my Carl and Janet folders, often want to see my Inbox, never want to see my John folder, but only Carl and Janet are automatically synchronized.
 
-|| *Setting* || *Account* || *Inbox* || *Janet* || *Carl* || *John* ||
-|| *Display mode/class* || _Only 1st Class folders_{{{*}}} || _2nd Class_ || _1st Class_ || _1st Class_ || _None_ ||
-|| *Sync mode/class* || _Only 1st Class folders_ || _Same as display class_ || _Same as display class_ || _Same as display class_ || _Same as display class_ ||
+<table>
+<tr><td> *Setting* </td><td> *Account* </td><td> *Inbox* </td><td> *Janet* </td><td> *Carl* </   td><td> *John* </td></tr>
+<tr><td> *Display mode/class* </td><td> _Only 1st Class folders_{{{*}}} </td><td> _2nd Class_ </ td><td> _1st Class_ </td><td> _1st Class_ </td><td> _None_ </td></tr>
+<tr><td> *Sync mode/class* </td><td> _Only 1st Class folders_ </td><td> _Same as display class_  </td><td> _Same as display class_ </td><td> _Same as display class_ </td><td> _Same as display   class_ </td></tr>                                                                                
+</table>
 
 {{{*}}} To easily show the Inbox, and the imaginary other folders I want
 to sometimes see, just change the Account's "Folder display mode" to
