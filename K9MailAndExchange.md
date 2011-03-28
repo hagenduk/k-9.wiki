@@ -19,13 +19,13 @@ The parts of K-9 that connect and authenticate with Exchange where rewritten in 
    * **Port**: populated automatically
 
    The following options are "advanced" options, and most users should not need to change them from the defaults.
-   * **Mailbox alias**: enter your mailbox alias only if it differs from your username
+   * **Mailbox alias**: I have found that you should typically set this to your email address. Leaving it blank will use your username, which also works for some Exchange installations.
    * **OWA path**: leave this field blank - defaults to `/Exchange`
    * **Authentication path**: leave this field blank - defaults to `/exchweb/bin/auth/owaauth.dll`
 
-NOTE: If you enter values into either 'OWA path' or 'Authentication path' and then open an issue, the first thing I will tell you is to leave them blank. Please, save me the trouble.
+NOTE: Setting your 'OWA path' to "owa" is incorrect! If you enter values into either 'OWA path' or 'Authentication path' and then open an issue, the first thing I will tell you is to leave them blank. Please, save me the trouble.
 
-If you receive a 501 error in your logcat output after K-9 authenticates successfully, try setting your 'Mailbox path' to your email address. This appears to be necessary for Exchange 2007 installs that where not migrated from Exchange 2003. Note that WebDAV is not enabled by default on the Exchange server in this scenario and must be enabled for K-9 to work.
+If you receive a 501 error in your logcat output after K-9 authenticates successfully, try setting your 'Mailbox alias' to your email address. Note that WebDAV is not enabled by default on Exchange server 2007, and must be enabled for K-9 to work. If you receive a 403 error in your logcat output, chances are WebDAV has not been enabled.
 
 # Versions prior to 3.400  #
 
