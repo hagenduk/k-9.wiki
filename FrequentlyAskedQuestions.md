@@ -5,6 +5,14 @@
 This is a POP3 limitation: that protocol doesn't report/support READ/UNREAD status.
 IMAP addresses this limitation.
 
+## How do I get back to the accounts overview screen?
+
+If you see a list of mails inside of a folder and you want to get back to the overview screen, you have to
+
+* Press the menu button
+* Select "More"
+* Select "Accounts"
+
 ## Why can't I move K-9 Mail to the SD card?
 
 Google doesn't let programs installed on SD run as services, which we need to do in order to be able to fetch your mail.
