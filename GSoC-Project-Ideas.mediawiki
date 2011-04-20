@@ -38,6 +38,7 @@ While students are welcome to apply with their own well-formed project ideas, he
 * Issue tracker:
 ** [[Issue 258|https://code.google.com/p/k9mail/issues/detail?id=258]]
 ** [[Issue 631|https://code.google.com/p/k9mail/issues/detail?id=631]]
+** [[Issue 641|https://code.google.com/p/k9mail/issues/detail?id=641]]
 ** [[Issue 2017|https://code.google.com/p/k9mail/issues/detail?id=2017]]
 ** [[Issue 17|https://code.google.com/p/k9mail/issues/detail?id=17]]
 ** [[Issue 2160|https://code.google.com/p/k9mail/issues/detail?id=2160]]
