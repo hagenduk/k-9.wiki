@@ -1,0 +1,632 @@
+
+# Status and Scheduling information for GSoC 2011
+
+SoC students/mentors. You're responsible for filling in your report or evaluation within 3 days after the end of the week.  
+
+If you have other commitments that will prevent you from being around during a given week, please note them below.
+
+
+# May
+
+## May 1 - May 7
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+
+## May 8 - May 14
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## May 15 - May 21
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## May 22 - May 28
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+
+# June
+
+## May 29 - June 4
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## June 5 - June 11
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## June 12 - June 18
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## June 19 - June 25
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+
+# July
+
+## June 26 - July 2
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## July 3 - July 9
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## July 10 - July 16
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## July 17 - July 23
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## July 24 - July 30
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+
+# August
+
+## July 31 - August 6
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## August 7 - August 13
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## August 14 - August 20
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## August 21 - August 27
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
+## August 28 - August 31
+
+### m_vitaly
+
+*no report yet*
+
+### wongk
+
+*no evaluation yet*
+
+### dzan 
+
+*no report yet*
+
+### obra
+
+*no evaluation yet*
+
+### m1k3y
+
+*no report yet*
+
+### achen
+
+*no evaluation yet*
+
+### cketti
+
+*no report yet*
+
+### hypatia
+
+*no evaluation yet*
+
