@@ -1,3 +1,5 @@
+= Projects =
+
 For 2011, we have four Google Summer of Code projects:
 
 [[Microsoft Exchange ActiveSync Support]]
@@ -15,3 +17,5 @@ Mentor: Jesse Vincent (obra)
 [[Overhaul database schema and abstraction layer]]
 Christian Ketterer (cketti)
 Mentor: Leigh Honeywell (hypatia)
+
+= Status =
