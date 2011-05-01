@@ -1,4 +1,4 @@
-= Projects =
+# Projects
 
 For 2011, we have four Google Summer of Code projects:
 
@@ -18,4 +18,6 @@ Mentor: Jesse Vincent (obra)
 Christian Ketterer (cketti)
 Mentor: Leigh Honeywell (hypatia)
 
-= Status =
+# Status and Schedule
+
+Student and mentor status reports and scheduling notes: [[GSoC-2011-Status]]
