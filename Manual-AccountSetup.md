@@ -1,4 +1,4 @@
-Obviously, to use an email client, you have to tell it about the mailboxes you want it to connect to.  We'll go through the basics here, and then go into more detail.
+Obviously, to use an email client, you have to tell it about the mailboxes you want it to connect to.  We'll go through the basics here, and then go into more detail on this page and a few others.
 
 As usual with this sort of walk through, we'll assume that you already have an existing mailbox on a mail server somewhere receiving mail for you, and that you're 'attaching' to that mailbox with K-9 -- K-9 is not itself a mail server, and cannot receive mail directly from remote servers on the Internet.
 
