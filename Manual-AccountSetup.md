@@ -2,7 +2,7 @@ Obviously, to use an email client, you have to tell it about the mailboxes you w
 
 As usual with this sort of walk through, we'll assume that you already have an existing mailbox on a mail server somewhere receiving mail for you, and that you're 'attaching' to that mailbox with K-9 -- K-9 is not itself a mail server, and cannot receive mail directly from remote servers on the Internet.
 
-For each mailbox you want to attach to, you'll need to know the type (POP3, IMAP4, or Exchange/WebDAV; WebDAV support is available in Exchange 2007, 2003, and possibly 2000), your full email address and the password set on the mailbox by the adminstrator; you may also need to know the fully-qualified domain names for the servers through which you send and receive mail; K-9 presently has a built-in table of these for some well known domains.  A Google Summer of Code '11 project to add more heuristic-based guessing capability and lookups to the Mozilla ISPdb is scheduled to extend this.
+For each mailbox you want to attach to, you'll need to know the type (POP3, IMAP4, or Exchange/WebDAV; WebDAV support is available in Exchange 2007, 2003, and possibly 2000), your full email address and the password set on the mailbox by the adminstrator; you may also need to know the [fully-qualified domain names](Glossary-FQDN) for the servers through which you send and receive mail; K-9 presently has a built-in table of these for some well known domains.  A Google Summer of Code '11 project to add more heuristic-based guessing capability and lookups to the Mozilla ISPdb is scheduled to extend this.
 
 # Setting up an email account
 
