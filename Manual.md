@@ -12,7 +12,7 @@ Table of contents:
   * WebDAV (Exchange)
   * Security
 * Getting started
-* Managing your mail
+* [Managing your mail](Manual-ManagingMail)
   * Reading messages
   * Deleting messages
   * Moving messages
