@@ -10,7 +10,7 @@ When starting K-9 Mail for the first time you are greeted with a welcome screen.
 
 [[/screenshots/smaller/welcome_screen.png|align=left]]
 
-If you've already set up K-9 Mail, and you want to add an additional mailbox account, press the menu button and select "Add account"
+Alternatively, if you've already set up K-9 Mail, and you want to add an additional mailbox account, go to the [Home Screen](Manual-HomeScreen), tap the menu button and select "Add account"
 
 [[/screenshots/smaller/account_list_add_account.png|align=left]]
 
