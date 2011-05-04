@@ -1,7 +1,7 @@
 Table of contents:
 
 * Introduction
-  * [What is K-9 Mail]?
+  * [What is K-9 Mail](Manual-Whatis)?
   * History
   * [Features](FeatureList)
   * Contributors
