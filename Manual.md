@@ -1,12 +1,12 @@
 Table of contents:
 
 * Introduction
-  * [[What is K-9 Mail?]]
+  * What is K-9 Mail?
   * History
-  * [[Features]](FeatureList)
+  * [Features](FeatureList)
   * Contributors
 * Installing K-9 Mail
-* [[Setting up an email account]](Manual-AccountSetup)
+* [Setting up an email account](Manual-AccountSetup)
   * IMAP
   * POP3
   * WebDAV (Exchange)
@@ -16,24 +16,24 @@ Table of contents:
   * Reading messages
   * Deleting messages
   * Moving messages
-* [[Working with folder classes]](WorkingWithClasses)
+* [Working with folder classes](WorkingWithClasses)
 * Composing messages
 * Integration with Android
-* [[Settings]](Manual-Settings)
-  * [[Global settings]](Manual-GlobalSettings)
-  * [[Account settings]](Manual-AccountSettings)
-  * [[Folder settings]](Manual-FolderSettings)
-* [[Community]](Manual-Community)
+* [Settings](Manual-Settings)
+  * [Global settings](Manual-GlobalSettings)
+  * [Account settings](Manual-AccountSettings)
+  * [Folder settings](Manual-FolderSettings)
+* [Community](Manual-Community)
   * Mailing list
   * IRC
 * Debugging
-  * [[Recording a debug log]](LoggingErrors)
+  * [Recording a debug log](LoggingErrors)
   * Getting the message source
   * Reporting a bug
 * Development
-  * [[How to build K-9 Mail]](BuildingK9)
+  * [How to build K-9 Mail](BuildingK9)
   * Code style
   * Third-party application integration
   * [[Localization]]
 * Key bindings overview
-* [[Frequently asked questions]](FrequentlyAskedQuestions)
+* [Frequently asked questions](FrequentlyAskedQuestions)
