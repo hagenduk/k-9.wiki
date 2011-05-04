@@ -6,4 +6,4 @@ It supports multiple mailboxes, each independently -- and extensively -- configu
 
 And yes, it's named after the dog.  RIP Elisabeth Sladen.
 
-[ It's an exceptionally cool program, with -- as usual in the FOSS world, weak user documentation.  I'll be putting some work into that in the next week or two.  I have to contribute somehow, since I can't write code. :-) --Baylink 4May11 ]
+[ It's an exceptionally cool program, with -- as usual in the FOSS world, weak user documentation.  I'll be putting some work into that in the next week or two.  I have to contribute somehow, since I can't write code. :-)  If I've incorrectly extracted any facts from the available universe, well, it's a wiki: correct them.  --Baylink 4May11 ]
