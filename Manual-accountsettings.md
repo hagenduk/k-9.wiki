@@ -20,7 +20,7 @@ Many of the settings in K-9 Mail can be customised for each account, and are the
 ### Manage identities
 ### Message Format
 ### Reply quoting style
-Defines your preference for the format in which the quoted text of the message you are replying to will appear fro the following 2 options:
+Defines your preference for the format in which the quoted text of the message you are replying to will appear from the following options:
 
 * Prefix (like Gmail, Pine) - The quoted text appears below a one line header in the format "Sender's Name <'user@domain.TLD'> wrote:".
 
