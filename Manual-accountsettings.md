@@ -1,7 +1,7 @@
 # K-9 Account Settings
 This part of the K-9 Manual is incomplete. It will cover the various sections of the *Account Settings* panel.
 
-Many of the settings in K-9 Mail can be customised for each account, and are therefore located under *Account Settings*. To open them:
+Many of the settings in K-9 Mail can be customized for each account, and are therefore located under *Account Settings*. To open them:
 
 * If you're in the Accounts List view, long-tap the account you want to configure, then select *Account Settings*.
 * If you're in a folder list or message list, select *Menu*, *More*, *Settings*, then *Account Settings* to get to the settings for the current account.
@@ -24,7 +24,7 @@ Defines your preference for the format in which the quoted text of the message y
 
 * Prefix (like Gmail, Pine) - The quoted text appears below a one line header in the format "Sender's Name <'user@domain.TLD'> wrote:".
 
-     With the prefix option selected 2 additional option will be available:
+     With the prefix option selected 2 additional options will be available:
 
      ** Reply after quoted text - When checked, the original message will appear above the reply you type into the message text box.
 
