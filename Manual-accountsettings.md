@@ -16,7 +16,24 @@ Many of the settings in K-9 Mail can be customised for each account, and are the
 
 
 ## Sending mail
+### Composition defaults
+### Manage identities
+### Message Format
+### Reply quoting style
+Defines your preference for the format in which the quoted text of the message you are replying to will appear fro the following 2 options:
 
+* Prefix (like Gmail, Pine) - The quoted text appears below a one line header in the format "Sender's Name <'user@domain.TLD'> wrote:".
+
+     With the prefix option selected 2 additional option will be available:
+
+     ** Reply after quoted text - When checked, the original message will appear above the reply you type into the message text box.
+
+     ** Quoted text prefix - Defines the character(s) that will precede each line of quoted text. the default is '>'. 
+
+* Header (like Outlook, Yahoo!, and Hotmail) - The quoted text appears below a header that includes the Original Sender, Recipients, Time, and Subject from the original email's message header fields.
+
+
+### Outgoing server
 
 ## Folders
 
