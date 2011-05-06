@@ -95,3 +95,11 @@ Integrate AOSP code.
 * Don't log (complete) account names as they could be a valid email address
 * Do some extra work to make sure no message contents or headers are written to the log (IMAP responses)
 * Obfuscate folder names?
+
+# Catch application crashes
+
+We could use ACRA or something similar:
+
+_ACRA is a library enabling Android Application to automatically post their crash reports to a GoogleDoc form. It is targetted to android applications developers to help them get data from their applications when they crash or behave erroneously._
+
+[https://code.google.com/p/acra/](https://code.google.com/p/acra/)
