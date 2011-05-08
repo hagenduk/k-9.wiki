@@ -1,5 +1,6 @@
 # Products/Projects that are based on K-9 Mail
 
+* [Kaiten Mail](http://kaitenmail.com) - A K-9 variant with a redesigned UI designed to work better on tablets. 
 * [vf-pamc](http://code.google.com/p/vf-pamc/) - "A K9mail based android email client for the vodafone 360 mail service"
 * Notion Ink Adam's mail client
 * [K9 for Pure widget ](http://www.appbrain.com/app/k9-for-pure-widget/org.koxx.k9ForPureWidget) - A fork of K-9 for the proprietary "Pure Messaging Widget"
