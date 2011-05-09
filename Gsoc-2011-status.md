@@ -12,6 +12,7 @@ If you have other commitments that will prevent you from being around during a g
 ### m_vitaly
 * Bugfix in K9Mail not realted to GSoC project (small bugfix submitted & merged)
 * Created initial setup screens for EAS
+* Learned about check account, push and pull email flows in K9Mail
 * Investigated the provisioning of mobile devices in AOSP client and started to port it to K9
 
 ### wongk
