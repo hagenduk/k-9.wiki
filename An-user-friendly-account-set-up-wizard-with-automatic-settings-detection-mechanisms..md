@@ -1,16 +1,5 @@
 # An user friendly  account set-up wizard with automatic settings detection.
 
-## What do you hope to bring to the project?
-As the title states I’m interested in developing a very user friendly account-setup wizard for K-9. The current one isn’t bad at all but I would like to improve it further. The main improvement would consist of implementing a series of ‘techniques’ to automatically detect the configuration settings using the domain name of the address a user provided. After this I would like to redesign the wizard a bit and make it more “android - wizard - like”.
-
-First of all I would like to state my three big reason to apply for this project:
-I would really love to work on an android project this summer! I have experimented with the sdk and read some tutorials, ordered a book,.. but haven’t found the time ( and thought of a useful one ) to work on a project. Working on K-9 would be my perfect summer; I wouldn’t have to search for a job to get some money for next year AND I could finally spend my time writing android code on a useful project. I’ve been planning to do something with android since I got my first android phone, a HTC Hero, but never really found the time to do so. 
-I think K-9 is a great application. The standard android mail application really isn’t enough for most people and K-9 has almost all of the features needed. The fact it’s open source and free makes it even greater.
-The reason I want to work on this specific project is double. First of all it’s a great feature to have. I think if you are a ‘geek’ you must be familiar with the uncle ( and other relatives ) asking to configure all kinds of programs for him. I myself get asked a lot and most of the time it’s just configuring there router, e-mail accounts, WiFi setup,... ‘Regular’ people just don’t want to deal with those things even if they would be capable of learning/understanding them. I think implementing this idea in K-9 would attract even more users. A friend of mine tried K-9 on his phone ( before I knew it was in GSoC, before GSoC was announced this year ) but couldn’t configure his mail and thus moved on to another ( paid ) application. I suggested to let me give it a try but he already settled for the other one and I think that is how most android-market-browsing people would act. The problem was with his exchange account so I don’t think I could have fixed it anyway.
-
-The second reason I want this specific project is because it’s the one most related with android development itself. After eventually redesigning the wizard a bit I think I’ll have learned a lot about writing android applications.
-
-
 ## What do you hope to achieve? Write up:
 
 I will rework the account configuration of K9 into 3 main parts ( start with, see ‘notes’ ). These will form a wizard.
