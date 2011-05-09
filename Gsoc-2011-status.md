@@ -1,4 +1,3 @@
-
 # Status and Scheduling information for GSoC 2011
 
 SoC students/mentors. You're responsible for filling in your report or evaluation within 3 days after the end of the week.  
@@ -11,8 +10,9 @@ If you have other commitments that will prevent you from being around during a g
 ## May 1 - May 7
 
 ### m_vitaly
-
-*no report yet*
+* Bugfix in K9Mail not realted to GSoC project (small bugfix submitted & merged)
+* Created initial setup screens for EAS
+* Investigated the provisioning of mobile devices in AOSP client and started to port it to K9
 
 ### wongk
 
