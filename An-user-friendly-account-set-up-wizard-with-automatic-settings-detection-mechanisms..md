@@ -1,4 +1,4 @@
-# Project
+# An user friendly  account set-up wizard with automatic settings detection.
 
 ## What do you hope to bring to the project?
 As the title states I’m interested in developing a very user friendly account-setup wizard for K-9. The current one isn’t bad at all but I would like to improve it further. The main improvement would consist of implementing a series of ‘techniques’ to automatically detect the configuration settings using the domain name of the address a user provided. After this I would like to redesign the wizard a bit and make it more “android - wizard - like”.
