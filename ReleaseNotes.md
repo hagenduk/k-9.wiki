@@ -23,6 +23,7 @@
 ##  Message Display
 
  * JPEG images with the MIME type "image/jpg" now open correctly on Motorola devices.
+ * Where a message has attachments, a long press on the "Save" button will allow the user to choose where to save the attachment to using either a file browser or by specifying a path; a short press saves to the default location (see "Configurability" below). Supported file browsers are OI File Manager, AndroidWorkz SystemExplorer, ES File Browser and Blackmoon File Browser (issue 1027).
  * Fixes for downloading attachments
 
 ##  Composing Messages
@@ -49,6 +50,7 @@
  * Implemented option to hide special accounts (issue 3060)
  * Added option to disable confirmation dialog for "mark all as read" (issue 1415)
  * Added "move to spam folder" confirmation dialog to MessageList
+ * Added "Save attachments to..." option to allow a default location for saving attachments (issue 1027)
 
 ##  Internationalization
 
