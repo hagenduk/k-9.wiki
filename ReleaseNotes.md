@@ -72,10 +72,10 @@
 
 ##  IMAP
 
- * Remove trailing space from IMAP command This could be the cause of the error reported in issue 3089.
- * Fix length-check of BODYSTRUCTURE reply. Fixes issue 3116
+ * Remove trailing space from IMAP command as a potential fix to issue 3089.
+ * Fix length-check of BODYSTRUCTURE reply; fixes issue 3116.
  * Unify two IMAP date parsing paths, improving the exception so we can learn what date format we don't cope with.
- * Added another badDateTimeFormat to ImapResponseParser.  Some IMAP servers generate timestamps without timezones. :/ Fixes gcode issue 3179
+ * Added another badDateTimeFormat to ImapResponseParser to handle IMAP servers that generate timestamps without a timezone.  Fixed issue 3179.
  * Fix bug with partitioning of IMAP FETCH commands
 
 ##  WebDAV (Exchange)
@@ -98,9 +98,10 @@
  * Split out "tempfail" and "permfail" message delivery errors
  * Fix "sending message failed" notifications to actually report the server error
  * If an SMTP server tells us how big the biggest message they accept is, don't even try to deliver a message to them if it's bigger than that size
- * For a while, it was possible for users to configure their outbox and drafts folders to be the same folder. This could result in drafts being sent over and over.  This change uses the K-9 Identity header as a shibboleth for drafts, as it's not actually set when a message is sent.
- * Removed some extra spaces from SMTP commands which picky servers rejected Fixed gcode #3182
+ * For a while, it was possible for users to configure their outbox and drafts folders to be the same folder. This could result in drafts being sent over and over.  We now use the K-9 Identity header as a shibboleth for drafts, as it's not actually set when a message is sent.
+ * Removed some extra spaces from SMTP commands which picky servers rejected.  Fixes issue 3182.
  * K-9 no longer sends double-quoted empty string in From headers.
+ * Add options for PLAIN and LOGIN authentication even when not advertised by the server.  Legacy PLAIN autoselection behavior is retained.
 
 # For developers
 
@@ -127,7 +128,6 @@
  * switch build infrastructure to git
  * Restore tools/build-beta to its former glory. It can now build a "K9 beta with different keys" that can sit next to an installed K-9.
  * K-9 now compiles in the libs we only need at build time when building with eclipse.  This is an annoying default, but it'll make life easier for newbies starting out with K-9 for eclipse.  We should ALWAYS do release builds with ant
-
 
 ##  Bug fixes
  * Fixed polling schedule after SD cards are mounted or unmounted
