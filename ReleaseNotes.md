@@ -100,7 +100,6 @@
  * If an SMTP server tells us how big the biggest message they accept is, don't even try to deliver a message to them if it's bigger than that size
  * For a while, it was possible for users to configure their outbox and drafts folders to be the same folder. This could result in drafts being sent over and over.  We now use the K-9 Identity header as a shibboleth for drafts, as it's not actually set when a message is sent.
  * Removed some extra spaces from SMTP commands which picky servers rejected.  Fixes issue 3182.
- * K-9 no longer sends double-quoted empty string in From headers.
  * Add options for PLAIN and LOGIN authentication even when not advertised by the server.  Legacy PLAIN autoselection behavior is retained.
 
 # For developers
