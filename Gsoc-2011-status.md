@@ -21,11 +21,11 @@ If you have other commitments that will prevent you from being around during a g
 
 ### dzan 
 
-*no report yet*
+* *Final projects and exams* (Pre-arranged) 
 
 ### obra
 
-*no evaluation yet*
+* Biding my time until dzan starts churning out code/design
 
 ### m1k3y
 
@@ -56,11 +56,11 @@ If you have other commitments that will prevent you from being around during a g
 
 ### dzan 
 
-*no report yet*
+* *Final projects and exams* (Pre-arranged)
 
 ### obra
 
-*no evaluation yet*
+* Getting ready to evaluate dzan's work soon ;)
 
 ### m1k3y
 
