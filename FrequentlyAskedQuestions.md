@@ -80,3 +80,10 @@ If you can't find a similar problem at [[http://code.google.com/p/k9mail/issues/
 [[https://github.com/k9mail/k-9]]
 
 See also: [How to build K-9 Mail](BuildingK9).
+
+
+## Why are there no release notes/list of changes for version x?
+
+We only publish [[release notes|https://github.com/k9mail/k-9/wiki/ReleaseNotes]] for stable releases that are also pushed to the Android Market. Stable releases have even minor version numbers (e.g. 3.600, 3.800). Stable releases are only updated to fix serious bugs (3.601, 3.602, etc.).
+
+K-9 Mail packages with odd minor version numbers (e.g. 3.713, 3.900) are development builds. If you use them you have to be prepared to encounter some newly introduced bugs. But you also get to use the latest features; and by using the development versions you can help us to spot and fix those bugs early.
