@@ -37,7 +37,7 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* Community bonding :)
 
 ### hypatia
 
@@ -72,7 +72,9 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* Collected requirements for a new database schema
+* Fixed some bugs (unrelated to the project)
+* User support (issue tracker)
 
 ### hypatia
 
