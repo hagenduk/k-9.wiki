@@ -17,11 +17,12 @@ The parts of K-9 that connect and authenticate with Exchange where rewritten in 
    * **Exchange server**: `mail.company.com`
    * **Security type**: select your security type, hopefully 'SSL (always)'
    * **Port**: populated automatically
-
-   The following options are "advanced" options, and most users should not need to change them from the defaults.
    * **Mailbox alias**: I have found that you should typically set this to your email address. Leaving it blank will use your username, which also works for some Exchange installations.
-   * **OWA path**: leave this field blank - defaults to `/Exchange`
-   * **Authentication path**: leave this field blank - defaults to `/exchweb/bin/auth/owaauth.dll`
+
+The following options are "advanced" options, and users should not need to change them from the defaults.
+
+* **OWA path**: leave this field blank - defaults to `/Exchange`
+* **Authentication path**: leave this field blank - defaults to `/exchweb/bin/auth/owaauth.dll`
 
 NOTE: Setting your 'OWA path' to "owa" is incorrect! If you enter values into either 'OWA path' or 'Authentication path' and then open an issue, the first thing I will tell you is to leave them blank. Please, save me the trouble.
 
