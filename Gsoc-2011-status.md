@@ -108,7 +108,8 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* Started work on sketching out a new database schema
+* Had a good look at MessagingController and LocalStore while fixing bugs (unrelated to the project)
 
 ### hypatia
 
