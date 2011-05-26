@@ -1,6 +1,6 @@
 #Release Notes
 
-# K-9 Mail 3.800 (Unreleased)
+# K-9 Mail 3.800 (May 26, 2011)
 
 # User Interface
 
