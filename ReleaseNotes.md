@@ -1,5 +1,12 @@
 #Release Notes
 
+# K-9 Mail 3.801 (May 26, 2011)
+
+## Bug fixes
+
+* NPE fix in message list
+* Restore support for Android 1.5
+
 # K-9 Mail 3.800 (May 26, 2011)
 
 # User Interface
