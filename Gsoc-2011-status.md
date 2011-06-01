@@ -143,7 +143,8 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* Created first draft version of the new database schema
+* Put draft up for discussion on the mailing list. See here: [Proposal for a new database schema ](https://groups.google.com/group/k-9-mail/browse_thread/thread/ad905c379cf668aa)
 
 ### hypatia
 
