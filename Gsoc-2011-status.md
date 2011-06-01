@@ -41,7 +41,7 @@ If you have other commitments that will prevent you from being around during a g
 
 ### hypatia
 
-*no evaluation yet*
+* talked on irc with cketti.  That counts as community bonding, right?
 
 
 ## May 8 - May 14
@@ -78,7 +78,7 @@ If you have other commitments that will prevent you from being around during a g
 
 ### hypatia
 
-*no evaluation yet*
+* hooray for fixing bugs!
 
 ## May 15 - May 21
 
@@ -113,7 +113,7 @@ If you have other commitments that will prevent you from being around during a g
 
 ### hypatia
 
-*no evaluation yet*
+* no feedback
 
 ## May 22 - May 28
 
@@ -148,7 +148,7 @@ If you have other commitments that will prevent you from being around during a g
 
 ### hypatia
 
-*no evaluation yet*
+* I'm pleased with the discussion that the draft schema generated.
 
 
 # June
