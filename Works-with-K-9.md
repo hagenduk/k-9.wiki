@@ -1,5 +1,5 @@
 Many other Android applications build on K-9's functionality.  Searching for K-9 in the Android market will turn up lots of things; here are some of the more useful-looking ones.  Please feel free to add longer descriptions.
-fication 
+
 Security / Encryption:
 
 * [APG](https://market.android.com/details?id=org.thialfihar.android.apg) - GPG Email Encryption for Android
@@ -15,3 +15,7 @@ Widgets:
 Notification:
 
 * [Email Popup](https://market.android.com/details?id=com.blntsoft.emailpopup) - Popup dialog notification on incoming message
+
+Utility:
+
+* [K-9 Mail Locale Plug-in](https://market.android.com/details?id=com.danapple.k9plugin) - K-9 Mail Locale Plug-in gives you the power to control K-9 Mail polling frequency, push and poll mail folder choices, and display theme based on time-of-day, battery level, or other conditions using Locale.
