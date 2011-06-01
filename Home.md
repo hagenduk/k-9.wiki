@@ -16,6 +16,8 @@ If you're interested in contributing, please [drop us a line](http://groups.goog
 
 This summer, we have four students working on K-9 full time through Google's Summer of Code program. [[GSoC 2011 Projects]] will tell you a bit more about those projects
 
+A number of other projects are [[BasedOnK9]], and lots of other software [[Works With K-9]]
+
 Developers: Join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9).
 
 
