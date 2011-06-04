@@ -78,10 +78,13 @@ Integrate AOSP code.
 * Application locked by master password
 * Password-locked accounts
 * Encrypted databases
+* Use the [Android Accounts API](https://github.com/k9mail/k-9/wiki/AndroidAccountsAPI) to store passwords
 
 # Saved searches / "Virtual folders"
 
-# Threading
+# Message grouping / threading
+
+* The core computation was implemented as part of the issue258 branch but doesn't save its result
 
 # Import/export account settings
 
