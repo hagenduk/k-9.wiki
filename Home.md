@@ -4,9 +4,7 @@
 
 _We're in the process of switching the wiki from Google Code to github. The old wiki is [here](https://code.google.com/p/k9mail/w/list)._
 
-K-9 Mail is an open source email client based on the Email application shipped with the initial release of Android.
-
-K-9 Mail is focused on making it easy to chew through large volumes of email.  It's our hope that K-9 Mail leads to improvements in the core Android mail client.
+K-9 Mail is an open source email client focused on making it easy to chew through large volumes of email.
 
 If you're interested in contributing, please [drop us a line](http://groups.google.com/group/k-9-mail).
 
