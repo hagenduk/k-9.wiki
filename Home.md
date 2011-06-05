@@ -14,6 +14,8 @@ If you're interested in contributing, please [drop us a line](http://groups.goog
 * [[BuildingK9]] describes how to build the project
 * [[Manual]] contains the beginnings of a user manual.
 
+If you're having trouble with K-9, have a look at [[LoggingErrors]] to learn how to help us help you.
+
 This summer, we have four students working on K-9 full time through Google's Summer of Code program. [[GSoC 2011 Projects]] will tell you a bit more about those projects
 
 A number of other projects are [[BasedOnK9]], and lots of other software [[Works With K-9]].
