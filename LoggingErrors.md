@@ -10,7 +10,7 @@ K-9 Mail has controllable debug logging. Users can activate logging to help diag
 ## Step 1: Activate Debug Logging in K-9 Mail
 At the accounts screen of K-9 Mail press the menu button and choose _"Preferences"_. Under the heading _"Debugging"_ check the _"Enable debug logging?"_ checkbox. Hit the back button to save the changes.
 
-_*Note:*_ In versions 1.106 and prior: At the accounts screen, type `debug` (there's no text box or anything, just press the keys). You should get the 'secret' debugging menu. Check the _"Enable extra debug logging?"_ checkbox. Hit the back button to save the changes.   
+If K-9 is crashing, don't worry about about enabling debug logs.
 
 ## Step 2: Trigger error
 Do whatever causes the problem/error.
@@ -33,5 +33,7 @@ To fetch the debug log you can either attach the device to your PC and use the t
 
 ## Step 4: Create an Issue in our Bug Tracker
 To be able to fix your problem we need to know about it. Please create a [new issue](https://code.google.com/p/k9mail/issues/entry) in our [bug tracker](https://code.google.com/p/k9mail/issues/list). Attach a copy of the debug log you just created.
+
+It's ok to remove your password from the debug log. Other than that, please give us as much of the log as you possibly can. 
 
 **Important:** Include the exact version number of your installed K-9 Mail in the bug report. Read [[GetVersionNumber]] if you need help on finding out which version of K-9 you're running.
