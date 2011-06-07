@@ -173,7 +173,9 @@ If you have other commitments that will prevent you from being around during a g
 
 ### m1k3y
 
-*no report yet*
+* Added command support for creation, renaming and deletion of IMAP folders.
+* Added complementing UI in FolderList.
+* Synced changes made to the remote store to the local store by adding appropriate methods in MessagingController.
 
 ### achen
 
