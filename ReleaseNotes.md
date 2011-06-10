@@ -1,5 +1,12 @@
 #Release Notes
 
+# K-9 Mail 3.802 (June 9, 2011)
+
+## Bug Fixes
+
+* Fixed a bug that caused certain email messages to show up as "No Text"
+
+
 # K-9 Mail 3.801 (May 26, 2011)
 
 ## Bug fixes
