@@ -183,7 +183,9 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* Created a small program to test saving and restoring (MIME multipart) messages from the database
+* LocalStore: switched to new schema for _folders_ table
+* LocalStore: started work on switching to new schema for _messages_ and associated tables
 
 ### hypatia
 
