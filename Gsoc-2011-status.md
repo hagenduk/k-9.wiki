@@ -219,7 +219,7 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* LocalStore: Continued work on switching to new schema for messages and associated tables. This is taking longer than expected.
 
 ### hypatia
 
