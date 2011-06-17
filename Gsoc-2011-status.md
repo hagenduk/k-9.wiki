@@ -48,7 +48,8 @@ If you have other commitments that will prevent you from being around during a g
 
 ### m_vitaly
 
-*no report yet*
+* Started implementation of provisioning
+* Some preparations for FolderSync
 
 ### wongk
 
@@ -84,7 +85,8 @@ If you have other commitments that will prevent you from being around during a g
 
 ### m_vitaly
 
-*no report yet*
+* Finished implementation of provisioning
+* FolderSync is working and showing folders on the server
 
 ### wongk
 
@@ -119,7 +121,8 @@ If you have other commitments that will prevent you from being around during a g
 
 ### m_vitaly
 
-*no report yet*
+* Improvements to the FolderSync operation
+* Improvements for initial provisioning operation
 
 ### wongk
 
@@ -157,7 +160,9 @@ If you have other commitments that will prevent you from being around during a g
 
 ### m_vitaly
 
-*no report yet*
+* Solving protocol problems
+* Tried to use the Search command
+* Finally working with Sync
 
 ### wongk
 
@@ -195,7 +200,7 @@ If you have other commitments that will prevent you from being around during a g
 
 ### m_vitaly
 
-*no report yet*
+* First emails are received from EAS account
 
 ### wongk
 
