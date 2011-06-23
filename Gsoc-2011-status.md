@@ -250,7 +250,9 @@ If you have other commitments that will prevent you from being around during a g
 
 ### m1k3y
 
-*no report yet*
+* Added partial support for UID EXPUNGE, keeping track of message UIDs is non-trivial, needs further work.
+* Implemented APPENDUID, works correctly.
+* Implemented COPYUID, works partially, changes need to updated in the LocalStore.
 
 ### achen
 
