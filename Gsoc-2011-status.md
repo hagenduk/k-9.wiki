@@ -275,8 +275,9 @@ If you have other commitments that will prevent you from being around during a g
 *no evaluation yet*
 
 ### dzan 
-
-*no report yet*
+* Created a generic list adapter with section support.
+* Made a new account setup screen listing the accounts found on the device and prepared to plug in the code to list the accounts found in backup files. This uses the adapter ofcourse.
+* Connected the existing account setup to this new one so it's usable.
 
 ### obra
 
