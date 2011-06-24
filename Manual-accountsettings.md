@@ -37,6 +37,11 @@ Defines your preference for the format in which the quoted text of the message y
 
 ## Folders
 
+## Fetching mail
+
+### Incoming server
+
+Update your incoming mail server configuration here.
 
 ## Storage
 Introduced in version ???, the *Storage location* option lets you choose whether to store email for the selected account using internal storage or external storage (SD card). Note that this is different to storing the app in external storage. See ??? for details on why app2sd is not enabled for K-9 Mail. {Update with version number and appropriate links to FAQ, etc.}
