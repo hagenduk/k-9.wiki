@@ -38,10 +38,22 @@ Defines your preference for the format in which the quoted text of the message y
 ## Folders
 
 ## Fetching mail
-
+###Local folder size
+###Sync messages from
+###Fetch messages up to
+###Folder poll frequency
+###Poll folders
+###Push folders
+###Sync server deletions
+###When I delete a message
+###Expunge deleted messages
+###Download headers
 ### Incoming server
-
-Update your incoming mail server configuration here.
+Update your incoming mail server configuration here. This is probably already set if you used the account wizard to create the account.
+###Advanced
+* Poll when connecting for push
+* Max folders to check with push
+* Refresh ILDE connection
 
 ## Storage
 Introduced in version ???, the *Storage location* option lets you choose whether to store email for the selected account using internal storage or external storage (SD card). Note that this is different to storing the app in external storage. See ??? for details on why app2sd is not enabled for K-9 Mail. {Update with version number and appropriate links to FAQ, etc.}
