@@ -63,7 +63,7 @@ Update your incoming mail server configuration here. This is probably already se
 ###Advanced
 * Poll when connecting for push
 * Max folders to check with push
-* Refresh ILDE connection
+* Refresh IDLE connection
 the time between, in minutes
 
 ## Storage
