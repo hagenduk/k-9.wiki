@@ -39,21 +39,32 @@ Defines your preference for the format in which the quoted text of the message y
 
 ## Fetching mail
 ###Local folder size
+Set a limit on how many messages will be pulled into a folder. *[What happens when we go over that limit?]*
 ###Sync messages from
+Control how far back in time K9 will search for messages: today up to a year ago
 ###Fetch messages up to
+Set a limit on how many kBytes are downloaded for each message
 ###Folder poll frequency
+Control the poll frequency from never up to 24 hours.
 ###Poll folders
+Control whether to poll all, 1st class, 2nd class or no folders.
 ###Push folders
+Control whether to push all, 1st class, 2nd class or no folders.
 ###Sync server deletions
+If a message is deleted on the server (by some other client), then you can ask for the local copy in your K9 to be deleted as well.
 ###When I delete a message
+You can control whether you mark the message on the server for deletion, or mark it "as read", or do nothing.
 ###Expunge deleted messages
+Normally, messages on the server are simply marked for deletion. Here you can control when they are actually deleted.
 ###Download headers
+Check this if you want the entire email header brought down into your Android.
 ### Incoming server
-Update your incoming mail server configuration here. This is probably already set if you used the account wizard to create the account.
+Update your incoming mail server configuration here. This is probably already set if you used the account wizard to create the account; the same form can be filled out again here.
 ###Advanced
 * Poll when connecting for push
 * Max folders to check with push
 * Refresh ILDE connection
+the time between, in minutes
 
 ## Storage
 Introduced in version ???, the *Storage location* option lets you choose whether to store email for the selected account using internal storage or external storage (SD card). Note that this is different to storing the app in external storage. See ??? for details on why app2sd is not enabled for K-9 Mail. {Update with version number and appropriate links to FAQ, etc.}
