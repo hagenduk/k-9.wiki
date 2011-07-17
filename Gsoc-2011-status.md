@@ -324,7 +324,7 @@ If you have other commitments that will prevent you from being around during a g
 
 ### m1k3y
 
-*no report yet*
+* Fixed COPYUID changes to be updated locally as well as remotely.
 
 ### achen
 
