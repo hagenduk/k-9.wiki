@@ -6,7 +6,9 @@ _We're in the process of switching the wiki from Google Code to github. The old 
 
 K-9 Mail is an open source email client focused on making it easy to chew through large volumes of email.
 
-If you're interested in contributing, please [drop us a line](http://groups.google.com/group/k-9-mail).
+##Contributing to K9 Mail
+
+[Patches](https://github.com/k9mail/), [bug reports](http://code.google.com/p/k9mail/issues/), and questions (via [email](http://groups.google.com/group/k-9-mail) or [chat](http://webchat.freenode.net/?channels=#k-9)) are always welcome.  If you feel like contributing financially, please make a donation to the local SPCA, or buy [Kaiten Mail](https://market.android.com/details?id=com.kaitenmail) from the market.
 
 * [[ReleaseNotes]] describes changes in each version of K-9 Mail
 * [[BuildingK9]] describes how to build the project
