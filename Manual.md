@@ -18,6 +18,9 @@ Table of contents:
   * Moving messages
 * [Working with folder classes](WorkingWithClasses)
 * Composing messages
+* Encrypting your email
+  * [S/MIME](Manual-SMIME)
+  * [APG (GPG for Android)](Manual-APG)
 * Integration with Android
 * [Settings](Manual-Settings)
   * [Global settings](Manual-GlobalSettings)
