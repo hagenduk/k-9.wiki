@@ -260,7 +260,7 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* More work on LocalStore (saving messages using the new schema)
 
 ### hypatia
 
@@ -295,7 +295,8 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* Some travelling... (not exactly work related :))
+* LocalStore, again. This time: reconstructing messages from the database.
 
 ### hypatia
 
@@ -332,7 +333,9 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* LocalStore is kind of working now, but...
+* ... the LocalStore interface doesn't work well with the new database schema and the fact that we want to use a ContentProvider in the end -> Abandoning branch (most of the code can probably be reused). This means there won't be a smooth transition from LocalStore to ContentProvider :(
+* Started work on the ContentProvider
 
 ### hypatia
 
@@ -366,7 +369,8 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* Folders can be written to and read from the database using the ContentProvider called "EmailProvider"
+* Because I abandoned the LocalStore rewrite I decided to test the new code using the Android test framework (we actually already had some very rudimentary tests)
 
 ### hypatia
 
@@ -400,7 +404,8 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* Started adding code to write messages to the database using EmailProvider
+* Refined the tests for EmailProvider
 
 ### hypatia
 
@@ -434,7 +439,9 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* Added support for more database tables to EmailProvider
+* Saving and restoring messages using EmailProvider now works
+* Rewrote and cleaned up Git commit history
 
 ### hypatia
 
@@ -468,7 +475,11 @@ If you have other commitments that will prevent you from being around during a g
 
 ### cketti
 
-*no report yet*
+* Wasted the better part of the week trying to get Mockito to work on the Dalvik VM
+* Started changing MessagingController to use EmailProvider
+* Stubbed out the old LocalStore so every method call throws an exception -> the app is no longer functional. Test framework only!
+* Disabled services (automatically started on application startup) and MessageProvider so they don't interfere with testing
+* Added code to stop (and wait for) the background thread in MessagingController because tests need to be able to wait until the work in the background thread is done.
 
 ### hypatia
 
