@@ -1,0 +1,5 @@
+The title of this post is false.  We do care about all the issues in the tracker - they are all things which aren't perfect about K9 Mail, after all.  The tricky thing is, there are a lot of issues in the tracker, and many of them are critically important to _someone_.
+
+We don't have unlimited time.  We're all volunteers here, and as such we tend to focus on the bugs which matter most to us as users.  We do however pay attention to bugs that lots of users have starred, so if you're interested in a feature or a bugfix, please star it.  We are always happy to accept patches, even from beginners -- we were all beginners once too.
+
+So if there's something that you urgently, life-changingly want to see, drop by the [IRC channel](http://webchat.freenode.net/?channels=#k-9) or [developer mailing list](https://groups.google.com/forum/#!forum/k-9-dev) and get your hands a bit dirty.
