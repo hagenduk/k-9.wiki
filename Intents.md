@@ -28,7 +28,7 @@ As of v. 2.3, K-9 package name as changed from `com.android.email` to `com.fsck.
 ### Apps Using This Intent
 
 * [Email Popup](http://www.blntsoft.com/email-popup/)
-* [K-9 and generic notifications for LiveView](http://sven.killig.de/android/LiveView/)
+* [LiveView notifications](http://sven.killig.de/android/LiveView/)
 
 
 # Intent URIs Provided
