@@ -10,7 +10,7 @@ This is **WORK IN PROGRESS**
 
 As of v. 2.3, K-9 package name as changed from `com.android.email` to `com.fsck.k9`. Hence, the intent action and extra were also changed.
 
-* scheme: email
+* scheme: email _(Neccessary for \<intent-filter\>)_
 * host: messages
 
 ### EXTRAs
@@ -23,11 +23,12 @@ As of v. 2.3, K-9 package name as changed from `com.android.email` to `com.fsck.
 * com.fsck.k9.intent.extra.CC
 * com.fsck.k9.intent.extra.BCC
 * com.fsck.k9.intent.extra.SUBJECT
-* com.fsck.k9.intent.extra.FROM_SELF _Boolean (version 2.101 and later)_
+* com.fsck.k9.intent.extra.FROM\_SELF _Boolean (version 2.101 and later)_
 
 ### Apps Using This Intent
 
 * [Email Popup](http://www.blntsoft.com/email-popup/)
+* [K-9 and generic notifications for LiveView](http://sven.killig.de/android/LiveView/)
 
 
 # Intent URIs Provided
