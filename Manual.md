@@ -35,7 +35,7 @@ Table of contents:
   * Reporting a bug
 * Development
   * [How to build K-9 Mail](BuildingK9)
-  * Code style
+  * [Code style](CodeStyle)
   * Third-party application integration
   * [[Localization]]
 * Key bindings overview
