@@ -1,7 +1,7 @@
-# How To Guide
+#Git Guide For K-9
 
-Want to contribute to k-9, but never used git before? Or just need a refresher? Or want to know how
-the k-9 leaders want things done? Then this guide is for you!
+Want to contribute to K-9, but never used git before? Or just need a refresher? Or want to know how
+the K-9 leaders want things done? Then this guide is for you!
 
 ##Notice
 This page first created 20 October 2011 and may contain errors. If you have trouble with it, feel free to contact [me](https://github.com/ashleywillis), or change it if needed. You can also join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9). I created this guide as a reference for myself almost as much as for anyone else because I've only been using git for 12 days now.
@@ -11,13 +11,13 @@ Here are instructions for setting up git for [Linux](http://help.github.com/linu
 
 ##Set Up Your Fork
 
-First, set up a GitHub account if you don't already have one at https://github.com/signup/free. Once that is done, fork k-9 by going to https://github.com/k9mail/k-9/ and clicking on "Fork" towards the top right. In a view seconds you'll have your own repo, but it's all still just online.
+First, set up a GitHub account if you don't already have one at https://github.com/signup/free. Once that is done, fork K-9 by going to https://github.com/k9mail/k-9/ and clicking on "Fork" towards the top right. In a view seconds you'll have your own repo, but it's all still just online.
 
 To clone your repo locally, enter
 
     $ git clone git@github.com:username/k-9.git
 
-This will create a directory called "k-9" in your current directory. In order for your code to keep up with k-9's development, you need to configure another remote. The default remote named "origin" points to your fork on GitHub. To keep track of the original repo, add a remote named "upstream":
+This will create a directory called "k-9" in your current directory. In order for your code to keep up with K-9's development, you need to configure another remote. The default remote named "origin" points to your fork on GitHub. To keep track of the original repo, add a remote named "upstream":
 
     $ cd k-9
     $ git remote add upstream git://github.com/k9mail/k-9.git
@@ -33,7 +33,7 @@ Be sure to check out the [K-9 Code Style](https://github.com/k9mail/k-9/wiki/Cod
 
 ###Working with branches
 
-Git starts out in the master branch, but this should be left alone in order to be updated with k-9's master branch. Each feature or bug fix you do should get it's own branch. As [cketti](https://github.com/cketti) (someone who might be approving your pull requests) told me, "if in doubt, create a branch :)". So, to create a new branch named `NEWFEATURE` enter
+Git starts out in the master branch, but this should be left alone in order to be updated with K-9's master branch. Each feature or bug fix you do should get it's own branch. As [cketti](https://github.com/cketti) (someone who might be approving your pull requests) told me, "if in doubt, create a branch :)". So, to create a new branch named `NEWFEATURE` enter
 
     $ git branch NEWFEATURE  
 
@@ -51,7 +51,7 @@ Now any changes you make will be isolated to this branch. Running `$ git branch`
 
 You **do** have the [Android SDK](http://developer.android.com/sdk/) already, don't you? It doesn't work on my pure 64 bit Gentoo system (though it may if you have multilib setup), so I run it in a 32 bit chroot (and have git set up in both environments).
 
-To compile k-9 enter
+To compile K-9 enter
 
     $ ant debug
 
@@ -67,8 +67,8 @@ You'll need to make sure your Android device is set to USB debugging (Settings -
 
 If you've made any changes to files outside of `src/` then you probably need to `$ ant clean` before you can compile it (definitely true for changes to files in `res/`)
 
-Note: Android apps are signed by signed by the publisher (in k-9's case, [obra](https://github.com/obra)), and the K9-debug.apk is not signed by him, so an install of your build will fail if a released version of k-9 is installed. You can use an emulator, or remove k-9 from your phone first (and probably all of it's data). If you have root on your phone then you can backup your data which is in `/data/data/com.fsck.k9`.
-Now you can (re)install your own builds of k-9.
+Note: Android apps are signed by signed by the publisher (in K-9's case, [obra](https://github.com/obra)), and the K9-debug.apk is not signed by him, so an install of your build will fail if a released version of K-9 is installed. You can use an emulator, or remove K-9 from your phone first (and probably all of it's data). If you have root on your phone then you can backup your data which is in `/data/data/com.fsck.k9`.
+Now you can (re)install your own builds of K-9.
 
 ###Committing changes
 
@@ -99,15 +99,15 @@ Once a commit is done (i.e. you should be really happy with it) you can push it 
 
     $ git push origin NEWFEATURE
 
-Now everyone has access to your new feature or bug fix! But if you actually want it included with k-9 and not just your fork, you need to send a pull request.
+Now everyone has access to your new feature or bug fix! But if you actually want it included with K-9 and not just your fork, you need to send a pull request.
 
 ###Send A Pull Request
-Sending a pull request lets the main developers of k-9 know that you think you have something useful to add. On your forked project's main page you need to change the current branch to "NEWFEATURE", then click on "Pull Request". Give a descriptive title to the request, and any more necessary information in the body. Click on "Commits" and "Files Changed" to review what is being sent, and then back to "Preview Discussion". When you're satisfied, click on "Send pull request" and the people to the right will be notified of your contribution. Someone might comment on things that need to be changed, or clarified, or anything else. You'd then go back to your branch, make the changes, commit it (with a new note on what this commit changes) and push it to your fork. This new commit will automatically show up on the pull request.
+Sending a pull request lets the main developers of K-9 know that you think you have something useful to add. On your forked project's main page you need to change the current branch to "NEWFEATURE", then click on "Pull Request". Give a descriptive title to the request, and any more necessary information in the body. Click on "Commits" and "Files Changed" to review what is being sent, and then back to "Preview Discussion". When you're satisfied, click on "Send pull request" and the people to the right will be notified of your contribution. Someone might comment on things that need to be changed, or clarified, or anything else. You'd then go back to your branch, make the changes, commit it (with a new note on what this commit changes) and push it to your fork. This new commit will automatically show up on the pull request.
 
-###Updating your master to k-9's master
+###Updating your master to K-9's master
 
-So, you've forked k-9 and cloned your fork, maybe have your own branches, but you haven't changed
-your master, and some time later k-9 is ahead of your master. Now you need your own master
+So, you've forked K-9 and cloned your fork, maybe have your own branches, but you haven't changed
+your master, and some time later K-9 is ahead of your master. Now you need your own master
 to be up to date so you can make changes where code has been changed by others (or even a pull   
 request of yours that was merged!).
 
