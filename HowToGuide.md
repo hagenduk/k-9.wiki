@@ -28,6 +28,9 @@ Everything is now set up!
 See http://help.github.com/fork-a-repo/ for more information.
 
 ##Start Coding With Git
+
+Be sure to check out the [K-9 Code Style](https://github.com/k9mail/k-9/wiki/CodeStyle). It will save you from being told to make a whole bunch of changes that don't actually affect how the program works!
+
 ###Working with branches
 
 Git starts out in the master branch, but this should be left alone in order to be updated with k-9's master branch. Each feature or bug fix you do should get it's own branch. As [cketti](https://github.com/cketti) (someone who might be approving your pull requests) told me, "if in doubt, create a branch :)". So, to create a new branch named `NEWFEATURE` enter
@@ -59,6 +62,8 @@ If it compiles, you can install it with
 or reinstall it with
 
     $ adb install -r bin/K9-debug.apk
+
+You'll need to make sure your Android device is set to USB debugging (Settings -> Applications -> Development -> USB debugging).
 
 If you've made any changes to files outside of `src/` then you probably need to `$ ant clean` before you can compile it (definitely true for changes to files in `res/`)
 
