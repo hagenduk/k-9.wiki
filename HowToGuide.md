@@ -3,6 +3,9 @@
 Want to contribute to k-9, but never used git before? Or just need a refresher? Or want to know how
 the k-9 leaders want things done? Then this guide is for you!
 
+##Notice
+This page first created 20 October 2011 and may contain errors. If you have trouble with it, feel free to contact [me](https://github.com/ashleywillis), or change it if needed. You can also join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9). I created this guide as a reference for myself almost as much as for anyone else because I've only been using git for 12 days now.
+
 ##Set Up Git
 Here are instructions for setting up git for [Linux](http://help.github.com/linux-set-up-git/), [OSX](http://help.github.com/mac-set-up-git/), and [Windows](http://help.github.com/win-set-up-git/). The Linux page covers installing with Synaptic (Debian/Ubuntu), but also includes important set up instructions for any distribution. Use whatever package manager your distribution uses (Gentoo example: `$ sudo emerge -av dev-vcs/git`).
 
@@ -27,7 +30,7 @@ See http://help.github.com/fork-a-repo/ for more information.
 ##Start Coding With Git
 ###Working with branches
 
-Git starts out in the master branch, but this should be left alone in order to be updated with k-9's master branch. Each feature or bug fix you do should get it's own branch. As [cketti](https://github.com/cketti)(someone who might be approving your pull requests) told me, "if in doubt, create a branch :)". So, to create a new branch named `NEWFEATURE` enter
+Git starts out in the master branch, but this should be left alone in order to be updated with k-9's master branch. Each feature or bug fix you do should get it's own branch. As [cketti](https://github.com/cketti) (someone who might be approving your pull requests) told me, "if in doubt, create a branch :)". So, to create a new branch named `NEWFEATURE` enter
 
     $ git branch NEWFEATURE  
 
@@ -39,11 +42,13 @@ You can also combine the above with
 
     $ git checkout -b NEWFEATURE
 
-Now any changes you make will be isolated to this branch. Running `$ git branch` will show you what branches you have, and which one is active.
+Now any changes you make will be isolated to this branch. Running `$ git branch` will show you what branches you have, and which one is active. Or if you're using Bash, see the end of this page to always know what branch is active.
 
 ###Compiling and installing
 
-To compile the code enter
+You **do** have the [Android SDK](http://developer.android.com/sdk/) already, don't you? It doesn't work on my pure 64 bit Gentoo system (though it may if you have multilib setup), so I run it in a 32 bit chroot (and have git set up in both environments).
+
+To compile k-9 enter
 
     $ ant debug
 
@@ -89,10 +94,35 @@ Once a commit is done (i.e. you should be really happy with it) you can push it 
 
     $ git push origin NEWFEATURE
 
-Now everyone has access to your new feature or bug fix! But if you actually want it included with k-9 and not just your fork, you need to issue a pull request.
+Now everyone has access to your new feature or bug fix! But if you actually want it included with k-9 and not just your fork, you need to send a pull request.
 
-###INSERT PULL REQUEST INSTRUCTIONS HERE  
+###Send A Pull Request
+Sending a pull request lets the main developers of k-9 know that you think you have something useful to add. On your forked project's main page you need to change the current branch to "NEWFEATURE", then click on "Pull Request". Give a descriptive title to the request, and any more necessary information in the body. Click on "Commits" and "Files Changed" to review what is being sent, and then back to "Preview Discussion". When you're satisfied, click on "Send pull request" and the people to the right will be notified of your contribution. Someone might comment on things that need to be changed, or clarified, or anything else. You'd then go back to your branch, make the changes, commit it (with a new note on what this commit changes) and push it to your fork. This new commit will automatically show up on the pull request.
 
+###Updating your master to k-9's master
+
+So, you've forked k-9 and cloned your fork, maybe have your own branches, but you haven't changed
+your master, and some time later k-9 is ahead of your master. Now you need your own master
+to be up to date so you can make changes where code has been changed by others (or even a pull   
+request of yours that was merged!).
+
+First, make sure you're in master:
+
+    $ git checkout master
+
+Next, fetch it: 
+
+    $ git fetch upstream
+
+Now, merge the changes from upstream/master to your local master: 
+
+    $ git merge upstream/master
+
+Finally, update your repo's master: 
+
+    $ git push origin master
+
+Now you can create new branches from the updated master. Yay!
 
 ##Some Other Useful Commands
 
@@ -105,17 +135,17 @@ To delete a branch:
 
     $ git branch -d NEWFEATURE
 
-To merge the last two commits together (only if you haven't pushed your commit, or BadThingsWillHappen):
-
-    $ git rebase -i HEAD~2
-
-Or to update a commit (same warning):
-
-    $ git commit --amend  
-
 To delete a branch from GitHub:
 
     $ git push origin :NEWFEATURE  
+
+To merge the last two commits together (only if you haven't pushed your commit, or [BadThingsWillHappen](http://help.github.com/rebase/)):
+
+    $ git rebase -i HEAD~2
+
+or to update a commit (same warning):
+
+    $ git commit --amend  
 
 To save your work when you're not ready to make a commit:
 
@@ -123,30 +153,19 @@ To save your work when you're not ready to make a commit:
 
 See http://ariejan.net/2008/04/23/git-using-the-stash/ on what to do with the stash.
 
-#######################################################################
+##Bash Prompt Listing Current Branch
+It'd be nice to always know what branch you're working on. If your shell is Bash, you can take it from
 
-So, you've forked k-9 and cloned your fork, maybe have your own branches, but you haven't changed
-your master, and some time later k9mail/k-9 is ahead of your master. Now you need your own master
-to be up to date so you can make changes where code has been changed by others (or even a pull   
-request of yours that was merged!).
+    ashley@tantrum k-9 $ 
 
-0. Make sure you're in master:
+to
 
-    $ git checkout master
+    ashley@tantrum k-9 (master) $ 
 
-   (this step i think can go between 2 and 3)
-//1. Create a remote named "upstream": 
-//   $ git remote add upstream git://github.com/k9mail/k-9.git
-2. Fetch it: 
+(where `ashley@tantrum` is green, `k-9` and `$` are blue, and `(master)` is yellow) by entering the following in your `~/.bashrc` file
 
-    $ git fetch upstream
-
-3. Now, merge the changes from upstream/master to your master: git merge upstream/master
-4. Finally, update your repo's master: 
-
-    $ git push origin master
-
-Now you can create new braches from the updated master. Yay!
-
-MISSING: setting up system for Android development.
-MISSING: bash trick.
+    function parse_git_branch {
+      ref=$(git symbolic-ref HEAD 2> /dev/null) || return
+      echo "("${ref#refs/heads/}") "
+    }
+    PS1='\[\033[01;32m\]\u@\h\[\033[01;34m\] \W \[\033[01;33m\]$(parse_git_branch)\[\033[01;34m\]\$\[\033[00m\] '
