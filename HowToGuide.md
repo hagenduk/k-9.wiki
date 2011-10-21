@@ -9,22 +9,15 @@ I had never used git before, so I had a lot of headaches figuring this all out, 
 ##Set Up Git
 Here are instructions for setting up git for [Linux](http://help.github.com/linux-set-up-git/), [OSX](http://help.github.com/mac-set-up-git/), and [Windows](http://help.github.com/win-set-up-git/). The Linux page covers installing with Synaptic (Debian/Ubuntu), but also includes important set up instructions for any distribution. Use whatever package manager your distribution uses (Gentoo example: `$ sudo emerge -av dev-vcs/git`).
 
-##Setting up a github account:
+##Set Up Your Fork
 
-Go to https://github.com/signup/free to create your account if you don't have one.
+First, set up a GitHub account if you don't already have one at https://github.com/signup/free. Once that is done, fork k-9 by going to https://github.com/k9mail/k-9/ and clicking on "Fork" towards the top right. In a view seconds you'll have your own repo, but it's all still just online.
 
-Forking k-9:
-
-Goto https://github.com/k9mail/k-9/ and click on "Fork" towards the top right to fork it.
-
-Clone k-9:
+To clone your repo locally, enter
 
     $ git clone git@github.com:username/k-9.git
 
-Configure remote:
-
-The default remote named "origin" points to your fork on GitHub. To keep track of the original
-repo, add a remote named "upstream":
+This will create a directory called "k-9" in your current directory. In order for your code to keep up with k-9's development, you need to configure another remote. The default remote named "origin" points to your fork on GitHub. To keep track of the original repo, add a remote named "upstream":
 
     $ cd k-9
     $ git remote add upstream git://github.com/k9mail/k-9.git
@@ -155,3 +148,4 @@ request of yours that was merged!).
 Now you can create new braches from the updated master. Yay!
 
 MISSING: setting up system for Android development.
+MISSING: bash trick.
