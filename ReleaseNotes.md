@@ -1,5 +1,12 @@
 #Release Notes
 
+# K-9 Mail 3.803 (September 15, 2011)
+
+## Bug Fixes
+
+* Fixed a bug that caused two Outbox folders to be displayed
+
+
 # K-9 Mail 3.802 (June 9, 2011)
 
 ## Bug Fixes
