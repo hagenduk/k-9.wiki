@@ -56,6 +56,7 @@
 * Updated Japanese translation
 * Updated Korean translation
 * Updated Russian translation (Alexei Emanov)
+* Updated Taiwan Traditional Chinese translation (Jeff117077)
 
 
 ## Protocol support
