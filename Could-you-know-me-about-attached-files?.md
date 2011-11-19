@@ -36,8 +36,7 @@ How can I execute my document viewer,
 and how can I get the file path of attached file through the intent when "view button" is clicked.
 
 Could you know me how to do this?
-I’ll wait your reply.
+I really wait your reply. (My email address is f54508@d2r.co.kr)
 Thanks.
 
 Best regards.
-
