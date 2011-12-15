@@ -169,50 +169,8 @@ file **res/values-da/strings.xml**:
 `continue_without_public_key_instructions_fmt` is not defined.  
   
 file **res/values-de/strings.xml**:  
-`account_settings_message_format_auto` is not defined.  
-`settings_import_failed_header` is not defined.  
-`settings_import_outgoing_server` is not defined.  
-`settings_importing` is not defined.  
-`settings_export_dialog_title` is not defined.  
-`refuse_to_save_draft_marked_encrypted_dlg_title` is not defined.  
-`settings_export_all` is not defined.  
-`settings_import_use_incoming_server_password` is not defined.  
-`app_htmlcleaner_license` is not defined.  
-`import_export_action` is not defined.  
-`settings_import_selection` is not defined.  
-`settings_import` is not defined.  
-`account_settings_strip_signature_summary` is not defined.  
-`account_settings_crypto_auto_encrypt` is not defined.  
-`account_settings_crypto_auto_encrypt_summary` is not defined.  
-`settings_import_global_settings_success` is not defined.  
-`settings_import_success` is not defined.  
-`back_action` is not defined.  
-`settings_import_success_header` is not defined.  
-`manage_accounts_moving_message` is not defined.  
-`account_setup_incoming_autodetect_namespace_label` is not defined.  
-`settings_import_activate_account_header` is not defined.  
-`continue_without_public_key_dlg_title` is not defined.  
-`settings_export_failure` is not defined.  
-`settings_import_failure` is not defined.  
-`refuse_to_save_draft_marked_encrypted_instructions_fmt` is not defined.  
-`settings_exporting` is not defined.  
-`settings_import_setting_passwords` is not defined.  
-`settings_unknown_version` is not defined.  
-`settings_import_server_passwords` is not defined.  
-`settings_import_dialog_title` is not defined.  
-`activate_account_action` is not defined.  
-`settings_export_success` is not defined.  
-`settings_import_scanning_file` is not defined.  
-`settings_import_incoming_server` is not defined.  
-`settings_import_global_settings` is not defined.  
-`account_settings_strip_signature_label` is not defined.  
-`settings_export_success_header` is not defined.  
-`settings_export_account` is not defined.  
-`global_settings_confirm_action_delete_starred` is not defined.  
-`app_copyright_fmt` is not defined.  
-`continue_without_public_key_instructions_fmt` is not defined.  
-`settings_export_failed_header` is not defined.  
-`settings_import_activate_account_intro` is not defined.  
+`app_htmlcleaner_license is not defined.
+`app_copyright_fmt is not defined.
   
 file **res/values-es/strings.xml**:  
 `read_receipt_disabled` is not defined.  
@@ -1191,21 +1149,8 @@ file **res/values-fr-rCA/strings.xml**:
 `manage_back_summary` is not defined.  
 `account_setup_options_mail_display_count_250` is not defined.  
   
-file **res/values-fr/strings.xml**:  
-`account_settings_message_format_auto` is not defined.  
-`refuse_to_save_draft_marked_encrypted_dlg_title` is not defined.  
-`app_htmlcleaner_license` is not defined.  
-`account_settings_strip_signature_summary` is not defined.  
-`account_settings_crypto_auto_encrypt` is not defined.  
-`account_settings_crypto_auto_encrypt_summary` is not defined.  
-`account_setup_check_settings_title` is not defined.  
-`back_action` is not defined.  
-`account_setup_incoming_autodetect_namespace_label` is not defined.  
-`continue_without_public_key_dlg_title` is not defined.  
-`refuse_to_save_draft_marked_encrypted_instructions_fmt` is not defined.  
-`account_settings_strip_signature_label` is not defined.  
-`global_settings_confirm_action_delete_starred` is not defined.  
-`continue_without_public_key_instructions_fmt` is not defined.  
+file **res/values-fr/strings.xml**:
+`app_htmlcleaner_license is not defined.
   
 file **res/values-gl/strings.xml**:  
 `read_receipt_disabled` is not defined.  
