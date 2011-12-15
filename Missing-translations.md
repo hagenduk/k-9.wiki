@@ -169,8 +169,8 @@ file **res/values-da/strings.xml**:
 `continue_without_public_key_instructions_fmt` is not defined.  
   
 file **res/values-de/strings.xml**:  
-`app_htmlcleaner_license is not defined.
-`app_copyright_fmt is not defined.
+`app_htmlcleaner_license` is not defined.  
+`app_copyright_fmt` is not defined.
   
 file **res/values-es/strings.xml**:  
 `read_receipt_disabled` is not defined.  
@@ -1149,8 +1149,8 @@ file **res/values-fr-rCA/strings.xml**:
 `manage_back_summary` is not defined.  
 `account_setup_options_mail_display_count_250` is not defined.  
   
-file **res/values-fr/strings.xml**:
-`app_htmlcleaner_license is not defined.
+file **res/values-fr/strings.xml**:  
+`app_htmlcleaner_license` is not defined.
   
 file **res/values-gl/strings.xml**:  
 `read_receipt_disabled` is not defined.  
