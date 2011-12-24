@@ -1,6 +1,6 @@
 #Release Notes
 
-# K-9 Mail 4.000 (not yet released)
+# K-9 Mail 4.000 (December 24, 2011)
 
 ## User Interface
 
