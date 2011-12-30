@@ -1,5 +1,11 @@
 #Release Notes
 
+# K-9 Mail 4.001 (December 26, 2011)
+
+## Bug fixes
+* Fixed a bug that stopped WebDAV support from working for many users
+
+
 # K-9 Mail 4.000 (December 24, 2011)
 
 ## User Interface
