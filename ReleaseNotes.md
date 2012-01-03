@@ -1,5 +1,10 @@
 #Release Notes
 
+# K-9 Mail 4.002 (January 2, 2012)
+
+* Show/hide ListView footer depending on message list type (Fixes issue 3946)
+* Added new Danish translation
+
 # K-9 Mail 4.001 (December 26, 2011)
 
 ## Bug fixes
