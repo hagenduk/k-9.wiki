@@ -1,5 +1,10 @@
 #Release Notes
 
+# K-9 Mail 4.003 (January 8, 2012)
+
+* Fix the swipe detection algorithm in message list. (Issue 3875)
+* Fix crash when deleting an account. (Issue 3954)
+
 # K-9 Mail 4.002 (January 2, 2012)
 
 * Show/hide ListView footer depending on message list type (Fixes issue 3946)
