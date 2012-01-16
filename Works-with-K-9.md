@@ -9,6 +9,7 @@ Widgets:
 
 * [Email Widget](https://market.android.com/details?id=de.foobarsoft.emailwidget) - Fancy mail preview and count widgets (paid)
 * [K-9 Data Killer](https://market.android.com/details?id=org.r3pek.k9datakiller) - Allows you to manage background sync
+* [MailListWidget for K-9](https://market.android.com/details?id=com.fabefour.MailListWidgetK9) - Mail list preview widget
 * [Mail Widget](https://market.android.com/details?id=com.chfsoft.android.m9widget) - Mail preview widget
 
 
