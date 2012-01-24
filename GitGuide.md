@@ -173,4 +173,6 @@ to
       ref=$(git symbolic-ref HEAD 2> /dev/null) || return
       echo "("${ref#refs/heads/}") "
     }
-    PS1='\[\033[01;32m\]\u@\h\[\033[01;34m\] \W \[\033[01;33m\]$(parse_git_branch)\[\033[01;34m\]\$\[\033[00m\] '
+    PS1='\ [\033[01;32m\]\u@\h\ [\033[01;34m\] \W \ [\033[01;33m\]$(parse_git_branch)\ [\033[01;34m\]\$\ [\033[00m\] '
+
+(but remove all the spaces in `PS1` between `\` and `[`, as the wiki thinks it's the start of \[\LaTeX\] input)
