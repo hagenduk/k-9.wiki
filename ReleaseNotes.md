@@ -1,5 +1,15 @@
 #Release Notes
 
+# K-9 Mail 4.005 (January 27, 2012)
+
+* Fixed "mark as unread" from message view (Issue 3958)
+
+# K-9 Mail 4.004 (January 20, 2012)
+
+* Fixed problem when importing multiple accounts
+* Fixed bug that caused drafts to be lost under certain circumstances (Issue 3696)
+* Fixed importing account settings for IMAP accounts (Issue 3986)
+
 # K-9 Mail 4.003 (January 8, 2012)
 
 * Fix the swipe detection algorithm in message list. (Issue 3875)
