@@ -15,58 +15,6 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Difficulty''': medium
 * '''Mentor(s) interested in this project''': Jesse Vincent jesse@fsck.com
 
-== Overhaul database ==
-
-* '''Description''': Overhaul database to enable the following features:
-*# Messages:
-*#* Store complete MIME structure
-*#* Not exactly new but very important: support partially downloaded messages (and message parts)
-*#* Support threading
-*#* Support easy displaying of message/rfc822 messages
-*#* Support easy displaying of messages contained in a Multipart/digest part
-*#* Support S/MIME
-*#* Support PGP/MIME
-*#* Keep track of new messages (don't show unread count in notifications)
-*# Folders:
-*#* Support folder hierarchy
-*#* Support local folders
-*# All data:
-*#* Expose tables (global settings, accounts, folders, messages) via a [[ContentProvider|http://developer.android.com/reference/android/content/ContentProvider.html]] and only use that ContentProvider to access the database
-*#* Expose the ContentProvider to third-party applications, but with strict access control (permissions, e.g. read messages, write messages)
-*#* Support import/export of settings
-* '''Bonus points''': Show "database upgrade" screen when upgrading the database (see [[issue 1601|https://code.google.com/p/k9mail/issues/detail?id=1601]]).
-* Issue tracker:
-** [[Issue 258|https://code.google.com/p/k9mail/issues/detail?id=258]]
-** [[Issue 631|https://code.google.com/p/k9mail/issues/detail?id=631]]
-** [[Issue 641|https://code.google.com/p/k9mail/issues/detail?id=641]]
-** [[Issue 1033|https://code.google.com/p/k9mail/issues/detail?id=1033]]
-** [[Issue 1045|https://code.google.com/p/k9mail/issues/detail?id=1045]]
-** [[Issue 2017|https://code.google.com/p/k9mail/issues/detail?id=2017]]
-** [[Issue 17|https://code.google.com/p/k9mail/issues/detail?id=17]]
-** [[Issue 2160|https://code.google.com/p/k9mail/issues/detail?id=2160]]
-* '''Requires''': knowledge of Java and the Android SDK, database design
-* '''Difficulty''': hard
-* '''Mentor(s) interested in this project''':
-** cketti &lt;cketti (at) gmail (dot) com&gt; (might apply as student, though)
-
-== Implement missing IMAP features/extensions ==
-
-* '''Description''': There are some IMAP features we don't fully support yet. Also there exist a lot of IMAP extensions that could make life easier, especially on a mobile device.
-** UIDVALIDITY handling ([[RFC 3501, §2.3.1.1|http://tools.ietf.org/html/rfc3501#section-2.3.1.1]], [[issue 2931|https://code.google.com/p/k9mail/issues/detail?id=2931]]) - Currently we completely ignore this. That is BAD!
-** improve IMAP parser (add some context-sensitivity) - Not all responses are equal. Don't treat them that way.
-** better handling of failing commands ([[issue 2916|https://code.google.com/p/k9mail/issues/detail?id=2916]])
-** make use of UIDPLUS extension if available ([[RFC 4315|http://tools.ietf.org/html/rfc4315]], [[issue 861|https://code.google.com/p/k9mail/issues/detail?id=861]]) - Will save round-trips to the server when copying/moving or uploading messages
-** use NOTIFY extension if available ([[RFC 5465|http://tools.ietf.org/html/rfc5465]])
-** support for using different namespaces at the same time ([[RFC 2342|http://tools.ietf.org/html/rfc2342]], [[issue 1992|https://code.google.com/p/k9mail/issues/detail?id=1992]])
-** server-side search (needs UI adjustments?, [[RFC 3501, §6.4.4|http://tools.ietf.org/html/rfc3501#section-6.4.4]])
-** enable creation/deletion/renaming of mailboxes (folders) (needs UI support, [[issue 162|https://code.google.com/p/k9mail/issues/detail?id=162]])
-** enable (un)subscribing to folders (needs UI support, [[RFC 3501, §6.3.6|http://tools.ietf.org/html/rfc3501#section-6.3.6]])
-** use CATENATE extension when storing a forwarded message with attachments in the sent folder ([[RFC 4469|http://tools.ietf.org/html/rfc4469]])
-* '''Requires''': knowledge of Java and the Android SDK
-* '''Difficulty''': medium
-* '''Mentor(s) interested in this project''':
-** cketti
-
 == Improve security & privacy ==
 
 * database encryption (optional)
@@ -75,20 +23,7 @@ While students are welcome to apply with their own well-formed project ideas, he
 * SSL/TLS: warn on every certificate change, show certificate details (especially the fingerprint) (optional)
 * check revocation state of certificates (in light of recent events: [[https://blog.torproject.org/blog/detecting-certificate-authority-compromises-and-web-browser-collusion]] and [[http://www.comodo.com/Comodo-Fraud-Incident-2011-03-23.html]])
 * '''Mentor(s) interested in this project''':
-** achen
 
 == Proper error reporting ==
 
 See "State and error reporting" here: [[Feature-sketch-pad]]
-
-== Setup wizard & auto-configuration ==
-
-* similar to Mozilla's auto-configuration
-* see [[issue 2331|https://code.google.com/p/k9mail/issues/detail?id=2331]]
-
-== Microsoft Exchange ActiveSync Support == 
-
-* '''Description:''' K-9 is currently using WebDAV for Exchange support, which is very difficult to implement in a manner that supports all Exchange deployments. It is also obsolete as of version 2010. We would like to port the EAS support in the AOSP mail app to K-9.
-* '''Requires''': Knowledge of Java and the Android SDK. Basic Exchange knowledge would also be beneficial.
-* '''Difficulty''': Hard (scope currently unknown)
-* '''Mentor(s) interested in this project''': Kris Wong &lt;kris.p.wong at gmail dot com&gt;
