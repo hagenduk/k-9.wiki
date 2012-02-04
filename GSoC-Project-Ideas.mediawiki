@@ -13,7 +13,7 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Description''': undo for operations like delete/archive/send(?).
 * '''Requires''': knowledge of Java and the Android SDK
 * '''Difficulty''': medium
-* '''Mentor(s) interested in this project''': Jesse Vincent jesse@fsck.com
+* '''Mentor(s) interested in this project''':
 
 == Improve security & privacy ==
 
@@ -27,3 +27,4 @@ While students are welcome to apply with their own well-formed project ideas, he
 == Proper error reporting ==
 
 See "State and error reporting" here: [[Feature-sketch-pad]]
+* '''Mentor(s) interested in this project''':
