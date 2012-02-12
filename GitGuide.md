@@ -15,9 +15,9 @@ First, set up a GitHub account if you don't already have one at https://github.c
 
 To clone your repo locally, enter
 
-    $ git clone git@github.com:username/k-9.git
+    $ git clone git@github.com:USERNAME/k-9.git
 
-This will create a directory called "k-9" in your current directory. In order for your code to keep up with K-9's development, you need to configure another remote. The default remote named "origin" points to your fork on GitHub. To keep track of the original repo, add a remote named "upstream":
+This will create a directory called "k-9" in your current directory. `USERNAME` is your github username (most occurances of code in CAPS in this guide is meant as a variable, with the exceptions of HEAD which is git-specific and the bash code at the end of this document). In order for your code to keep up with K-9's development, you need to configure another remote. The default remote named "origin" points to your fork on GitHub. To keep track of the original repo, add a remote named "upstream":
 
     $ cd k-9
     $ git remote add upstream git://github.com/k9mail/k-9.git
@@ -68,11 +68,11 @@ You'll need to make sure your Android device is set to USB debugging (Settings -
 If you've made any changes to files outside of `src/` then you probably need to `$ ant clean` before you can compile it (definitely true for changes to files in `res/`)
 
 Note: Android apps are signed by the publisher (in K-9's case, [obra](https://github.com/obra)), and the K9-debug.apk is not signed by him, so an install of your build will fail if a released version of K-9 is installed. You can use an emulator, or remove K-9 from your phone first (and probably all of it's data). If you have root on your phone then you can backup your data which is in `/data/data/com.fsck.k9`.
-Now you can (re)install your own builds of K-9.
+Now you can (re)install your own builds of K-9. Alternatively, you can install a completely separate version of K-9 by always doing `./tools/build-beta debug` instead of `ant debug` (requires perl to be installed in your path).
 
 ###Committing changes
 
-Once you're happy, you need to add and commit your changes. Make sure not to add any files that were changed just for you (like build.properties, for example) to be able to compile it on your system.
+Once you're happy, you need to add and commit your changes. Make sure not to add any files that were changed just for you (like build.properties, for example -- use local.properties instead) to be able to compile it on your system.
 
 To add changed files enter
 
@@ -80,6 +80,10 @@ To add changed files enter
 
 The staged column shows how many changes have been added. The unstaged column shows how many changes have not been added. Enter `u` to update, then to add files 1, 2 and 4 enter `1 2 4`, leaving 3 unstaged.
 Press enter again, then `q` to quit.
+
+A shortcut to add all _changed_ files is
+
+    $ git add -u
 
 If you need to add new files enter
 
