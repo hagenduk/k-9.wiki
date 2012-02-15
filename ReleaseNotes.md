@@ -1,5 +1,10 @@
 #Release Notes
 
+# K-9 Mail 4.006 (February 15, 2012)
+
+* Upgraded the "read messages" and "delete messages" permissions from "normal" to "dangerous" to allow users and devices to better manage user data security.
+* Fixed a rare NPE in autocompletion of email addresses.
+
 # K-9 Mail 4.005 (January 27, 2012)
 
 * Fixed "mark as unread" from message view (Issue 3958)
