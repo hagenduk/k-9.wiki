@@ -26,11 +26,9 @@ Key Sequence: Menu/Settings/Account Settings/Sending Mail/Composition Defaults
 
 In this dialog, you can enter Your Name, Your Email Address, Bcc all messages to, CHECK (or uncheck) USE SIGNATURE, enter your signature using correct syntax of top line of signature with -- followed by a line break, and enter your desired signature. Choose radio button to place Signature position before or after quoted text.
 
-
 ## How can I configure the _Archive_, _Drafts_, _Sent_, _Spam_ and _Trash_ folders? 
 
 "Account settings" (via long click or Menu) > "Folders" ("Incoming server" in pre-3.400 versions)
-
 
 ## How can I attach `*.xyz` files? 
 
@@ -40,18 +38,15 @@ Compatible file managers:
 
 * [OI File Manager](http://www.openintents.org/en/filemanager) ([open source](http://code.google.com/p/openintents/))
 
-
 ## Why aren't my settings saved?
 
 Please use the `Back` key to leave all settings screens in order to trigger settings save.
-
 
 ## Why does "Mark all messages as read" say that there are messages I can't see?
     
 K-9 lets you choose to only sync the most recent messages to your phone.
 This particuar feature operates on all messages, even if you've chosen 
 to sync only the last 10 messages to your phone.
-
 
 ## K-9 is taking ages to fetch messages, help!
 
@@ -69,11 +64,9 @@ This normally happen when you have a POP account that has a huge inbox folder. I
 
 To prevent that to happen, you simply have to move all these messages in another folder in your account. We don't recommand to keep all your incoming messages into the inbox of your POP account.
 
-
 ## K-9 is crashing, please help!
 
 If you can't find a similar problem at [[http://code.google.com/p/k9mail/issues/list]], please file a new issue and provide a [debug log](LoggingErrors) and detailed steps on how to reproduce the problem if possible.
-
 
 ## Where is the source code?
 
@@ -81,9 +74,12 @@ If you can't find a similar problem at [[http://code.google.com/p/k9mail/issues/
 
 See also: [How to build K-9 Mail](BuildingK9).
 
-
 ## Why are there no release notes/list of changes for version x?
 
 We only publish [[release notes|https://github.com/k9mail/k-9/wiki/ReleaseNotes]] for stable releases that are also pushed to the Android Market. Stable releases have even minor version numbers (e.g. 3.600, 3.800). Stable releases are only updated to fix serious bugs (3.601, 3.602, etc.).
 
-K-9 Mail packages with odd minor version numbers (e.g. 3.713, 3.900) are development builds. If you use them you have to be prepared to encounter some newly introduced bugs. But you also get to use the latest features; and by using the development versions you can help us to spot and fix those bugs early.
+K-9 Mail packages with odd minor version numbers (e.g. 3.713, 3.900) are development builds. If you use them you should be prepared to encounter some newly introduced bugs. But, you also get to use the latest features; and by using the development versions you can help us to spot and fix those bugs early.
+
+## What is the difference between pushing and polling?
+
+Depending on what type of account you have configured, K-9 may support either push or poll for fetching new mail (see Account settings > Fetching mail). At this time, K-9 only supports push for IMAP accounts. Polling refers to the mail client periodically asking the mail server for new mail, on some configured time increment. Pushing refers to the mail client keeping an open connection to the mail server, so that the server can inform the client of new mail as soon as it is received. Pushing typically uses more battery for a few reasons. First, when you have any account configured to push, this keeps an Android service running at all times. This service keeps 1 open connection to the mail server for each folder configured to push (which also uses battery power). And lastly, pushing will typically lead to more frequent communications between the client and the server.
