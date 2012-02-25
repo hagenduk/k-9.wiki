@@ -55,7 +55,7 @@ You can also pass these parameters to Eclipse on the command line. Now...
 0. Set the 'Compiler compliance level' to 1.6
 0. Click OK
 
-You should now be able to build the project. If it had been built previously, make sure you clean it first.
+You should now be able to build the project. If it had been built previously, make sure you clean it first.  If you get errors about missing translation information for some locales, go to Project -> Properties -> Android Lint Settings and change the severity of MissingTranslations to Warning.
 
 ## To install on your simulator or local device
 
