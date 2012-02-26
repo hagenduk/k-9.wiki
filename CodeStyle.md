@@ -19,53 +19,12 @@ as
 
 
 ## EOL  ##
-We're trying to make sure all source and resource files consistently use LFs as line delimiters to avoid merge conflicts. For this someone should now and then run:
+We're trying to make sure all source and resource files consistently use LFs as line delimiters to avoid merge conflicts. 
 
-    svn propset svn:eol-style LF -R src res/values* res/layout* res/menu res/xml
+On Windows, the easiest way to handle this is to have git do it for you.  By executing 
+`$ git config --global core.autocrlf true`
+at any command prompt.  This will cause git to checkout files using Windows-style line endings (CRLF), but all checkins will convert line endings to LF.  
 
-to set the property for newly created files.
-
-This should be synchronized with the committers, as it could cause merge problems.
-
-### mixed EOLs  ###
-Some files may be inconsistent already, using a mix of LF and CRLF (or possibly even CR). SVN can't automatically fix those, so here's a script to find them (./check_eols.py) and also to fix them (./check_eols.py fix).
-
-    
-    #!/usr/bin/python
-    
-    import os
-    import re
-    import sys
-    
-    dirs = ['src', 'res']
-    
-    fix = False
-    if len(sys.argv) > 1 and sys.argv[1] == 'fix':
-        fix = True
-    
-    def exclude_dir(path):
-        excludes = [r'.*/[.]svn.*', r'.*/drawable.*', r'.*src/org/.*']
-        for exclude in excludes:
-            if re.match(exclude, path):
-                return True
-        return False
-    
-    for d in dirs:
-        for (path, dirs, files) in os.walk(d):
-            if exclude_dir(path):
-                continue
-            for fn in files:
-                fullpath = path + '/' + fn
-                data = file(fullpath, 'r').read()
-                crlfs = data.count('\r\n')
-                lfs = data.count('\n') - crlfs
-                crs = data.count('\r') - crlfs
-                if crlfs > 0 or crs > 0:
-                    print "%4d LFs, %4d CRs, %4d CRLFs, %s" % (lfs, crs, crlfs, fullpath),
-                    if fix:
-                        fixed_data = data.replace('\r\n', '\n')
-                        fixed_data = fixed_data.replace('\r', '\n')
-                        file(fullpath, 'w').write(fixed_data)
-                        print "...fixed."
-                    else:
-                        print
+On Mac and Linux, you can use 
+`$ git config --global core.autocrlf input` 
+to make sure you only commit LF line endings.
