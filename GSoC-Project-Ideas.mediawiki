@@ -8,6 +8,20 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Difficulty''': easy/medium/hard
 * '''Mentor(s) interested in this project''': include a name and email address here if applicable.  You can propose an idea without necessarily being willing to mentor it.
 
+== Improve message list ==
+
+* '''Description''': Improve the message list to deliver an awesome user experience
+** While ListView is not too bad at handling a gazillion of list items our current adapter makes things difficult by always loading all messages (not completely, but still) into memory. Optimizing that is the most important part of this project.
+** Implement pull-to-refresh to start checking mail
+** Add section headers to visually separate messages by sort key (usually the date)
+** Populate the unified inbox temporalily evenly between folders ([[Issue 4086|https://code.google.com/p/k9mail/issues/detail?id=4086]])
+** Small UI tweaks like hiding the "Load up to x more" footer when there are no more messages on the server
+* '''Requires''': knowledge of Java, the Android SDK, and basic understanding of (SQL) databases
+* '''Difficulty''': medium/hard
+* '''Resources:''' [[The World of ListView|https://www.youtube.com/watch?v=wDBM6wVEO70]]
+* '''Mentor(s) interested in this project''': cketti
+
+
 == Undo ==
 
 * '''Description''': undo for operations like delete/archive/send(?).
