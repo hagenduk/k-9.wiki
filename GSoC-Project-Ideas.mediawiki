@@ -31,6 +31,14 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Difficulty''': medium
 * '''Mentor(s) interested in this project''': cketti
 
+== Home screen widget (message list) ==
+
+* '''Description''': Create a (resizable) home screen widget that displays a (scrollable) message list.
+* '''Requires''': knowledge of Java and the Android SDK
+* '''Difficulty''': medium
+* '''Mentor(s) interested in this project''':
+
+
 == Undo ==
 
 * '''Description''': undo for operations like delete/archive/send(?).
