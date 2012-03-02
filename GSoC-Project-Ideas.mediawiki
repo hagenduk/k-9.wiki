@@ -38,6 +38,17 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Difficulty''': medium
 * '''Mentor(s) interested in this project''':
 
+== Improve message composition ==
+
+* '''Description''': Make composing messages with K-9 Mail fun and exciting...
+** [[WYSIWYG|http://en.wikipedia.org/wiki/WYSIWYG]] editing: bold, italic, underline, insert links, insert images (handling inline images using the current LocalStore is probably difficult)
+** Add optional spell checker
+** Always show the currently selected identity. Allow changing the identity used for sending by clicking on it.
+** Make it easier to remove individual recipients
+** Allow selecting contact groups
+* '''Requires''': knowledge of Java and the Android SDK
+* '''Difficulty''': medium
+* '''Mentor(s) interested in this project''':
 
 == Undo ==
 
