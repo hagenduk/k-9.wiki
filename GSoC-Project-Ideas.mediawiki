@@ -21,6 +21,15 @@ While students are welcome to apply with their own well-formed project ideas, he
 * '''Resources:''' [[The World of ListView|https://www.youtube.com/watch?v=wDBM6wVEO70]]
 * '''Mentor(s) interested in this project''': cketti
 
+== Proxy server support ==
+
+* '''Description''': Modify K-9 Mail to be able to use a proxy server for all network connections. This will allow K-9 Mail to work with [[Orbot|https://guardianproject.info/apps/orbot/]] even on non-rooted phones.
+** Use proxy server for IMAP/POP3/WebDAV/SMTP connections
+** Use proxy server for DNS queries
+** Make the WebView component used to display messages use the proxy server to fetch remote content (see [[http://manojtk.blogspot.com/2011/01/android-webview-proxy-setting.html]])
+* '''Requires''': knowledge of Java, the Android SDK, and IP network fundamentals
+* '''Difficulty''': medium
+* '''Mentor(s) interested in this project''': cketti
 
 == Undo ==
 
