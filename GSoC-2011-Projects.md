@@ -1,6 +1,6 @@
-# Projects
+# GSoC 2011 Projects
 
-For 2011, we have four Google Summer of Code projects:
+For 2011, we had four Google Summer of Code projects:
 
 [[Microsoft Exchange ActiveSync Support]]
 by Vitaly Polonetsky (m_vitaly)
