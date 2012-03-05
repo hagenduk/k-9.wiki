@@ -15,6 +15,7 @@ While students are welcome to apply with their own well-formed project ideas, he
 ** Implement pull-to-refresh to start checking mail
 ** Add section headers to visually separate messages by sort key (usually the date)
 ** Populate the unified inbox temporalily evenly between folders ([[Issue 4086|https://code.google.com/p/k9mail/issues/detail?id=4086]])
+** Implement [[SectionIndexer|http://developer.android.com/reference/android/widget/SectionIndexer.html]] for fast scrolling through the message list.
 ** Small UI tweaks like hiding the "Load up to x more" footer when there are no more messages on the server
 * '''Requires''': knowledge of Java, the Android SDK, and basic understanding of (SQL) databases
 * '''Difficulty''': medium/hard
