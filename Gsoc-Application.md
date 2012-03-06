@@ -4,9 +4,9 @@ Description:
 
 K-9 Mail is an open-source e-mail client with search, IMAP push email, multi-folder sync, flagging, filing, signatures, bcc-self, PGP, mail on SD & more!  It is based on the Email application shipped with the initial release of Android.
 
-K-9 supports IMAP, POP3 and Exchange 2003/2007 (with WebDAV).
+K-9 supports IMAP, POP3, and Exchange 2003/2007 (with WebDAV).
 
-With over 2,300,000 downloads and 840,000 active users, K-9 mail has a large, enthusiastic installbase.  It can be obtained from the Android Market here: <https://market.android.com/details?id=com.fsck.k9>
+With over 2,300,000 downloads and 840,000 active users, K-9 mail has a large, enthusiastic installed base.  It can be obtained from the Android Market here: <https://market.android.com/details?id=com.fsck.k9>
 
 Homepage: https://github.com/k9mail
 
@@ -15,14 +15,14 @@ Homepage: https://github.com/k9mail
 We are applying to GSoC 2012 in order to
 broaden our developer base, to share our
 knowledge of mobile development with
-students, and hopefully to get some
+students, and hopefully get some
 features implemented.
 
 ## Previous GSoC experience:
 
 Last year our organization participated for the first time.
 We had 4 mentors working with 4 students. We learned that
-mentoring students can be a lot of work, so we decided to
+mentoring students can be a lot of work, so we've decided to
 assign 2 mentors per student this year.
 
 URL for ideas page: https://github.com/k9mail/k-9/wiki/GSoC-Project-Ideas
@@ -30,7 +30,7 @@ URL for ideas page: https://github.com/k9mail/k-9/wiki/GSoC-Project-Ideas
 User mailing list: http://groups.google.com/group/k-9-mail
 Developer mailing list: https://groups.google.com/group/k-9-dev
 
-IRC channel: irc.freenode.net#k-9
+IRC channel: irc.freenode.net #k-9
 
 ## Application Template for Students:
 
@@ -51,13 +51,13 @@ Gtalk:
 
 Background  
 
-* What are you studying? what classes have you learned a lot from?
-* Do you have any relevant programming experience or sample code? (it's not the end of the world if you don't) 
-* Are you familiar with how open source projects work together? if you've written code for any, tell us; if not, tell us how you've been otherwise involved (ex. helping newbies on mailing lists, organizing installfests, etc.) 
+* What are you studying?  What classes have you learned a lot from?
+* Do you have any relevant programming experience or sample code? (It's not the end of the world if you don't.) 
+* Are you familiar with how open source projects work together?  If you've written code for any, tell us; if not, tell us how you've otherwise been involved (ex. helping newbies on mailing lists, organizing installfests, etc.) 
 * Whether or not you're an experienced programmer, tell us about a major non-programming project you've worked on
-* What platform (operating system, distro etc.) do you use to code?  What do you like about it?
-* What programming languages are you comfortable writing in? Note which are your two favourites.  If you only have one favourite that's ok too.
-* Tell us a bit about your work experience; you can include a resume if you'd like, or just summarize the interesting parts 
+* What platform (operating system, distro, IDE, etc.) do you use to code?  What do you like about it?
+* What programming languages are you comfortable writing in?  Note which are your two favourites.  If you only have one favourite, that's ok too.
+* Tell us a bit about your work experience; you can include a resume if you'd like, or just summarize the interesting parts .
 
 ### Project
 
@@ -71,8 +71,8 @@ Background
 ### Pre-proposal Assignment
 
 Students are expected to have installed
-Eclipse with the Android libraries,
-forked K-9 on Github, and submitted a
+Eclipse or IntelliJ IDEA with the Android libraries,
+forked K-9 on GitHub, and submitted a
 "hello world" patch to a branch.
 
 
@@ -91,8 +91,7 @@ In return, we promise to:
 
 * answer your questions promptly and provide a supportive environment
 * make sure our infrastructure works for you
-* have a weekly interactive chat (voice or text, whichever you prefer) to talk about your progress and help make sure
-you're not stuck
+* have a weekly interactive chat (voice, text, screen share -- whichever you prefer) to talk about your progress and help make sure you're not stuck
 
 Do you agree to this commitment?
 
@@ -103,8 +102,8 @@ Do you agree to this commitment?
 
 We've selected mentors who are long-time contributors
 to the project and are familiar with
-working alongside junior developers. All of them have
-already participated last year. Three as mentor, one as student.
+working alongside junior developers. All of our mentors
+participated in GSoC last year; three as mentors and one as a student.
 
 ## What is your plan for dealing with disappearing students?
 
@@ -143,7 +142,7 @@ mentor-to-student ratio.
 ## What steps will you take to encourage students to interact with your project's community before, during and after the program? 
 
 There will be pre-application homework
-for our applicants which will likely
+for our students, which will likely
 mean they end up in the IRC channel or
 on the mailing list.  We hope that they
 will find the community so welcoming
