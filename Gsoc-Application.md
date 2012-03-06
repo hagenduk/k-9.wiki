@@ -6,13 +6,13 @@ K-9 Mail is an open-source e-mail client with search, IMAP push email, multi-fol
 
 K-9 supports IMAP, POP3 and Exchange 2003/2007 (with WebDAV).
 
-With over 800,000 downloads and 350,000 active users, K-9 mail has a large, enthusiastic installbase.  It can be obtained from the Android Market here: <https://market.android.com/details?id=com.fsck.k9&feature=search_result>
+With over 2,300,000 downloads and 840,000 active users, K-9 mail has a large, enthusiastic installbase.  It can be obtained from the Android Market here: <https://market.android.com/details?id=com.fsck.k9>
 
 Homepage: https://github.com/k9mail
 
 ## Why applying to GSoC:
 
-We are applying to GSoC 2011 in order to
+We are applying to GSoC 2012 in order to
 broaden our developer base, to share our
 knowledge of mobile development with
 students, and hopefully to get some
@@ -20,17 +20,15 @@ features implemented.
 
 ## Previous GSoC experience:
 
-While our organization did not
-participate previously, our organization
-admin, Leigh Honeywell, was an admin and
-mentor for Xelerance in 2009.  That
-project saw 4/5 students pass and code
-incorporated into several upstream
-codebases.
+Last year our organization participated for the first time.
+We had 4 mentors working with 4 students. We learned that
+mentoring students can be a lot of work, so we decided to
+assign 2 mentors per student this year.
 
 URL for ideas page: https://github.com/k9mail/k-9/wiki/GSoC-Project-Ideas
 
-Mailing list: http://groups.google.com/group/k-9-mail is both our developer and user mailing list.
+User mailing list: http://groups.google.com/group/k-9-mail
+Developer mailing list: https://groups.google.com/group/k-9-dev
 
 IRC channel: irc.freenode.net#k-9
 
@@ -103,13 +101,14 @@ Do you agree to this commitment?
 
 ## How did you select mentors? Be specific.
 
-We've selected mentors who are already
-familiar with the codebase and with
-working alongside junior developers.
+We've selected mentors who are long-time contributors
+to the project and are familiar with
+working alongside junior developers. All of them have
+already participated last year. Three as mentor, one as student.
 
 ## What is your plan for dealing with disappearing students?
 
-In Leigh's experience, students
+In our experience, students
 disappear for two reasons:
 
 * life gets in the way
@@ -121,14 +120,14 @@ sometimes be prevented by getting the
 student in the habit of making small
 incremental changes and checking those
 in regularly.  "Don't break the chain" etc.
+We are prefering project that can be split
+into small parts and plan to merge those early.
 
 Dealing with insecurity comes down to
 creating an environment where the
 student doesn't feel bad asking "stupid"
-or novice questions.  Leigh makes a
-habit of asking stupid questions on a
-regular basis so others feel empowered
-to do the same :)
+or novice questions.  We're doing our best
+to encourage students to ask us any question.
 
 ##  What is your plan for dealing with disappearing mentors? 
 
@@ -145,7 +144,7 @@ mentor-to-student ratio.
 
 There will be pre-application homework
 for our applicants which will likely
-mean they end up in the irc channel or
+mean they end up in the IRC channel or
 on the mailing list.  We hope that they
 will find the community so welcoming
 that they don't even think twice about
@@ -153,7 +152,7 @@ sticking around after GSoC.
 
 ## If you are a small or new organization applying to GSoC, please list a larger, established GSoC organization or a Googler that can vouch for you here. 
 
-FIXME
+-
 
 ## Anything else you'd like to tell us? 
 
