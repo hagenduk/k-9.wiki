@@ -83,3 +83,11 @@ K-9 Mail packages with odd minor version numbers (e.g. 3.713, 3.900) are develop
 ## What is the difference between pushing and polling?
 
 Depending on what type of account you have configured, K-9 may support either push or poll for fetching new mail (see Account settings > Fetching mail). At this time, K-9 only supports push for IMAP accounts. Polling refers to the mail client periodically asking the mail server for new mail, on some configured time increment. Pushing refers to the mail client keeping an open connection to the mail server, so that the server can inform the client of new mail as soon as it is received. Pushing typically uses more battery for a few reasons. First, when you have any account configured to push, this keeps an Android service running at all times. This service keeps 1 open connection to the mail server for each folder configured to push (which also uses battery power). And lastly, pushing will typically lead to more frequent communications between the client and the server.
+
+## Why is K-9 telling me, "Syncing disabled"?
+
+It will say this if there is no network, or if there are no folders set up to pull or push (inbox by default will), or if pull and push are both disabled, or if syncing is disabled for all K-9 accounts.
+
+Most of these settings are under Settings > Account settings > Fetching mail. See Folder poll frequency, Poll folders, and Push folders. To change a folder's class, long-press on the folder and select Folder settings.
+
+The global K-9 setting is under Settings > Global settings > Network > Background sync.
