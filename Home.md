@@ -6,7 +6,7 @@ K-9 Mail is an open source email client focused on making it easy to chew throug
 
 ##Contributing to K9 Mail
 
-[Patches](https://github.com/k9mail/), [bug reports](http://code.google.com/p/k9mail/issues/), and questions (via [email](http://groups.google.com/group/k-9-mail) or #k-9 on irc.freenode.net) are always welcome.  If you feel like contributing financially, please make a donation to the local SPCA, or buy [Kaiten Mail](https://market.android.com/details?id=com.kaitenmail) from the market.
+[Patches](https://github.com/k9mail/), [bug reports](http://code.google.com/p/k9mail/issues/), and questions (via [email](http://groups.google.com/group/k-9-mail) or [chat](http://webchat.freenode.net/?channels=#k-9)) are always welcome.  If you feel like contributing financially, please make a donation to the local SPCA, or buy [Kaiten Mail](https://market.android.com/details?id=com.kaitenmail) from the market.
 
 * [[ReleaseNotes]] describes changes in each version of K-9 Mail
 * [[BuildingK9]] describes how to build the project
@@ -17,7 +17,7 @@ If you're having trouble with K-9, have a look at [[LoggingErrors]] to learn how
 
 A number of other projects are [[BasedOnK9]], and lots of other software [[Works With K-9]].
 
-Developers: Join us on IRC on #k-9 on irc.freenode.net.
+Developers: Join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9).
 
 
 ----
