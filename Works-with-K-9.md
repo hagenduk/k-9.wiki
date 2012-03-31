@@ -15,6 +15,7 @@ Widgets:
 
 Notification:
 
+* [SMS, my Car and Me](https://market.android.com/details?id=de.bulling.smstalk) - Reads out received emails
 * [Email Popup](https://market.android.com/details?id=com.blntsoft.emailpopup) - Popup dialog notification on incoming message
 
 Utility:
