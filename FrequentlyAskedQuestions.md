@@ -32,6 +32,7 @@
 
 [Why is K-9 telling me, "Syncing disabled"?](#anchor15)
 
+[I added a new folder to the account on the server, but I don't see it in K-9](#anchor16)
 
 ### <a name="anchor1"></a> How do I prevent K-9 Mail from reporting unread messages I already read from my desktop? I'm using POP3.
 
@@ -124,3 +125,7 @@ It will say this if there is no network, or if there are no folders set up to pu
 Most of these settings are under Settings > Account settings > Fetching mail. See Folder poll frequency, Poll folders, and Push folders. To change a folder's class, long-press on the folder and select Folder settings.
 
 The global K-9 setting is under Settings > Global settings > Network > Background sync.
+
+### <a name="anchor16"></a> I added a new folder to the account on the server, but I don't see it in K-9
+
+K-9 currently does not automatically update the list of folders. To refresh, while viewing the current folders, select Menu > Folders > Refresh Folders. This will also delete folders from K-9 that have been removed from the server.
