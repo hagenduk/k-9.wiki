@@ -1,5 +1,9 @@
 #Release Notes
 
+# K-9 Mail 4.007 (April 28, 2012)
+
+* K-9 4.007 includes a fix for a permissions issue on K-9's data files discovered (and fixed) by Ashley Willis.
+
 # K-9 Mail 4.006 (February 15, 2012)
 
 * Upgraded the "read messages" and "delete messages" permissions from "normal" to "dangerous" to allow users and devices to better manage user data security.
