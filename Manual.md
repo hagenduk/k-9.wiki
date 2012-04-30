@@ -39,5 +39,5 @@ Table of contents:
   * [Git Guide](GitGuide)
   * Third-party application integration
   * [[Localization]]
-* Key bindings overview
+* [Key bindings](KeyBindings)
 * [Frequently asked questions](FrequentlyAskedQuestions)
