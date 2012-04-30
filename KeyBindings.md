@@ -23,6 +23,7 @@
 <tr><td><b>r</b></td><td>reply</td><td>reply</td></tr>
 <tr><td><b>o</b></td><td>cycle sort key</td><td></td></tr>
 <tr><td><b>s</b></td><td>toggle selected</td><td>move-to-spam</td></tr>
+<tr><td><b>u</b></td><td>mark as unread</td><td>mark as unread</td></tr>
 <tr><td><b>v</b></td><td>archive</td><td>archive</td></tr>
 <tr><td><b>y</b></td><td>copy</td><td>copy</td></tr>
 <tr><td><b>shift-z</b></td><td></td><td>zoom in</td></tr>
