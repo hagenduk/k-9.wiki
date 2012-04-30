@@ -6,12 +6,17 @@ the K-9 leaders want things done? Then this guide is for you!
 ##Notice
 This page first created 20 October 2011 and may contain errors. If you have trouble with it, feel free to contact [me](https://github.com/ashleywillis), or change it if needed. You can also join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9). I created this guide as a reference for myself almost as much as for anyone else because I've only been using git for 12 days now.
 
+##Create GitHub account
+First, set up a GitHub account if you don't already have one at https://github.com/signup/free.
+
 ##Set Up Git
-Here are instructions for setting up git for [Linux](http://help.github.com/linux-set-up-git/), [OSX](http://help.github.com/mac-set-up-git/), and [Windows](http://help.github.com/win-set-up-git/). The Linux page covers installing with Synaptic (Debian/Ubuntu), but also includes important set up instructions for any distribution. Use whatever package manager your distribution uses (Gentoo example: `$ sudo emerge -av dev-vcs/git`).
+Here are instructions for setting up git for [Linux](http://help.github.com/linux-set-up-git/), [OSX](http://help.github.com/mac-set-up-git/), and [Windows](http://help.github.com/win-set-up-git/). 
+
+The Linux page covers installing with Synaptic (Debian/Ubuntu), but also includes important set up instructions for any distribution. Use whatever package manager your distribution uses (Gentoo example: `$ sudo emerge -av dev-vcs/git`).
 
 ##Set Up Your Fork
 
-First, set up a GitHub account if you don't already have one at https://github.com/signup/free. Once that is done, fork K-9 by going to https://github.com/k9mail/k-9/ and clicking on "Fork" towards the top right. In a few seconds you'll have your own repo, but it's all still just online.
+Fork K-9 by going to https://github.com/k9mail/k-9/ and clicking on "Fork" towards the top right. In a few seconds you'll have your own repo, but it's all still just online.
 
 To clone your repo locally, enter
 
