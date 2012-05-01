@@ -12,7 +12,7 @@ Table of contents:
       * POP3
       * WebDAV (Exchange)
       * Security
-  * [Deleting an email account](Manual-DeleteAccount)
+  * [Deleting an email account](Delete email account)
 * [Managing your mail](Manual-ManagingMail)
   * Reading messages
   * Deleting messages
