@@ -1,3 +1,5 @@
+There are a lot of people to thank for K9mail. This list is generated from the commit logs. But let us not  forget all the users that have provided ideas, feedback, support and encouragement.
+
 |*Contributor*|*Area of interest*|
 | Adam <alesinski@gab-dev.(none)>||
 | Alessandro Russo <axela74@yahoo.it>||
