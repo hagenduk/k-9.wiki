@@ -6,12 +6,13 @@ Table of contents:
   * [Features](FeatureList)
   * Contributors
 * [Installing K-9 Mail](Installing-K-9-Mail)
-* [Setting up an email account](Manual-AccountSetup)
-  * IMAP
-  * POP3
-  * WebDAV (Exchange)
-  * Security
-* Getting started
+* Accounts
+  * [Setting up an email account](Manual-AccountSetup)
+      * IMAP
+      * POP3
+      * WebDAV (Exchange)
+      * Security
+  * [Deleting an email account](Manual-DeleteAccount)
 * [Managing your mail](Manual-ManagingMail)
   * Reading messages
   * Deleting messages
