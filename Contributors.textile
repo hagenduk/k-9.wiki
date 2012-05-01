@@ -6,7 +6,6 @@ There are a lot of people to thank for K9mail. This list is generated from the c
 | Alexei Emanov <emanovs@yandex.ru>||
 | Andrew Chen <achen.code@gmail.com>||
 | Andrew Gaul <andrew@gaul.org>||
-| Andrew Gaul <gaul@maginatics.com>||
 | Andriy Kopanytsia <andriykopanytsia@gmail.com>||
 | András Veres-Szentkirályi <vsza@vsza.hu>||
 | Apoorv Khatreja <apoorvkhatreja@gmail.com>||
