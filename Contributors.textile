@@ -1,0 +1,82 @@
+|*Contributor*|*Area of interest*|
+| Adam <alesinski@gab-dev.(none)>||
+| Alessandro Russo <axela74@yahoo.it>||
+| Alexei Emanov <emanovs@yandex.ru>||
+| Andrew Chen <achen.code@gmail.com>||
+| Andrew Gaul <andrew@gaul.org>||
+| Andrew Gaul <gaul@maginatics.com>||
+| Andriy Kopanytsia <andriykopanytsia@gmail.com>||
+| András Veres-Szentkirályi <vsza@vsza.hu>||
+| Apoorv Khatreja <apoorvkhatreja@gmail.com>||
+| Archibald Sheran <archie.sheran@gmail.com>||
+| Ashley Willis <ashley.github@gmail.com>||
+| Ashley Willis <ashleywillis76@gmail.com>||
+| Bao-Long Nguyen-Trong <baolongnt@gmail.com>||
+| Bernhard Redl <bernhardredl@inode.at>||
+| Bradley Young <young.bradley@gmail.com>||
+| Brock Tice <brock.tice@gmail.com>||
+| Chris Banes <chris@senab.co.uk>||
+| Christian Knecht <g.chrisk@gmail.com>||
+| Dan Applebaum <danapple@danapple.com>||
+| Daniel Applebaum <danapple@danapple.com>||
+| Dmitry Ashkadov <dmitry.ashkadov@gmail.com>||
+| DraSine on Rails <DraiSine.on.Rails@gmail.com>||
+| Fiouz <fiouzy@gmail.com>||
+| Frank071 <maas.frank@gmail.com>||
+| Giuseppe Arrigo <giuseppe.arrigo@gmail.com>||
+| HIRANO Takahito <hiranotaka@zng.info>||
+| Jan Berkel <jan.berkel@gmail.com>||
+| Jan-Bart <janbart.vervoort@gmail.com>||
+| Jesse Vincent <jesse@bestpractical.com>||
+| Jesse Vincent <jesse@fsck.com>||
+| Jonas Hurrelmann <j@outpo.st>||
+| João Pedro Taveira <joao.p.taveira@gmail.com>||
+| Koji Arai <jca02266@gmail.com>||
+| Kris Wong <kris.p.wong@gmail.com>||
+| Lim Sungguk <limasdf@paran.com>||
+| Marcus Wolschon <Marcus.Wolschon@googlemail.com>||
+| Marcus Wolschon <Marcus@Wolschon.biz>||
+| Marcus Wolschon <marcus.wolschon@1und1.de>||
+| Marcus Wolschon <marcus.wolschon@googlemail.com>||
+| Mark Baker <mark@mnb.org.uk>||
+| Mark Chang <Mark.Chang@olin.edu>||
+| Matt Johnston <matt@ucc.asn.au>||
+| Matthew Brace <ismarc31@gmail.com>||
+| Nick Nikolaou <nikolasnikolaou1@gmail.com>||
+| Richard Tibbetts <tibbetts@innocuous.org>||
+| Robert Jacob <dumbfile@gmail.com>||
+| Sander Bogaert <Sander.Bogaert@gmail.com>||
+| Srinath Warrier <warriersrinath@gmail.com>||
+| Sven-Hendrik Haase <sh@lutzhaase.com>||
+| Sándor Péter Nagy <rootrulez007@gmail.com>||
+| Tammo Oepkes <toe@metan-akva.oepkes.net>||
+| Thialfihar <thi@thialfihar.org>||
+| Vitaly Polonetsky <m_vitaly@topixoft.com>||
+| Will Hawkins <hawkinsw@silver.cmf.nrl.navy.mil>||
+| Yaroslav Halchenko <debian@onerussian.com>||
+| ashley willis <ashleywillis76@gmail.com>||
+| baolongnt <baolongnt@gmail.com>||
+| bitblaster <bitblasters@gmail.com>||
+| cketti <cketti@gmail.com>||
+| cketti <cketti@googlemail.com>||
+| damor <dave-world@hotmail.com>||
+| danapple <danapple@danapple.com>||
+| edpeur <edpeur@gmail.com>||
+| igavio <igavio@hotmail.com>||
+| jmccabe <john@assen.demon.co.uk>||
+| jtbeetstra||
+| kris kechagia <kk@rndsec.net>||
+| levysiqueira <levy.siqueira@gmail.com>||
+| m0viefreak <m0viefreak.cm@googlemail.com>||
+| mwolschon <marcus.wolschon@1und1.de>||
+| mwolschon <mwolschon@dwmu-6tbpt3j.united.domain>||
+| rpimonitrbtch <rpimonitrbtch@gmail.com>||
+| sparrowhawk <sparrowhawk@gmail.com>||
+| steiler <mail.steiler@gmail.com>||
+| sunglim <limasdf@gmail.com>||
+| unknown <Kris@.(none)>||
+| unusualdiscrepancy <cfboekelo@gmail.com>||
+| wcb <wilian.barbosa@matera.com>||
+| wilian-cb <wilian-cb@hotmail.com>||
+| wongk <kris.p.wong@gmail.com>|Microsoft Exchange support|
+| yostinso++||
