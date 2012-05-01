@@ -4,7 +4,7 @@ Table of contents:
   * [What is K-9 Mail](What-is-K-9-Mail)?
   * History
   * [Features](FeatureList)
-  * Contributors
+  * [Contributors](Contributors)
 * [Installing K-9 Mail](Installing-K-9-Mail)
 * Accounts
   * [Setting up an email account](Manual-AccountSetup)
