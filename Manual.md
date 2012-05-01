@@ -5,7 +5,7 @@ Table of contents:
   * History
   * [Features](FeatureList)
   * Contributors
-* [Installing K-9 Mail](Manual-Installing)
+* [Installing K-9 Mail](Installing-K-9-Mail)
 * [Setting up an email account](Manual-AccountSetup)
   * IMAP
   * POP3
