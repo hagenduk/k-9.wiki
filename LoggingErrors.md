@@ -27,8 +27,7 @@ To fetch the debug log you can either attach the device to your PC and use the t
 
 * **Using `aLogcat` (from Android Market)**
   0. Install the application [aLogcat](https://market.android.com/details?id=org.jtb.alogcat) via the Android Market.
-  0. In aLogcat press the menu button and select _"Filter"_. Enter `k9` and press _"Okay"_.
-     **Note:** If K-9 Mail crashes ("Force close" dialog) do NOT use a filter!
+  0. In aLogcat press the menu button and select _"Filter"_. Enter `(k9|AndroidRuntime)`, check `Apply as a regular expression?`, and press _"Okay"_.
   0. Make sure that _"Level"_ is set to _"Verbose"_ (default setting)
 
 ## Step 4: Create an Issue in our Bug Tracker
