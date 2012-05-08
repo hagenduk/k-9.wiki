@@ -1,5 +1,9 @@
 #Release Notes
 
+# K-9 Mail 4.008 (May 7, 2012)
+
+* K-9 4.008 fixes a regression on Android 2.1 or earlier introduced in 4.007.
+
 # K-9 Mail 4.007 (April 28, 2012)
 
 * K-9 4.007 includes a fix for a permissions issue on K-9's data files discovered (and fixed) by Ashley Willis.
