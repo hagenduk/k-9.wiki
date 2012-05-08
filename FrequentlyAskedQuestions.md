@@ -26,7 +26,9 @@
 
 [Where is the source code?](#anchor12)
 
-[Why are there no release notes/list of changes for version x?](#anchor13)
+[Why are there no release notes/list of changes for version X?](#anchor13)
+
+[What is the difference between version 4.0xx and 4.1xx?](#anchor13b)
 
 [What is the difference between pushing and polling?](#anchor14)
 
@@ -108,11 +110,25 @@ If you can't find a similar problem at [[http://code.google.com/p/k9mail/issues/
 
 See also: [How to build K-9 Mail](BuildingK9).
 
-### <a name="anchor13"></a> Why are there no release notes/list of changes for version x?
+### <a name="anchor13"></a> Why are there no release notes/list of changes for version X?
 
-We only publish [[release notes|https://github.com/k9mail/k-9/wiki/ReleaseNotes]] for stable releases that are also pushed to the Android Market. Stable releases have even minor version numbers (e.g. 3.600, 3.800). Stable releases are only updated to fix serious bugs (3.601, 3.602, etc.).
+We only publish [[release notes|https://github.com/k9mail/k-9/wiki/ReleaseNotes]] for stable releases (see next question) that are also pushed to Google Play (formerly Android Market).
 
-K-9 Mail packages with odd minor version numbers (e.g. 3.713, 3.900) are development builds. If you use them you should be prepared to encounter some newly introduced bugs. But, you also get to use the latest features; and by using the development versions you can help us to spot and fix those bugs early.
+### <a name="anchor13b"></a> What is the difference between version 4.0xx and 4.1xx?
+
+In short:  
+4.0xx = stable / Google Play (Market)  
+4.1xx = unstable / development  
+4.2xx = the next stable  
+4.3xx = the next development
+
+See the pattern? If the digit after the dot is even, it's a stable release. If it is odd, it's a development release.
+
+Stable releases are changed only minimally when necessary, and should work just as well or better for all users when changed (i.e. going from 4.004 to 4.005). These are released to Google Play (formerly Android Market). It's a good idea to always update these, as they contain serious bug fixes and security updates, but you probably won't see anything different.
+
+Development releases are the latest and (hopefully) greatest, but may introduce new bugs or break things that were working before. You might find that K-9 no longer works on your device with an older version of Android (somewhere in 4.1xx we quit supporting Android older than 2.1, which means that K-9 4.2xx will only support Android 2.1 and newer). This is where new features happen (as well as bug fixes and security updates), and by using development releases you can help us to spot and fix new bugs early.
+
+Every version of K-9 is available to be downloaded [[here|https://code.google.com/p/k9mail/downloads/list]]. They are sorted by date, most recent first, and you can see that some 4.0xx releases are listed above some 4.1xx releases. Often a 4.0xx release will happen at the same time as a 4.1xx release.
 
 ### <a name="anchor14"></a> What is the difference between pushing and polling?
 
