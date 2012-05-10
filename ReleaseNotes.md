@@ -1,5 +1,9 @@
 #Release Notes
 
+# K-9 Mail 4.009 (May 8, 2012)
+
+* K-9 4.009 fixes a catastrophic error that could cause mail stored on SD cards to vanish. We're really, really sorry we didn't catch this before 4.008 shipped.
+
 # K-9 Mail 4.008 (May 7, 2012)
 
 * K-9 4.008 fixes a regression on Android 2.1 or earlier introduced in 4.007.
