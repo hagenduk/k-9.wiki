@@ -10,8 +10,8 @@ There are a lot of people to thank for K9mail. This list is generated from the c
 | András Veres-Szentkirályi <vsza@vsza.hu>||
 | Apoorv Khatreja <apoorvkhatreja@gmail.com>||
 | Archibald Sheran <archie.sheran@gmail.com>||
-| Ashley Willis <ashley.github@gmail.com>||
-| Ashley Willis <ashleywillis76@gmail.com>||
+| Ashley Willis <ashley.github@gmail.com>|QA, "CI":https://k9mail.ci.cloudbees.com/, IMAP, security|
+|Ashley Willis <ashleywillis76@gmail.com>||
 | Bao-Long Nguyen-Trong <baolongnt@gmail.com>||
 | Bernhard Redl <bernhardredl@inode.at>||
 | Bradley Young <young.bradley@gmail.com>||
