@@ -18,19 +18,20 @@ K-9 Mail runs on Android 2.1 and newer versions. Currently SDK 4.0.3 (API 15) is
 
 `adb install -r bin/K9-debug.apk`
 
-## To build and sign the project for upload to the marketplace
+## To build and sign the project for upload to the marketplace (project owner)
 
-You'll need a few new entries in your local.properties:
+You'll need a few new entries in your local.properties to upload to google code:
 
-    gcode-user=yourname
+    gcode-user=your-username
     gcode-pass=your-secret-token
+    gcode-project=your project name on google code (defaults to k9mail)
 
-You'll also need googlecode_upload.pl from [http://search.cpan.org/dist/Google-Code-Upload/](http://search.cpan.org/dist/Google-Code-Upload/)
+You'll also need googlecode_upload.pl in your path from [http://search.cpan.org/dist/Google-Code-Upload/](http://search.cpan.org/dist/Google-Code-Upload/)
 
-0. Edit AndroidManifest.xml to increment the `versionCode` and `versionName`
+0. `ant bump-version` or `ant -Dversion-name=4.200 bump-version`: this will tag and push to origin
 0. `ant clean release`
-0. Check in and tag your new version number
 0. Test on *actual device hardware*
+0. `ant upload`: this puts it on google code.
 0. Upload to the market
 
 # Building with Eclipse
