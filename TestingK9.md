@@ -1,3 +1,5 @@
+NOTE: This page is out of date.
+
 You can help us by running some simple automated tests for K-9 on your device. All you need is `adb`.
 
 Download the latest test build from https://k9mail.ci.cloudbees.com/job/master/lastSuccessfulBuild/ for the development branch, or https://k9mail.ci.cloudbees.com/job/4.0-MAINT/lastSuccessfulBuild/ for the stable build (the version published to Google Play). There should be two "Build Artifacts" to download -- one is K-9, and the other is tests for K-9. Install them both on your device.
