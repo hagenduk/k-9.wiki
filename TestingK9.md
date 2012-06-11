@@ -1,19 +1,18 @@
-NOTE: This page is out of date.
-
 You can help us by running some simple automated tests for K-9 on your device. All you need is `adb`.
 
-Download the latest test build from https://k9mail.ci.cloudbees.com/job/master/lastSuccessfulBuild/ for the development branch, or https://k9mail.ci.cloudbees.com/job/4.0-MAINT/lastSuccessfulBuild/ for the stable build (the version published to Google Play). There should be two "Build Artifacts" to download -- one is K-9, and the other is tests for K-9. Install them both on your device.
+Download the latest test build from https://k9mail.ci.cloudbees.com/job/master/lastSuccessfulBuild/ for the development branch, or https://k9mail.ci.cloudbees.com/job/4.0-MAINT/lastSuccessfulBuild/ for the stable build (the version published to Google Play). There should be two "Build Artifacts" to download -- one is K-9, and the other is tests for K-9. Install them both on your device. The package has been renamed so it installs as a completely different app than the version of K-9 you are using for your mail, so it should be safe to test. You'll find this version of K-9 installed as "K-9 CloudBees" instead of "K-9 Mail", and you can even try it out if you so desire.
 
 If you're running tests because you encountered a bug in a specific version of K-9, find the build with the corresponding note "Changes: 1. Bumped manifest to [version number]".
 
 Run our automated tests on your device:
 
-    adb install [-r] k9-master-2012-05-21_06-25-30-50a066eb89-1.apk
-    adb install [-r] k9-master-2012-05-21_06-25-30-50a066eb89-1-tests.apk
-    adb shell am instrument -w -e coverage false com.fsck.k9.tests/android.test.InstrumentationTestRunner
+    adb install [-r] K9Cloud-master-2012-06-08_23-39-55-609cdf6bc5-10.apk
+    adb install [-r] K9CloudTests-master-2012-06-08_23-39-55-609cdf6bc5-10.apk
+    adb shell am instrument -w -e coverage false com.fsck.k9cloud.tests/com.zutubi.android.junitreport.JUnitReportTestRunner
     adb pull /system/build.prop .
+    adb pull /data/data/com.fsck.k9cloud/files/junit-report.xml .
 
-Please report the filename of K-9 tested, the test results, and the `build.prop` file (this file describes your particular hardware and Android version, as well as some things that root users can tweak, but has no personal information) to ashley.github@gmail.com. The results you send will be published, in whole or in part, but not any identifying information from the email headers other than perhaps the Message-ID.
+Please report the filename of K-9 tested and your phone model and carrier. Also attach the `junit-report.xml` file if your phone is rooted or the screen output test results if not rooted, as well as the `build.prop` file (`build.prop` describes your particular hardware and Android version, as well as some things that root users can tweak, but has no personal information) to ashley.github@gmail.com. The results you send will be published, in whole or in part, except for any identifying information from the email headers other than perhaps the Message-ID.
 
 Sample successful test output:
 
