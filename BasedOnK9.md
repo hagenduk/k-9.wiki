@@ -8,4 +8,5 @@
 * [GMX Mail](https://market.android.com/details?id=de.gmx.mobile.android.mail)
 * [WEB.DE Mail](https://market.android.com/details?id=de.web.mobile.android.mail)
 * [mail.com Mail](https://market.android.com/details?id=com.mail.mobile.android.mail)
+* [1&1 Mail](https://play.google.com/store/apps/details?id=de.eue.mobile.android.mail)
 * [Multimedia Email Client](https://market.android.com/details?id=com.appletfounder.multimediaemail) - "Multimedia Email is an email client. [...] It supports multimedia. It can use phone camera to take an image/video as an attachment."; displays advertisements
