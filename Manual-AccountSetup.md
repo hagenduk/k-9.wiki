@@ -18,7 +18,7 @@ First you are asked for your email address and password.
 
 [[/screenshots/smaller/account_setup_step1_empty.png|align=left]]
 
-The buttons "Manual setup" and "Next" become only activated after a correctly formatted email address and a password have been typed in.
+The buttons "Manual setup" and "Next" become only activated after a correctly formatted email address and a password have been typed in. This email address is **not necessarily** the email address that you use for email; you will be able to set that separately later.
 
 [[/screenshots/smaller/account_setup_step1_filled_in.png|align=left]]
 
@@ -41,11 +41,11 @@ The following two images show all the IMAP related settings. Later we describe t
 [[/screenshots/smaller/account_setup_step3_imap_incoming_server_1.png|float|align=left]]
 [[/screenshots/smaller/account_setup_step3_imap_incoming_server_2.png|align=left]]
 
-**Username**: This is the username that's needed to authenticate to the IMAP server. The field is initialized with the user part of your email address.  Some servers are ok with this; some, generally those which support multiple domains, require that you fill in your entire email address here.
+**Username**: This is the username that's needed to authenticate to the IMAP server. The field is initialized with the user part of your email address.  Some servers are ok with this; some, generally those which support multiple domains, require that you fill in your entire email address here. In this case,if you entered the entire email address on the provious screen, you will need to re-enter the hostname part here, as K-9 Mail doesn't know whether you need it and assumes you don't.
 
 **Password**: Here you enter the password to access your emails. The password you entered at the first step of the account creation process is pre-entered here. So you shouldn't need to change it.  This password is the one which an administrator set for you or gave to you, which you use to retrieve mail from the mailbox.
 
-**IMAP server**: This is the hostname or IP address of your IMAP server.  Note that this address must resolve to your mail server no matter what network you're connected to -- if you provide a name or IP that's only resolvable *inside your private network*, that's the only place you'll be able to pick up email.  Some firewalls can also cause trouble here.  If K-9 can't otherwise guess, it will fill in mail.$DOMAINNAME here.
+**IMAP server**: This is the hostname or IP address of your IMAP server.  Note that this address must resolve to your mail server no matter what network you're connected to -- if you provide a name or IP that's only resolvable *inside your private network*, that's the only place you'll be able to pick up email. (If you don't understand the preceding, then you probably don't need to worry about it.) Some firewalls can also cause trouble here.  If K-9 can't otherwise guess, it will fill in mail.$DOMAINNAME here.
 
 **Security type**: This specifies the cryptographic protocol that should be used when connecting to your IMAP server. Available options are:
 
@@ -87,12 +87,12 @@ This is also similar to setting up an IMAP mailbox, except that the port will be
 
 To be able to send mail K-9 Mail needs to know the settings to your provider's SMTP server. In this step of the account creation process you have to provide those details. Below is an explanation of the different settings.  In certain circumstances, you may need to use a different outgoing server than you'd expect; we'll discuss those later.
 
-Because of the nature of email service, you often (if not always, these days) send outgoing mail to one server, but pick up incoming mail from a separate one; this is why many of the items below say "this is often, but not always, the same as the setting for outgoing mail".  Additionally, you can sometimes use one outgoing mail server (often a private or corporate one) for *all* outgoing mail, bypassing the standard outbound mail servers which you'd otherwise use for a given mailbox.  We won't get too deeply into these cases; if you can do this, you probably already know how.
+Because of the nature of email service, you often (if not always, these days) send outgoing mail to one server, but pick up incoming mail from a separate one; this is why many of the items below say "this is often, but not always, the same as the setting for incoming mail".  Additionally, you can sometimes use one outgoing mail server (often a private or corporate one) for *all* outgoing mail, even for multiple accounts, bypassing the standard outbound mail servers which you'd otherwise use for a given mailbox.  We won't get too deeply into these cases; if you can do this, you probably already know how.
 
 [[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_1.png|float|align-left]]
 [[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_2.png|align=left]]
 
-**SMTP server**: This is the hostname or IP address of your SMTP server.  As above, this name or IP must be accessible from any network from which you may want to send mail, whether your cellular carrier's WAN or a private LAN via wifi.  See below for more details if you have trouble.
+**SMTP server**: This is the hostname or IP address of your SMTP server.  As discussed above under **IMAP Server**, this name or IP must be accessible from any network from which you may want to send mail, whether your cellular carrier's WAN or a private LAN via wifi.  See below for more details if you have trouble.
 
 **Security type**: This specifies the cryptographic protocol that should be used when connecting to your SMTP server. Available options are:
 
