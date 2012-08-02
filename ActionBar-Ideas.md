@@ -1,5 +1,4 @@
 ## ToDo
-* "Inbox" item in dropdown doesn't work when e.g. in Drafts folder
 * hide subject in MessageView when it's not ellipsized in the actionbar
 * new message on the right top corner not refresh
 * get the reply/forward/... options back in the messagelist, in what way?
@@ -20,3 +19,4 @@
 * Do we want a bottom bar? What's on it?
 
 ## Bugs
+* "Inbox" item in dropdown doesn't work when e.g. in Drafts folder
