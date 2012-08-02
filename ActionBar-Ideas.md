@@ -18,3 +18,5 @@
 
 ### Accounts
 * Do we want a bottom bar? What's on it?
+
+## Bugs
