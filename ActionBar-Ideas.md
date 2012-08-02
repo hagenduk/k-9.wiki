@@ -20,3 +20,5 @@
 
 ## Bugs
 * "Inbox" item in dropdown doesn't work when e.g. in Drafts folder
+### MessageList
+* Swipe to select a message shows "1 selected".  Tapping on that message to unselect still shows "1 selected".
