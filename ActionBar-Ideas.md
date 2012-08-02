@@ -11,6 +11,8 @@
     * **obra:** remove 'show full header'
 * Get rid of move/copy/add star since starring icon is on the top and the other ones make more sense in the MessageList
 
+### MessageList
+* **achen:** If push is on, keep the refresh button in the menu, not in the action bar.  It probably won't be frequently used.  Given that we're down to 2 icons now, could this by merged into the top action bar to save screen space?
 ## Questions
 ### FolderList
 * Do we want a bottom bar? What's on it?
