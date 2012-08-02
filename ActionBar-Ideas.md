@@ -9,4 +9,5 @@
 ### MessageView
 * Moving all actions to the actionbar. The order being ( ranked always -> if room ):
   next, previous, delete, {reply, reply all, forward, share}, archive, star, move, copy, select text, show full header
+    **obra** remove 'show full header'
 * Get rid of move/copy/add star since starring icon is on the top and the other ones make more sense in the MessageList
