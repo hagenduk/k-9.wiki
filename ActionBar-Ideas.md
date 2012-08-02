@@ -13,6 +13,7 @@
 
 ### MessageList
 * **achen:** If push is on, keep the refresh button in the menu, not in the action bar.  It probably won't be frequently used.  Given that we're down to 2 icons now, could this by merged into the top action bar to save screen space?
+   * **dzan:** I think we'll add a search button later? So then we'd have still 3. Also I use refresh even with push.. when I'm checking my mail I want to be sure I guess.
 
 ## Questions
 ### FolderList
