@@ -4,6 +4,7 @@
 * get the reply/forward/... options back in the messagelist, in what way?
      * if selection is 1 message have them in the context actionbar
 * find better icons for: archive, sort
+* hide action bar on Accounts activity if it displays the welcome message
 
 ## Ideas
 ### MessageView
