@@ -1,9 +1,8 @@
 ## To Do
 * hide subject in MessageView when it's not ellipsized in the actionbar
 * new message on the right top corner not refresh
-* get the reply/forward/... options back in the messagelist, in what way?
-     * if selection is 1 message have them in the context actionbar
-* find better icons for: archive, sort
+* <s>get the reply/forward/... options back in the messagelist, in what way? ( if selection is 1 message have them in the context actionbar )</s>
+* find better icons for: archive, sort, single message options
 * hide action bar on Accounts activity if it displays the welcome message
 
 ## Ideas
