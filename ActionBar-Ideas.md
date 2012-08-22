@@ -7,10 +7,10 @@
 
 ## Ideas
 ### MessageView
-* Moving all actions to the actionbar. The order being ( ranked always -> if room ):
-  next, previous, delete, {reply, reply all, forward, share}, archive, star, move, copy, select text, show full header
-    * **obra:** remove 'show full header'
-* Get rid of move/copy/add star since starring icon is on the top and the other ones make more sense in the MessageList
+* <s>Moving all actions to the actionbar. The order being ( ranked always -> if room ):
+  next, previous, delete, {reply, reply all, forward, share}, archive, star, move, copy, select text, show full header</s>
+    * **obra:** <s>remove 'show full header'</s>
+* <s>Get rid of move/copy/add star since starring icon is on the top and the other ones make more sense in the MessageList</s>
 
 ### MessageList
 * **achen:** If push is on, keep the refresh button in the menu, not in the action bar.  It probably won't be frequently used.  Given that we're down to 2 icons now, could this by merged into the top action bar to save screen space?
