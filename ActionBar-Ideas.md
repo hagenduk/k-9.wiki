@@ -12,6 +12,10 @@
   next, previous, delete, {reply, reply all, forward, share}, archive, star, move, copy, select text, show full header</s>
     * **obra:** <s>remove 'show full header'</s>
 * <s>Get rid of move/copy/add star since starring icon is on the top and the other ones make more sense in the MessageList</s>
+* **cketti:** I don't like the "go to previous/next message" buttons in the action bar. Those are navigation buttons, not operations your perform on the message.
+* **cketti:** The menu item "Share" should go to the "Message options" sub menu.
+* **cketti:** "Toggle (un)read" should be either "Mark as unread" or "Mark as read" depeding on the current read state of the message. Same with "Add star".
+* **cketti:** Change the layout of the message header to look more ICSish
 
 ### MessageList
 * **achen:** If push is on, keep the refresh button in the menu, not in the action bar.  It probably won't be frequently used.  Given that we're down to 2 icons now, could this by merged into the top action bar to save screen space?
