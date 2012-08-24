@@ -3,7 +3,7 @@
 * new message on the right top corner not refresh
 * <s>get the reply/forward/... options back in the messagelist, in what way? ( if selection is 1 message have them in the context actionbar )</s>
 * find better icons for: archive, sort, single message options
-* hide action bar on Accounts activity if it displays the welcome message
+* <s>hide action bar on Accounts activity if it displays the welcome message</s>
 * do a version check and remove "select text" option from menu in messageview if possible
 
 ## Ideas
