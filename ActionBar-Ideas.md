@@ -7,6 +7,8 @@
 * do a version check and remove "select text" option from menu in messageview if possible
 
 ## Ideas
+* **cketti**: Make the "search" action available in all screens
+
 ### MessageView
 * <s>Moving all actions to the actionbar. The order being ( ranked always -> if room ):
   next, previous, delete, {reply, reply all, forward, share}, archive, star, move, copy, select text, show full header</s>
@@ -26,6 +28,16 @@
 * **cketti:** The toggle actions (mark as (un)read, (un)star) should have different icons for each state so the user knows what action will be performed.
 * **cketti:** Use the "pretty" folder name in the top action bar (e.g. "Inbox", not "INBOX").
 * **cketti:** Display the number of unread messages next to the dropdown in the top action bar. Update that number when the unread count changes
+* **cketti:** Search views don't have a bottom action bar which creates an inconsistent user experience. Especially in "selection mode".
+
+### FolderList
+* **cketti:** Do something useful with the dropdown in the top action bar or remove it.
+* **cketti:** We should probably get rid of the long-press menu and make all those actions batch actions accessible through the context sensitive action bar (long-press = select folder).
+
+
+### Accounts
+* **cketti:** Get rid of the long-press menu.
+* **cketti:** Don't show status in action bar (e.g. "Syncing disabled").
 
 ## Questions
 ### FolderList
