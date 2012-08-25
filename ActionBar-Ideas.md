@@ -5,6 +5,7 @@
 * find better icons for: archive, sort, single message options
 * <s>hide action bar on Accounts activity if it displays the welcome message</s>
 * do a version check and remove "select text" option from menu in messageview if possible
+* add action bar icons for the dark theme (the ones for the light theme are too dark)
 
 ## Ideas
 * **cketti**: Make the "search" action available in all screens
