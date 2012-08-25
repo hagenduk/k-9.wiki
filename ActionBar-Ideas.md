@@ -20,6 +20,12 @@
 ### MessageList
 * **achen:** If push is on, keep the refresh button in the menu, not in the action bar.  It probably won't be frequently used.  Given that we're down to 2 icons now, could this by merged into the top action bar to save screen space?
    * **dzan:** I think we'll add a search button later? So then we'd have still 3. Also I use refresh even with push.. when I'm checking my mail I want to be sure I guess.
+* **cketti:** Make the dropdown in the top action bar do something useful, e.g. display the folders in the top group.
+* **cketti:** I don't like the archive icon. Why not use the one achen created?
+* **cketti:** The icon for spam needs to be changed. It looks like it's some kind of warning.
+* **cketti:** The toggle actions (mark as (un)read, (un)star) should have different icons for each state so the user knows what action will be performed.
+* **cketti:** Use the "pretty" folder name in the top action bar (e.g. "Inbox", not "INBOX").
+* **cketti:** Display the number of unread messages next to the dropdown in the top action bar. Update that number when the unread count changes
 
 ## Questions
 ### FolderList
