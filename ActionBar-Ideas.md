@@ -16,6 +16,7 @@
     * **obra:** <s>remove 'show full header'</s>
 * <s>Get rid of move/copy/add star since starring icon is on the top and the other ones make more sense in the MessageList</s>
 * **cketti:** I don't like the "go to previous/next message" buttons in the action bar. Those are navigation buttons, not operations your perform on the message.
+   * **dzan:** I totally agree. I want them to be swiped at all times but this is hard to get right in combination with panning the webview I think? The GMail app does a pretty good job. If you tell me how to get it right I will spend the time on doing so.
 * **cketti:** The menu item "Share" should go to the "Message options" sub menu.
 * **cketti:** "Toggle (un)read" should be either "Mark as unread" or "Mark as read" depeding on the current read state of the message. Same with "Add star".
 * **cketti:** Change the layout of the message header to look more ICSish
@@ -25,8 +26,11 @@
    * **dzan:** I think we'll add a search button later? So then we'd have still 3. Also I use refresh even with push.. when I'm checking my mail I want to be sure I guess.
 * **cketti:** Make the dropdown in the top action bar do something useful, e.g. display the folders in the top group.
 * **cketti:** I don't like the archive icon. Why not use the one achen created?
+   * **dzan:** Me neither, where can I find the one achen made?
 * **cketti:** The icon for spam needs to be changed. It looks like it's some kind of warning.
+   * **dzan:** It served as a placeholder until someone pointed me to a better one, it wasn't meant to be final.
 * **cketti:** The toggle actions (mark as (un)read, (un)star) should have different icons for each state so the user knows what action will be performed.
+   * **dzan:** This was the initial plan but the way it works now, when you have multiple messages in the selection and some of them are read/starred and others the inverse then the actions will inverse them. So read/starred ones become unread/unstarred and unread/unstarred ones become read/starred.Then the current icons make more sense no?
 * **cketti:** Use the "pretty" folder name in the top action bar (e.g. "Inbox", not "INBOX").
 * **cketti:** Display the number of unread messages next to the dropdown in the top action bar. Update that number when the unread count changes
 * **cketti:** Search views don't have a bottom action bar which creates an inconsistent user experience. Especially in "selection mode".
