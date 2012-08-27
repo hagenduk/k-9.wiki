@@ -32,7 +32,7 @@
    * **dzan:** This was the initial plan but the way it works now, when you have multiple messages in the selection and some of them are read/starred and others the inverse then the actions will inverse them. So read/starred ones become unread/unstarred and unread/unstarred ones become read/starred.Then the current icons make more sense no?
 * **cketti:** <s>Use the "pretty" folder name in the top action bar (e.g. "Inbox", not "INBOX").</s>
 * **cketti:** <s>Display the number of unread messages next to the dropdown in the top action bar. Update that number when the unread count changes</s>
-* **cketti:** Search views don't have a bottom action bar which creates an inconsistent user experience. Especially in "selection mode".
+* **cketti:** <s>Search views don't have a bottom action bar which creates an inconsistent user experience. Especially in "selection mode".</s>
 
 ### FolderList
 * **cketti:** Do something useful with the dropdown in the top action bar or remove it.
@@ -42,7 +42,7 @@
 
 ### Accounts
 * **cketti:** Get rid of the long-press menu.
-* **cketti:** Don't show status in action bar (e.g. "Syncing disabled").
+* **cketti:** <s>Don't show status in action bar (e.g. "Syncing disabled").</s>
 
 ## Questions
 ### FolderList
