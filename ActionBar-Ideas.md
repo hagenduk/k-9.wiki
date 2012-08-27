@@ -36,6 +36,7 @@
 
 ### FolderList
 * **cketti:** Do something useful with the dropdown in the top action bar or remove it.
+   * **dzan:** Could we do the same as for the messagelist ( see ToDo ) or wouldn't that make any sense since we are in the folder list already?
 * **cketti:** We should probably get rid of the long-press menu and make all those actions batch actions accessible through the context sensitive action bar (long-press = select folder).
 
 
