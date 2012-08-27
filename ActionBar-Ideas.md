@@ -31,8 +31,8 @@
    * **dzan:** It served as a placeholder until someone pointed me to a better one, it wasn't meant to be final.
 * **cketti:** The toggle actions (mark as (un)read, (un)star) should have different icons for each state so the user knows what action will be performed.
    * **dzan:** This was the initial plan but the way it works now, when you have multiple messages in the selection and some of them are read/starred and others the inverse then the actions will inverse them. So read/starred ones become unread/unstarred and unread/unstarred ones become read/starred.Then the current icons make more sense no?
-* **cketti:** Use the "pretty" folder name in the top action bar (e.g. "Inbox", not "INBOX").
-* **cketti:** Display the number of unread messages next to the dropdown in the top action bar. Update that number when the unread count changes
+* **cketti:** <s>Use the "pretty" folder name in the top action bar (e.g. "Inbox", not "INBOX").</s>
+* **cketti:** <s>Display the number of unread messages next to the dropdown in the top action bar. Update that number when the unread count changes</s>
 * **cketti:** Search views don't have a bottom action bar which creates an inconsistent user experience. Especially in "selection mode".
 
 ### FolderList
