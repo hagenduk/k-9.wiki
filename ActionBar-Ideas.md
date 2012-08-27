@@ -2,7 +2,7 @@
 * hide subject in MessageView when it's not ellipsized in the actionbar
 * <s>new message on the right top corner not refresh</s>
 * <s>get the reply/forward/... options back in the messagelist, in what way? ( if selection is 1 message have them in the context actionbar )</s>
-* find better icons for: archive, sort, single message options
+* find better icons for: archive, <s>sort</s>, single message options?, spam
 * <s>hide action bar on Accounts activity if it displays the welcome message</s>
 * do a version check and remove "select text" option from menu in messageview if possible
 * add action bar icons for the dark theme (the ones for the light theme are too dark)
@@ -28,8 +28,6 @@
    * **dzan:** I think we'll add a search button later? So then we'd have still 3. Also I use refresh even with push.. when I'm checking my mail I want to be sure I guess.
 * **cketti:** I don't like the archive icon. Why not use the one achen created?
    * **dzan:** Me neither, where can I find the one achen made?
-* **cketti:** The icon for spam needs to be changed. It looks like it's some kind of warning.
-   * **dzan:** It served as a placeholder until someone pointed me to a better one, it wasn't meant to be final.
 * **cketti:** The toggle actions (mark as (un)read, (un)star) should have different icons for each state so the user knows what action will be performed.
    * **dzan:** This was the initial plan but the way it works now, when you have multiple messages in the selection and some of them are read/starred and others the inverse then the actions will inverse them. So read/starred ones become unread/unstarred and unread/unstarred ones become read/starred.Then the current icons make more sense no?
 * **cketti:** <s>Use the "pretty" folder name in the top action bar (e.g. "Inbox", not "INBOX").</s>
