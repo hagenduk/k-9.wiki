@@ -42,7 +42,7 @@
 
 
 ### Accounts
-* **cketti:** Get rid of the long-press menu.
+* **cketti:** <s>Get rid of the long-press menu.</s>
 * **cketti:** <s>Don't show status in action bar (e.g. "Syncing disabled").</s>
 
 ## Questions
