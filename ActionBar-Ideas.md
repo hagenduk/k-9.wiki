@@ -13,6 +13,7 @@
 * **cketti**: Make the "search" action available in all screens
 * **dzan**: Make use of ABS's force overflow menu option, even if it's against Google's guidelines.
 * **dzan**: Have consistent selection on all activities. The Accounts and FolderList should have swipe-to-select and show an extend chip on selection.
+* **dzan**: We could make the folderlist work as a multi-selection thing.
 
 ### MessageView
 * <s>Moving all actions to the actionbar. The order being ( ranked always -> if room ):
