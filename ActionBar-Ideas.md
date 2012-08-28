@@ -12,6 +12,7 @@
 
 ## Ideas
 * **cketti**: Make the "search" action available in all screens
+* **dzan**: Make use of ABS's force overflow menu option, even if it's against Google's guidelines.
 
 ### MessageView
 * <s>Moving all actions to the actionbar. The order being ( ranked always -> if room ):
