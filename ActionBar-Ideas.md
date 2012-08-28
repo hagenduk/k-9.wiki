@@ -2,12 +2,13 @@
 * hide subject in MessageView when it's not ellipsized in the actionbar
 * <s>new message on the right top corner not refresh</s>
 * <s>get the reply/forward/... options back in the messagelist, in what way? ( if selection is 1 message have them in the context actionbar )</s>
-* find better icons for: archive, <s>sort</s>, single message options?, spam
+* find better icons for: archive, <s>sort</s>, single message options?, spam, emtpy trash (account page)
 * <s>hide action bar on Accounts activity if it displays the welcome message</s>
 * do a version check and remove "select text" option from menu in messageview if possible
 * add action bar icons for the dark theme (the ones for the light theme are too dark)
 * **cketti:** Make the dropdown in the top action bar do something useful, e.g. display the folders in the top group.
    * **dzan:** I like the GMail approach a lot. Allow it to switch accounts on top and select the first class folders of the active one below.
+* make the chip show that an account is selected on the Accounts page
 
 ## Ideas
 * **cketti**: Make the "search" action available in all screens
