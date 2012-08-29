@@ -1,4 +1,4 @@
-## To Do
+## To Do - First Version
 * hide subject in MessageView when it's not ellipsized in the actionbar
 * <s>new message on the right top corner not refresh</s>
 * <s>get the reply/forward/... options back in the messagelist, in what way? ( if selection is 1 message have them in the context actionbar )</s>
@@ -8,6 +8,9 @@
 * add action bar icons for the dark theme (the ones for the light theme are too dark)
 * **cketti:** Make the dropdown in the top action bar do something useful, e.g. display the folders in the top group.
    * **dzan:** I like the GMail approach a lot. Allow it to switch accounts on top and select the first class folders of the active one below.
+
+## To Do - Next Version
+* **cketti:** Change the layout of the message header to look more ICSish
 
 ## Ideas
 * **cketti**: Make the "search" action available in all screens
@@ -24,7 +27,6 @@
    * **dzan:** I totally agree. I want them to be swiped at all times but this is hard to get right in combination with panning the webview I think? The GMail app does a pretty good job. If you tell me how to get it right I will spend the time on doing so.
 * **cketti:** <s>The menu item "Share" should go to the "Message options" sub menu.</s>
 * **cketti:** "Toggle (un)read" should be either "Mark as unread" or "Mark as read" depeding on the current read state of the message. Same with "Add star".
-* **cketti:** Change the layout of the message header to look more ICSish
 
 ### MessageList
 * **achen:** If push is on, keep the refresh button in the menu, not in the action bar.  It probably won't be frequently used.  Given that we're down to 2 icons now, could this by merged into the top action bar to save screen space?
