@@ -12,6 +12,9 @@
 * **cketti:** Make the dropdown in the top action bar do something useful, e.g. display the folders in the top group.
    * **dzan:** I like the GMail approach a lot. Allow it to switch accounts on top and select the first class folders of the active one below.
    * **cketti:** Agreed. Once we have that we should make MessageList the root activity
+* **cketti:** I don't like the "go to previous/next message" buttons in the action bar. Those are navigation buttons, not operations your perform on the message.
+   * **dzan:** I totally agree. I want them to be swiped at all times but this is hard to get right in combination with panning the webview I think? The GMail app does a pretty good job. If you tell me how to get it right I will spend the time on doing so.
+   * **cketti:** This probably requires a lot of WebView trickery. I guess until we get to that having the buttons in the action bar is the next best solution.
 
 ## Ideas
 * **cketti**: Make the "search" action available in all screens
@@ -22,9 +25,6 @@
   * **cketti:** I don't really like the checkbox in the chip. I believe we should display Holo checkboxes (look nicer) by default because neither long-press nor swipe left-to-right is a very discoverable way to select a message
   * **dzan:** I'm not really opposed to checkboxes but how would you then make the distinction between accounts? Or would you have checkboxes on the Accounts and FolderList activity but chips on the MessageList? I am opposed to that kind of inconsistency.
 * **dzan**: We could make the folderlist work as a multi-selection thing.
-* **cketti:** I don't like the "go to previous/next message" buttons in the action bar. Those are navigation buttons, not operations your perform on the message.
-   * **dzan:** I totally agree. I want them to be swiped at all times but this is hard to get right in combination with panning the webview I think? The GMail app does a pretty good job. If you tell me how to get it right I will spend the time on doing so.
-   * **cketti:** This probably requires a lot of WebView trickery. I guess until we get to that having the buttons in the action bar is the next best solution.
 
 ### MessageView
 * <s>Moving all actions to the actionbar. The order being ( ranked always -> if room ):
