@@ -17,8 +17,10 @@
 * **cketti**: Make the "search" action available in all screens
 * **dzan**: Make use of ABS's force overflow menu option, even if it's against Google's guidelines.
   * **cketti**: We could make this an option. But I think it's a good idea to show it by default.
+  * **dzan**: The only problem is that it only works on 2.x and 3.x since for 4.x it uses the default action bar an that one doesn't have the option of course.. It would create an inconsistency but it would get rid of the ugly 2.X menu's.
 * **dzan**: Have consistent selection on all activities. The Accounts and FolderList should have swipe-to-select and show an extend chip on selection.
   * **cketti:** I don't really like the checkbox in the chip. I believe we should display Holo checkboxes (look nicer) by default because neither long-press nor swipe left-to-right is a very discoverable way to select a message
+  * **dzan:** I'm not really opposed to checkboxes but how would you then make the distinction between accounts? Or would you have checkboxes on the Accounts and FolderList activity but chips on the MessageList? I am opposed to that kind of inconsistency.
 * **dzan**: We could make the folderlist work as a multi-selection thing.
 
 ### MessageView
