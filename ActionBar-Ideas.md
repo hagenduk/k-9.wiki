@@ -1,12 +1,14 @@
 ## To Do - First Version
 * hide subject in MessageView when it's not ellipsized in the actionbar
+** I don't think this is necessary -- Jesse
 * <s>new message on the right top corner not refresh</s>
 * <s>get the reply/forward/... options back in the messagelist, in what way? ( if selection is 1 message have them in the context actionbar )</s>
 * find better icons for: archive, <s>sort</s>, single message options?, spam, emtpy trash (account page)
 * <s>hide action bar on Accounts activity if it displays the welcome message</s>
 * do a version check and remove "select text" option from menu in messageview if possible
+** -- Not a blocker to merge
 * add action bar icons for the dark theme (the ones for the light theme are too dark)
-
+** -- Not necessary to block merging since it's just assets
 ## To Do - Next Version
 * **cketti:** Change the layout of the message header to look more ICSish
 * **cketti:** Make the dropdown in the top action bar do something useful, e.g. display the folders in the top group.
