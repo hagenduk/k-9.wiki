@@ -9,6 +9,7 @@
 ** -- Not a blocker to merge
 * add action bar icons for the dark theme (the ones for the light theme are too dark)
 ** -- Not necessary to block merging since it's just assets
+
 ## To Do - Next Version
 * **cketti:** Change the layout of the message header to look more ICSish
 * **cketti:** Make the dropdown in the top action bar do something useful, e.g. display the folders in the top group.
