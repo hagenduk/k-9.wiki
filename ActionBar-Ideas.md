@@ -35,7 +35,4 @@
    * **cketti:** If we make MessageList the root activity, FolderList would effectively disappear and be replaced by ChooseFolder, i.e. you would only see it when you click on "Show all folders" in the MessageList dropdown. Maybe we could put the "find folder" (filter) input box in the top action bar.
 
 ## Bugs
-* "Inbox" item in dropdown doesn't work when e.g. in Drafts folder
-
-### MessageList
-* Swipe to select a message shows "1 selected".  Tapping on that message to unselect still shows "1 selected".
+None know atm.
