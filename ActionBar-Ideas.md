@@ -7,7 +7,7 @@
 * <s>hide action bar on Accounts activity if it displays the welcome message</s>
 * do a version check and remove "select text" option from menu in messageview if possible
 ** -- Not a blocker to merge
-* add action bar icons for the dark theme (the ones for the light theme are too dark)
+* <s> add action bar icons for the dark theme (the ones for the light theme are too dark) </s>
 ** -- Not necessary to block merging since it's just assets
 
 ## To Do - Next Version
