@@ -10,7 +10,7 @@
 * <s>hide action bar on Accounts activity if it displays the welcome message</s>
 * do a version check and remove "select text" option from menu in messageview if possible
 * <s> add action bar icons for the dark theme (the ones for the light theme are too dark) </s>
-* Change the (un)flag & un(read) buttons back to being state dependable instead of having them act as toggles.
+* <s>Change the (un)flag & un(read) button titles back to being state dependent instead of having them act as toggles.</s>
 
 ## To Do - Next Version
 * **cketti:** Change the layout of the message header to look more ICSish
