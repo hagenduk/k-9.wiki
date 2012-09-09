@@ -1,10 +1,10 @@
 ## To Do - First Version
 ### Before Merge
-* find better icons for: <b>archive</b>, <s>sort</s>, single message options?, spam, <b>emtpy trash</b> (account page)
 * indicate on the accounts and folders page which entry is selected with either a chip or changing the bg color
 
 ### Before Release
 * find solution for long subjects
+* find better icons for: <b>archive</b>, <s>sort</s>, single message options?, spam, <b>emtpy trash</b> (account page)
 * <s>new message on the right top corner not refresh</s>
 * <s>get the reply/forward/... options back in the messagelist, in what way? ( if selection is 1 message have them in the context actionbar )</s>
 * <s>hide action bar on Accounts activity if it displays the welcome message</s>
