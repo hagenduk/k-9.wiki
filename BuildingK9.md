@@ -80,32 +80,26 @@ Go to Run->Run Configurations, click Android Application then click the "new" ic
 
 On subsequent runs, you can click Run->Run History and then click the name of your Run Configuration.
 
-# Building with JetBrains IntelliJ IDEA
+# Building with IntelliJ IDEA
 
 These instructions are for IDEA 11, but K-9 has successfully compiled under IDEA 9 and 10 in the past.
 
-0. Checkout the sources from GitHub.
-0. Create a New Project and select "Create project from existing sources."
-0. Specify the path to your k-9 checkout.  You should be able to **Next** your way through all of the defaults.
-0. Let IntellIJ create a run configuration for your project.  By default, this will run in the simulator.
-0. Select your "K-9" project in the project pane, alt/right-click on it and Open Module Settings (F4 on Windows).
-0. Select **Project** under **Project Settings** and set the Project language level to 6.0.
-0. We need to remove IntelliJ's auto-detected JUnit dependency, since it conflicts with the one already built into the Android SDK.
-    0. Select **Modules** under **Project Settings** and select the **Tests** module.
-    0. In the center pane, select the **Tests** module.
-    0. In the right pane, navigate to the Dependencies tab.
-    0. Double-click on the **compile-only-libs** library.
-    0. Select the auto-detected JUnit jar and click on **Detach**
+0. Checkout K9's source from GitHub.
+0. Download ActionBarSherlock.
+    0. `git submodule init`
+    0. `git submodule update`
+0. Open k9mail.ipr in IntelliJ.
+0. You'll get a green dialog in the top right corner asking you to import the Maven POM for ActionBarSherlock -- select auto-import.
 
 If you've never done Android development in IntelliJ before, you'll need to add your Android SDK to IntelliJ.
 
 0. Go to **SDKs** under **Platform Settings**
 0. Click the **+** on top to add a new platform and select Android SDK.
 0. Specify the path to your SDK root.  You don't need to navigate to the specific platform you want; just the root is fine.
-0. Select your preferred 1.6 JDK.  If you're on 64bit Windows, it's still recommended you select a 32bit SDK, since some of the Android toolchain is still 32 bit.
-0. Select **Android 2.3.1** or higher as your platform.  This is android-9, the minimum platform we require.
+0. Select your preferred 1.6 or 1.7 JDK.  If you're on 64bit Windows, it's still recommended you select a 32bit SDK, since some of the Android toolchain is still 32 bit.
+0. Select **Android 4.0.3** or higher as your platform.  This is android-15, the minimum platform we require.
 
-To configure K-9 to use your new SDK, select **Project** under **Project Settings**, and choose your Android SDK under **Project SDK**.  You'll need to do this even if you already have an Android SDK configured in IntelliJ; IntelliJ can't autodetect that this is an Android project.
+To configure K-9 to use your new SDK, select **Project** under **Project Settings**, and choose your Android SDK under **Project SDK**.  You'll need to do this even if you already have an Android SDK configured in IntelliJ; SDKs can vary by project.
 
 To execute the first build of your project, click on the build icon in the top menu (it looks like a 4-box square with an arrow in the top-left corner to the left of the K-9 dropdown).  If it's successful, the Messages pane should pop up with only Information and Warning messages.
 
