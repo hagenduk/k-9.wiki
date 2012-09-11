@@ -49,14 +49,25 @@ Building K-9 can take up to 1 GB of memory. You have to allow Eclipse to use thi
     -Xms128m
     -Xmx1024m
  
-You can also pass these parameters to Eclipse on the command line. Now...
+You can also pass these parameters to Eclipse on the command line. 
 
-0. Inside your working copy, make sure you have a directory named 'gen'
+To set up Eclipse to build K-9 Mail we need two projects. The first one is the ActionBarSherlock project and the second one is K-9 Mail. We'll set them up in that order too:
+
+0. Open Eclipse and choose File->New->Project
+0. Choose Android Project
+0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/ActionBarSherlock/library folder.
+0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
+0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
+0. Clean and build this library project.
+
+0. Inside your PROJECTFOLDER, make sure you have a directory named 'gen'
 0. From Eclipse, File > Import
 0. Under General, select 'Existing Projects into Workspace' and click Next
 0. Next to 'Select root directory', Browse to your K-9 working copy
 0. Click Finish
 0. In the Package Explorer, right click 'k9mail' and click 'Properties'
+0. Select 'Android' again and then click 'Add'.
+0. Now add the previously created library project to this project.
 0. Select 'Java Compiler'
 0. Check 'Enable project specific settings'
 0. Set the 'Compiler compliance level' to 1.6
