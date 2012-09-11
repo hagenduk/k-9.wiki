@@ -8,6 +8,12 @@ K-9 Mail runs on Android 2.1 and newer versions. Currently SDK 4.0.3 (API 15) is
 
 # Building with ant
 
+## Setup ActionBarSherlock
+> $ git submodule init
+> $ git submodule update
+> $ android update project -p .
+> $ android update lib-project -p plugins/ActionBarSherlock/library/
+
 ## To build
 
 * Create a file called 'local.properties' at the root of the source tree with the following entry 
