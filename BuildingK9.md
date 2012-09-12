@@ -60,6 +60,11 @@ To set up Eclipse to build K-9 Mail we need two projects. The first one is the A
 0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
 0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
 0. Clean and build this library project.
+0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/Android-PullToRefresh/library folder.
+0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
+0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
+0. Clean and build this library project.
+
 0. Inside your PROJECTFOLDER, make sure you have a directory named 'gen'
 0. From Eclipse, File > Import
 0. Under General, select 'Existing Projects into Workspace' and click Next
