@@ -12,8 +12,8 @@ K-9 Mail runs on Android 2.1 and newer versions. Currently SDK 4.0.3 (API 15) is
     git submodule init
     git submodule update
     android update project -p .
-    android update lib-project -p plugins/ActionBarSherlock/library/
-    android update lib-project -p plugins/Android-PullToRefresh/library/
+    android update lib-project -t android-15 -p plugins/ActionBarSherlock/library/
+    android update lib-project -t android-15 -p plugins/Android-PullToRefresh/library/
 
 ## To build
 
