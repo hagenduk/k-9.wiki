@@ -8,13 +8,6 @@ K-9 Mail runs on Android 2.1 and newer versions. Currently SDK 4.0.3 (API 15) is
 
 # Building with ant
 
-## Setup ActionBarSherlock
-    git submodule init
-    git submodule update
-    android update project -p .
-    android update lib-project -t android-15 -p plugins/ActionBarSherlock/library/
-    android update lib-project -t android-16 -p plugins/Android-PullToRefresh/library/
-
 ## To build
 
 * Create a file called 'local.properties' at the root of the source tree with the following entry 
@@ -52,7 +45,7 @@ Building K-9 can take up to 1 GB of memory. You have to allow Eclipse to use thi
  
 You can also pass these parameters to Eclipse on the command line. 
 
-To set up Eclipse to build K-9 Mail we need two projects. The first one is the ActionBarSherlock project and the second one is K-9 Mail. We'll set them up in that order too:
+To set up Eclipse to build K-9 Mail we need three projects. The first one is the ActionBarSherlock project, the second one is Android-PullToRefresh and the third one is K-9 Mail. We'll set them up in that order too:
 
 0. Open Eclipse and choose File->New->Project
 0. Choose Android Project
@@ -91,11 +84,8 @@ On subsequent runs, you can click Run->Run History and then click the name of yo
 These instructions are for IDEA 11, but K-9 has successfully compiled under IDEA 9 and 10 in the past.
 
 0. Checkout K9's source from GitHub.
-0. Download ActionBarSherlock.
-    0. `git submodule init`
-    0. `git submodule update`
 0. Open k9mail.ipr in IntelliJ.
-0. You'll get a green dialog in the top right corner asking you to import the Maven POM for ActionBarSherlock -- select auto-import.
+0. You'll get a green dialog in the top right corner asking you to import the Maven POM for ActionBarSherlock -- select auto-import. (TODO: update for Android-PullToRefresh)
 
 If you've never done Android development in IntelliJ before, you'll need to add your Android SDK to IntelliJ.
 
