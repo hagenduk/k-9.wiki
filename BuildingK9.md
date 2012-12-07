@@ -52,11 +52,13 @@ To set up Eclipse to build K-9 Mail we need three projects. The first one is the
 0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/ActionBarSherlock/library folder.
 0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
 0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
-0. Clean and build this library project.
+0. Rename the library project to ActionBarSherlock.
+0. Clean and build the ActionBarSherlock project.
 0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/Android-PullToRefresh/library folder.
 0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
 0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
-0. Clean and build this library project.
+0. Rename the library project to Android-PullToRefresh.
+0. Clean and build the Android-PullToRefresh project.
 
 0. Inside your PROJECTFOLDER, make sure you have a directory named 'gen'
 0. From Eclipse, File > Import
@@ -65,7 +67,7 @@ To set up Eclipse to build K-9 Mail we need three projects. The first one is the
 0. Click Finish
 0. In the Package Explorer, right click 'k9mail' and click 'Properties'
 0. Select 'Android' again and then click 'Add'.
-0. Now add the previously created library project to this project.
+0. Now add the previously created library projects to this project.
 0. Select 'Java Compiler'
 0. Check 'Enable project specific settings'
 0. Set the 'Compiler compliance level' to 1.6
