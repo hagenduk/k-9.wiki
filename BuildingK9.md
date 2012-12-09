@@ -47,19 +47,21 @@ You can also pass these parameters to Eclipse on the command line.
 
 To set up Eclipse to build K-9 Mail we need three projects. The first one is the ActionBarSherlock project, the second one is Android-PullToRefresh and the third one is K-9 Mail. We'll set them up in that order too:
 
-0. Open Eclipse and choose File->New->Project
+0. Open Eclipse
+0. Choose File->New->Project
 0. Choose Android Project
 0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/ActionBarSherlock/library folder.
 0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
 0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
-0. Rename the library project to ActionBarSherlock.
+0. Select 'library', choose File->Rename, and rename it to ActionBarSherlock.
 0. Clean and build the ActionBarSherlock project.
-0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/Android-PullToRefresh/library folder.
+0. Choose File->New->Project
+0. Choose Android Project
+0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/Android-PullToRefresh library folder.
 0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
 0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
-0. Rename the library project to Android-PullToRefresh.
+0. Select 'library', choose File->Rename, and rename it to Android-PullToRefresh.
 0. Clean and build the Android-PullToRefresh project.
-
 0. Inside your PROJECTFOLDER, make sure you have a directory named 'gen'
 0. From Eclipse, File > Import
 0. Under General, select 'Existing Projects into Workspace' and click Next
