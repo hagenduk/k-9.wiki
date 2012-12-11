@@ -4,7 +4,7 @@ There are a lot of people to thank for K9mail. This list is generated from the c
 | Adam <alesinski@gab-dev.(none)>||
 | Alessandro Russo <axela74@yahoo.it>||
 | Alexei Emanov <emanovs@yandex.ru>||
-| Andrew Chen <achen.code@gmail.com>||
+| Andrew Chen ||
 | Andrew Gaul <andrew@gaul.org>||
 | Andriy Kopanytsia <andriykopanytsia@gmail.com>||
 | András Veres-Szentkirályi <vsza@vsza.hu>||
