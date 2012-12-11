@@ -2,7 +2,7 @@
 
 # Introduction
 
-K-9 Mail targets Java 1.5 (but we're using Java 1.6 @Override annotations, so a Java 1.6 compiler is needed).
+K-9 Mail targets Java 1.5 (but we're using Java 1.6 `@Override` annotations, so a Java 1.6 compiler is needed).
 
 K-9 Mail runs on Android 2.1 and newer versions. Currently SDK 4.0.3 (API 15) is needed to build the code.
 
@@ -39,9 +39,9 @@ You'll also need googlecode_upload.pl in your path from [http://search.cpan.org/
 You'll need Eclipse with the Android Development Tools plugin installed. Follow the full directions found here: [http://developer.android.com/sdk/eclipse-adt.html#installing](http://developer.android.com/sdk/eclipse-adt.html#installing). Make sure your Android SDK and ADT plugin are both up to date.
 
 Building K-9 can take up to 1 GB of memory. You have to allow Eclipse to use this amount of memory or you will get out-of-memory errors when the Android compilers are run. In order to do this, edit your eclipse.ini file and make sure the following arguments are present:
-    -vmargs
+`    -vmargs
     -Xms128m
-    -Xmx1024m
+    -Xmx1024m`
  
 You can also pass these parameters to Eclipse on the command line. 
 
@@ -85,11 +85,11 @@ On subsequent runs, you can click Run->Run History and then click the name of yo
 
 # Building with IntelliJ IDEA
 
-These instructions are for IDEA 11, but K-9 has successfully compiled under IDEA 9 and 10 in the past.
+These instructions are for IDEA 12, but K-9 has successfully compiled under IDEA 9, 10, and 11 in the past.
 
 0. Checkout K9's source from GitHub.
 0. Open k9mail.ipr in IntelliJ.
-0. You'll get a green dialog in the top right corner asking you to import the Maven POM for ActionBarSherlock -- select auto-import. (TODO: update for Android-PullToRefresh)
+0. You'll get a green dialog in the top right corner asking you to import the Maven POM for ActionBarSherlock and Android-PullToRefresh -- select auto-import.
 
 If you've never done Android development in IntelliJ before, you'll need to add your Android SDK to IntelliJ.
 
@@ -99,9 +99,9 @@ If you've never done Android development in IntelliJ before, you'll need to add 
 0. Select your preferred 1.6 or 1.7 JDK.  If you're on 64bit Windows, it's still recommended you select a 32bit SDK, since some of the Android toolchain is still 32 bit.
 0. Select **Android 4.0.3** or higher as your platform.  This is android-15, the minimum platform we require.
 
-To configure K-9 to use your new SDK, select **Project** under **Project Settings**, and choose your Android SDK under **Project SDK**.  You'll need to do this even if you already have an Android SDK configured in IntelliJ; SDKs can vary by project.
+To configure K-9 to use your new SDK, select **Project** under **Project Settings**, and choose your Android SDK under **Project SDK**.  You'll need to do this even if you already have an Android SDK configured in IntelliJ since different projects can use different SDKs..
 
 To execute the first build of your project, click on the build icon in the top menu (it looks like a 4-box square with an arrow in the top-left corner to the left of the K-9 dropdown).  If it's successful, the Messages pane should pop up with only Information and Warning messages.
 
 ## Running your project
-Click on the Play button to the right of the K-9 entry in the drop-down box.  The default is to launch in an emulator.  To launch on your device, click on the K-9 drop down and Edit Configurations.  Change the Target Device to either USB Device to always run on your device or Chooser Dialog to select on each launch.
+Click on the **Play** button to the right of the K-9 entry in the drop-down box.  The default is to launch in an emulator.  To launch on your device, click on the K-9 drop down, then **Edit Configurations**.  Change the Target Device to either USB Device to always run on your device or Chooser Dialog to select on each launch.
