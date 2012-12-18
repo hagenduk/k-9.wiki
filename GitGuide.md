@@ -54,7 +54,7 @@ Now any changes you make will be isolated to this branch. Running `$ git branch`
 
 ###Compiling and installing
 
-You **do** have the [Android SDK](http://developer.android.com/sdk/) already, don't you? It doesn't work on my pure 64 bit Gentoo system (though it may if you have multilib setup), so I run it in a 32 bit chroot (and have git set up in both environments).
+You **do** have the [Android SDK](http://developer.android.com/sdk/) already, don't you?
 
 To compile K-9 enter
 
