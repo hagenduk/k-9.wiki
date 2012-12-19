@@ -5,7 +5,7 @@
 * Mail'd for Notion Ink Adam
 * [K9 for Pure widget ](http://www.appbrain.com/app/k9-for-pure-widget/org.koxx.k9ForPureWidget) - A fork of K-9 for the proprietary "Pure Messaging Widget"
 * [Secure9 Mail](https://code.google.com/p/secure9mail/) - "Secure9 Mail is an email client built on K9 Mail v2.9. It adds 128 and 256 bit AES encryption, as well as key management and key agreement through the Diffie-Hellman protocol."
-* [K-10 Mail](http://www.androidpit.de/k-10-mail-test) - A redesigned ICS (Holo) Design rewamp
+* [K-10 Mail](http://1gravity.com) - A redesigned ICS (Holo) Design rewamp
 * [GMX Mail](https://market.android.com/details?id=de.gmx.mobile.android.mail)
 * [WEB.DE Mail](https://market.android.com/details?id=de.web.mobile.android.mail)
 * [mail.com Mail](https://market.android.com/details?id=com.mail.mobile.android.mail)
