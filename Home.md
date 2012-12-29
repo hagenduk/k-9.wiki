@@ -6,6 +6,7 @@ K-9 Mail is an open source email client focused on making it easy to chew throug
 
 ##Information for K-9 Mail users
 
+* [[ReleaseNotes]] describes changes in each version of K-9 Mail
 * [[Manual]] contains the beginnings of a user manual. Some questions might be answered here.
 
 Need help using or setting up K-9?
@@ -19,7 +20,6 @@ Found a bug?
 
 [Patches](https://github.com/k9mail/), [bug reports](http://code.google.com/p/k9mail/issues/), and questions (via [email](http://groups.google.com/group/k-9-mail) or [chat](http://webchat.freenode.net/?channels=#k-9)) are always welcome.  If you feel like contributing financially, please make a donation to the local SPCA, or buy [Kaiten Mail](https://play.google.com/store/apps/details?id=com.kaitenmail) from the market.
 
-* [[ReleaseNotes]] describes changes in each version of K-9 Mail
 * [[TestingK9]] describes how anyone can run the K-9 tests on their device
 * [[BuildingK9]] describes how to build the project
 * [[Manual]] contains the beginnings of a user manual. If you know things, please add to it.
