@@ -24,7 +24,7 @@ Found a bug?
 * [[BuildingK9]] describes how to build the project
 * [[Manual]] contains the beginnings of a user manual. If you know things, please add to it.
 * [[GitGuide]] describes how to set up and use Git and GitHub for K-9 (has some useful information even if you're familiar with GitHub)
-* [[DocGitGuide]] describes how to become work with GitHub wiki and help document K-9.  
+* [[DocGitGuide]] describes how to work with GitHub wiki and help document K-9.  
 
 If you're having trouble with K-9, have a look at [[LoggingErrors]] to learn how to help us help you.
 
