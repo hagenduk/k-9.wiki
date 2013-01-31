@@ -10,8 +10,8 @@ K-9 Mail runs on Android 2.1 and newer versions. Currently SDK 4.0.3 (API 15) is
 
 ## To build
 
-* Create a file called 'local.properties' at the root of the source tree with the following entry 
-      sdk.dir=/path/to/android-sdk-linux
+* Create a file called `local.properties` at the root of the source tree with the following entry:
+      `sdk.dir=/path/to/android-sdk-linux`
 * `ant debug`
 
 ## To install on your simulator or local device
