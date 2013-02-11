@@ -45,7 +45,7 @@ Building K-9 can take up to 1 GB of memory. You have to allow Eclipse to use thi
  
 You can also pass these parameters to Eclipse on the command line. 
 
-To set up Eclipse to build K-9 Mail we need three projects. The first one is the ActionBarSherlock project, the second one is Android-PullToRefresh and the third one is K-9 Mail. We'll set them up in that order too:
+To set up Eclipse to build K-9 Mail we need five projects. The first one is the ActionBarSherlock project, the second one is Android-PullToRefresh, the third one is ckChangeLog, the fourth one is HoloColorPicker, and the last one is K-9 Mail. We'll set them up in that order too:
 
 0. Open Eclipse
 0. Choose File->New->Project
@@ -69,6 +69,12 @@ To set up Eclipse to build K-9 Mail we need three projects. The first one is the
 0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
 0. Select 'library', choose File->Rename, and rename it to ckChangeLog.
 0. Clean and build the ckChangeLog project.
+0. Choose File->New->Project
+0. Choose Android Project
+0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/HoloColorPicker folder
+0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
+0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
+0. Clean and build the HoloColorPicker project.
 0. Inside your PROJECTFOLDER, make sure you have a directory named 'gen'
 0. From Eclipse, File > Import
 0. Under General, select 'Existing Projects into Workspace' and click Next
