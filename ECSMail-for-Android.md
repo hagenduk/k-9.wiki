@@ -1,0 +1,1 @@
+ECSMail is a full-functioned mobile mail client that implements Envelope-Content Splitting (ECS) and is part of a family of ECS-enabling products.
