@@ -1,0 +1,1 @@
+[ECSMail for Android](https://play.google.com/store/apps/details?id=com.chiaramail.chiaramailforandroid&hl=en)  is an implementation of Envelope-Content Splitting for the Android platform and is one of several ECS-enabling extensions offered by [ChiaraMail Corp.](http://www.chiaramail.com)
