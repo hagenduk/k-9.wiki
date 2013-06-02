@@ -4,7 +4,13 @@
 
 K-9 Mail targets Java 1.5 (but we're using Java 1.6 `@Override` annotations, so a Java 1.6 compiler is needed).
 
-K-9 Mail runs on Android 2.1 and newer versions. Currently SDK 4.0.3 (API 15) is needed to build the code.
+The current development version of K-9 Mail runs on Android 2.2 (Froyo) and newer versions. Currently, SDK 4.2.2 (API 17) is needed to build the code.
+
+This document covers several alternatives for building K-9 Mail:
+
+* [Building with ant](BuildingK9#building-with-ant)
+* [Building with Eclipse](BuildingK9#building-with-eclipse)
+* [Building with IntelliJ IDEA](BuildingK9#building-with-intellij-idea)
 
 # Building with ant
 
@@ -37,65 +43,51 @@ You'll also need googlecode_upload.pl in your path from [http://search.cpan.org/
 
 # Building with Eclipse
 
-You'll need Eclipse with the Android Development Tools plugin installed. Follow the full directions found here: [http://developer.android.com/sdk/eclipse-adt.html#installing](http://developer.android.com/sdk/eclipse-adt.html#installing). Make sure your Android SDK and ADT plugin are both up to date.
+## Prerequisites
 
-Building K-9 can take up to 1 GB of memory. You have to allow Eclipse to use this amount of memory or you will get out-of-memory errors when the Android compilers are run. In order to do this, edit your eclipse.ini file and make sure the following arguments are present:
-`    -vmargs
-    -Xms128m
-    -Xmx1024m`
- 
-You can also pass these parameters to Eclipse on the command line. 
+You will need Eclipse with the Android Development Tools plugin installed. If you have not set this up already, then [here is a good place that will get you started](http://developer.android.com/sdk/index.html). Make sure your Android SDK and ADT plugin are both up to date.  The following instructions were based on Eclipse Juno (4.2) and ADT Version 22.
 
-To set up Eclipse to build K-9 Mail we need five projects. The first one is the ActionBarSherlock project, the second one is Android-PullToRefresh, the third one is ckChangeLog, the fourth one is HoloColorPicker, and the last one is K-9 Mail. We'll set them up in that order too:
+You will also need to download the K-9 Mail source repository [using Git](GitGuide).
 
-0. Open Eclipse
-0. Choose File->New->Project
-0. Choose Android Project
-0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/ActionBarSherlock/library folder.
-0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
-0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
-0. Select 'library', choose File->Rename, and rename it to ActionBarSherlock.
-0. Clean and build the ActionBarSherlock project.
-0. Choose File->New->Project
-0. Choose Android Project
-0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/Android-PullToRefresh library folder.
-0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
-0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
-0. Select 'library', choose File->Rename, and rename it to Android-PullToRefresh.
-0. Clean and build the Android-PullToRefresh project.
-0. Choose File->New->Project
-0. Choose Android Project
-0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/ckChangeLog/library folder.
-0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
-0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
-0. Select 'library', choose File->Rename, and rename it to ckChangeLog.
-0. Clean and build the ckChangeLog project.
-0. Choose File->New->Project
-0. Choose Android Project
-0. Select Create project from existing source and then browse to PROJECTFOLDER/plugins/HoloColorPicker folder
-0. Finish the wizard, then right click on the newly created project in the Package Explorer and select 'properties'.
-0. Under the Android options, you see a section 'Library' with a checkbox IsLibrary. Make sure that's checked.
-0. Clean and build the HoloColorPicker project.
-0. Inside your PROJECTFOLDER, make sure you have a directory named 'gen'
-0. From Eclipse, File > Import
-0. Under General, select 'Existing Projects into Workspace' and click Next
-0. Next to 'Select root directory', Browse to your K-9 working copy
-0. Click Finish
-0. In the Package Explorer, right click 'k9mail' and click 'Properties'
-0. Select 'Android' again and then click 'Add'.
-0. Now add the previously created library projects to this project.
-0. Select 'Java Compiler'
-0. Check 'Enable project specific settings'
-0. Set the 'Compiler compliance level' to 1.6
-0. Click OK
+## Set up a new workspace
 
-You should now be able to build the project. If it had been built previously, make sure you clean it first.  If you get errors about missing translation information for some locales, go to Project -> Properties -> Android Lint Settings and change the severity of MissingTranslations to Warning.
+As part of the setup, you will be creating 6 different K-9 Mail related projects inside Eclipse.  Because it will be easier to adjust preferences for these projects if they are kept separate from any other projects, you should create a new workspace for use with K-9 Mail.
 
-## To install on your simulator or local device
+Start Eclipse.  A dialog will likely pop up asking that you select a workspace.  If that doesn't happen, then once Eclipse has started, use **File -> Switch Workspace -> Other...** to bring up the selection dialog.  In the dialog, use the **Browse** button to navigate and make a new folder (somewhere outside of your K-9 Mail source tree) where the new workspace will reside.  If Eclipse opens a Welcome window, simply close it to see the workspace windows behind it.
 
-Go to Run->Run Configurations, click Android Application then click the "new" icon (sheet with plus sign). Change the name to your liking, then click the brows button and select the K9 project. Click OK.
+## Adjust some workspace preferences
 
-On subsequent runs, you can click Run->Run History and then click the name of your Run Configuration.
+There are likely numerous tweaks to the workspace preferences that would be beneficial (for example, adjustments affecting [code style](CodeStyle)), but for the moment, there are just a couple that should be reviewed:
+
+1. Text file encoding
+
+     In the Eclipse menu, go to **Window -> Preferences**.  In the dialog, expand the **General** category and select **Workspace**.  Change the **Text file encoding** setting to **UTF-8**.  Click **Apply** to save (the dialog remains open).
+
+2. Compiler compliance level
+
+     In that same dialog, expand the **Java** category and select **Compiler**.  Set the **Compiler compliance level** to **1.6**.  Click **OK** to save the settings and close the dialog.
+
+## Import the K-9 Mail projects
+
+In the Eclipse menu, go to **File -> Import...**.  In the dialog, expand the **Android** category and select **Existing Android Code Into Workspace**.  Click **Next**.
+
+Use the **Browse** button to navigate to the top folder of the K-9 Mail source tree on your system and click **OK**.  A set of 6 projects should automatically be found and selected for import into the workspace:
+
+1. k9mail
+1. k9mail-ActionBarSherlock
+1. k9mail-Android-PullToRefresh
+1. k9mail-ckChangeLog
+1. k9mail-HoloColorPicker
+1. k9mail-tests
+
+Click **Finish**.  Eclipse will import the projects and immediately begin building them.  You can go to **Window -> Show View -> Progress** to monitor its progress.  Once everything is built, you can click on the **Problems** tab.  You should see no errors and maybe 200+ warnings.  This is typical.
+
+## Running
+If you have an official version of K-9 Mail already installed from either the Play Store or from the [Downloads](http://code.google.com/p/k9mail/downloads/list) page, you must first uninstall it before you will be able to install your own version.  You might want to export and save your settings before uninstalling.
+
+To install and run the app, click on the **k9mail** project folder in the **Project Explorer** window, and then follow [these general instructions](http://developer.android.com/training/basics/firstapp/running-app.html#RealDevice).
+
+You can also install and run the test package.  Click on the **k9mail-tests** project folder in the **Project Explorer** window, and then follow [these general instructions](http://developer.android.com/tools/testing/testing_eclipse.html#RunTestEclipse).
 
 # Building with IntelliJ IDEA
 
