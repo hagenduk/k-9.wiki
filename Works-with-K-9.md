@@ -11,7 +11,7 @@ Widgets:
 * [K-9 Data Killer](https://market.android.com/details?id=org.r3pek.k9datakiller) - Allows you to manage background sync
 * [MailListWidget for K-9](https://market.android.com/details?id=com.fabefour.MailListWidgetK9) - Mail list preview widget
 * [Mail Widget](https://market.android.com/details?id=com.chfsoft.android.m9widget) - Mail preview widget
-
+* [K-9 Mail DashClock Extension](https://play.google.com/store/apps/details?id=de.cketti.dashclock.k9) - An extension for DashClock Widget to display the number of unread messages in K-9 Mail
 
 Notification:
 
