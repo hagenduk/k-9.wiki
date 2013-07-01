@@ -1,5 +1,7 @@
 #Frequently Asked Questions (FAQ)
 
+[Where did the name 'K-9' come from? What's with that icon?](#anchor0.1)
+
 [How do I prevent K-9 Mail from reporting unread messages I already read from my desktop? I'm using POP3.](#anchor1)
 
 [How do I get back to the accounts overview screen?](#anchor2)
@@ -35,6 +37,14 @@
 [Why is K-9 telling me, "Syncing disabled"?](#anchor15)
 
 [I added a new folder to the account on the server, but I don't see it in K-9](#anchor16)
+
+
+### <a name="anchor0.1"></a>Where did the name 'K-9' come from? What's with that icon?
+
+In some incarnations, Doctor Who had a robotic dog named "K-9" The dog was, in effect, an android mutt. When Jesse first created K-9, his goal was to create an Android mail client as good as the UNIX mail client mutt.
+The name was a natural fit.
+
+K-9's icon is a picture of...well, of K-9.
 
 ### <a name="anchor1"></a> How do I prevent K-9 Mail from reporting unread messages I already read from my desktop? I'm using POP3.
 
