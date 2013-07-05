@@ -65,6 +65,8 @@
 * Owner: Jesse
 
 ## IRC
+
+### Channel
 * Link: irc://irc.freenode.org:6667/k-9
 * Network: Freenode (http://freenode.org/)
 * Channel: #k-9
@@ -74,3 +76,6 @@
   * Jesse
   * cketti
   * ...
+
+### Bot (k9notify)
+* Owner: Ashley
