@@ -1,5 +1,60 @@
 #Release Notes
 
+# K-9 Mail 4.409
+
+* Some longtime users of K-9 have reported incredibly slow message display times in 4.4. We haven't yet gotten our hands on a device that exhibits the problem, so we haven't been able to develop a proper fix. One thing that has worked for everyone who's tried it is to
+long-press on the account name in the account list and select "Recreate Data" -- This will COMPLETELY ERASE the local copy of your mail and redownload a brand new copy of everything from your server. Any mail that's on your device but not on your server will be DELETED.
+* Super-dense message lists are now only shown if you set the number of message preview lines to 0 in the global display settings and disable display of contact pictures.
+* New Slovak translation
+* Updates to Czech, Spanish, Finnish, French, Korean, Polish and Russian translations.
+* Labels for SSL/TLS and STARTTLS have been clarified.
+* Added autoconfiguration for Fastmail.FM
+* Tightened up the account list display for narrow devices
+
+# K-9 Mail 4.408
+* Restore K-9's super-dense message lists when contact pictures are disabled and the number of preview lines is set to 0.
+
+# K-9 Mail 4.407
+* Fixed a typo that made the changelog not visible on version 4.406
+
+# K-9 Mail 4.406
+* Add some Russian ISPs for autoconfiguration
+* Performance improvements when opening messages and marking them as read
+* Update the Play Store's URL
+* Performance improvements to our message view
+* Update the android-support library to the latest version
+* Fix a bug where actions started from the message list context menu could act on the wrong message
+
+# K-9 Mail 4.405
+
+* Updates to Catalan, Chinese and Russian translations
+* Workarounds for some broken POP3 servers
+* Performance improvements
+
+# K-9 Mail 4.404
+* Fixed a bug that caused K-9 to crash on upgrade in certain limited circumstance
+* Bugfixes for the new Folders menu item
+* Fixes for several crashes reported on the Play store
+* Tweaks to checkboxes and color chip display
+
+# K-9 Mail 4.403
+
+* Fixed a bug that caused K-9 to crash on the Accounts page if you're using the dark theme. Sorry!
+
+# K-9 Mail 4.402
+
+* Add additional shortcuts to the Folder list.
+* Add an "empty trash" option to the Account context menu
+* Fixes for several crashing bugs reported by Play Store users
+
+# K-9 Mail 4.401
+
+* Never use extended notifications when privacy mode is enabled
+* Remove submenu from the account context menu to work a bug in some Galaxy devices
+* Fixes for several errors reported by Play Store users
+
+
+
 # K-9 Mail 4.400 (June 26, 2013)
 
 ## Miscellaneous
