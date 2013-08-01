@@ -26,10 +26,11 @@ To fetch the debug log you can either attach the device to your PC and use the t
   0. Press Ctrl-C to exit `adb`
 
 * **Using `aLogcat` (from Android Market)**
+**aLogCat does not work unter android 4.1 without root [info](http://nolanlawson.com/2012/09/02/catlog-jives-with-jelly-bean-goes-open-source/)**
+
   0. Install the application [aLogcat](https://market.android.com/details?id=org.jtb.alogcat) via the Android Market.
   0. In aLogcat press the menu button and select _"Filter"_. Enter `(k9|AndroidRuntime)`, check `Apply as a regular expression?`, and press _"Okay"_.
   0. Make sure that _"Level"_ is set to _"Verbose"_ (default setting). It's also usually useful to set _"Format"_ to _"Time"_ if logging something that happens over time instead of at some particular moment.
-**aLogCat may not work unter android 4.1 without root [info](http://nolanlawson.com/2012/09/02/catlog-jives-with-jelly-bean-goes-open-source/)**
 ## Step 4: Create an Issue in our Bug Tracker
 To be able to fix your problem we need to know about it. Please create a [new issue](https://code.google.com/p/k9mail/issues/entry) in our [bug tracker](https://code.google.com/p/k9mail/issues/list). Attach a copy of the debug log you just created.
 
