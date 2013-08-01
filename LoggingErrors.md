@@ -26,7 +26,8 @@ To fetch the debug log you can either attach the device to your PC and use the t
   0. Press Ctrl-C to exit `adb`
 
 * **Using `aLogcat` (from Android Market)**
-**aLogCat does not work unter android 4.1 without root [info](http://nolanlawson.com/2012/09/02/catlog-jives-with-jelly-bean-goes-open-source/)**
+
+**Important for Android 4.1**: aLogCat does not work unter android 4.1 without root [info](http://nolanlawson.com/2012/09/02/catlog-jives-with-jelly-bean-goes-open-source/)
 
   0. Install the application [aLogcat](https://market.android.com/details?id=org.jtb.alogcat) via the Android Market.
   0. In aLogcat press the menu button and select _"Filter"_. Enter `(k9|AndroidRuntime)`, check `Apply as a regular expression?`, and press _"Okay"_.
