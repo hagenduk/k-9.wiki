@@ -38,6 +38,9 @@
 
 [I added a new folder to the account on the server, but I don't see it in K-9](#anchor16)
 
+[How do I add additional Mail Accounts](#anchor17)
+
+[How do I add Unified Mail Inbox](#anchor18)
 
 ### <a name="anchor0.1"></a>Where did the name 'K-9' come from? What's with that icon?
 
@@ -155,3 +158,28 @@ The global K-9 setting is under Settings > Global settings > Network > Backgroun
 ### <a name="anchor16"></a> I added a new folder to the account on the server, but I don't see it in K-9
 
 K-9 currently does not automatically update the list of folders. To refresh, while viewing the current folders, select Menu > Folders > Refresh Folders. This will also delete folders from K-9 that have been removed from the server.
+
+### <a name="anchor17"></a> How do I add additional Mail Accounts
+
+This was tested in Galaxy S3 k9-4.409
+
+When you start K-9 it goes to the inbox (or Unified Inbox if that is setup)
+ 
+1) At the top to left of the word Inbox there is the Dog Icon and to Left of that is a small < (less than symbol once) 
+
+2) Tap once brings you to folders 
+
+3) Tap it a second time brings you to Accounts 
+
+4) Now from that screen you can tap the menu button (left of home button on G3). That will pop a menu where the first item is "Add Account"
+
+Note: If you are using Unified inbox, you only need to tap the < (less than symbol)
+
+### <a name="anchor18"></a> How do I add Unified Mail Inbox
+
+1) Start K-9
+
+2) Tap Menu > Settings > global settings >Interaction
+
+- check the "start in Unified Inbox option 
+-  Tap return to set
