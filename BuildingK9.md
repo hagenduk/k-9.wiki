@@ -69,6 +69,8 @@ There are likely numerous tweaks to the workspace preferences that would be bene
 
 ## Import the K-9 Mail projects
 
+*(Note that the following procedure only works cleanly for K-9 Mail versions 4.503+.  To build earlier versions, you will likely need to refer to an earlier edition of this document, such as [here](BuildingK9/d5e63531baad942d6ec8bf4581cbd50b14521d31) from April 3, 2013.)*
+
 In the Eclipse menu, go to **File -> Import...**.  In the dialog, expand the **Android** category and select **Existing Android Code Into Workspace**.  Click **Next**.
 
 Use the **Browse** button to navigate to the top folder of the K-9 Mail source tree on your system and click **OK**.  A set of 6 projects should automatically be found and selected for import into the workspace:
