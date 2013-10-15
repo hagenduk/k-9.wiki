@@ -1,5 +1,14 @@
 #Release Notes
 
+Change Logs are available for each of the code branches under active development.  These logs are automatically updated with each release, and they may be viewed at the following links:
+
+* [Master (unstable) Development Branch (4.700+)](http://k9mail.org/k-9/changelog_master_branch.xml)
+
+* [4.590+ Branch (this branch will progress toward the next major 4.6 stable release)](http://k9mail.org/k-9/changelog_4.6-MAINT_branch.xml)
+
+ (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
+
+Release notes for earlier versions of K-9 Mail (including the current 4.4xx stable version) can be found below.
 # K-9 Mail 4.409
 
 * Some longtime users of K-9 have reported incredibly slow message display times in 4.4. We haven't yet gotten our hands on a device that exhibits the problem, so we haven't been able to develop a proper fix. One thing that has worked for everyone who's tried it is to
