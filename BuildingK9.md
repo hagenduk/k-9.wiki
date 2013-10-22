@@ -16,10 +16,9 @@ This document covers several alternatives for building K-9 Mail:
 
 ## To build
 
-* `android update project --path . --subprojects --target android-17`
-* `android update lib-project -p plugins/Android-PullToRefresh/library/ 
---target android-17`
-* `ant debug`
+    android update project --path . --subprojects --target android-17
+    android update lib-project -p plugins/Android-PullToRefresh/library/ --target android-17
+    ant debug
 
 ## To install on your simulator or local device
 
