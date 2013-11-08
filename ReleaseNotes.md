@@ -4,6 +4,8 @@ Change Logs are available for each of the code branches under active development
 
 * [Master (unstable) Development Branch (4.700+)](http://k9mail.org/k-9/changelog_master_branch.xml)
 
+* [4.8xx Branch](http://k9mail.org/k-9/changelog_4.8-MAINT_branch.xml) _**Note:** The initial releases on this branch will [only install and run on Android 4.4 (KitKat)](https://plus.google.com/114221735215588688400/posts/TBN86GgAAoX).  Installation will fail on earlier versions of Android._
+
 * [4.590+ Branch (this branch will progress toward the next major 4.6 stable release)](http://k9mail.org/k-9/changelog_4.6-MAINT_branch.xml)
 
  (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
