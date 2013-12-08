@@ -6,6 +6,11 @@ Many of the settings in K-9 Mail can be customized for each account, and are the
 * If you're in the Accounts List view, long-tap the account you want to configure, then select *Account Settings*.
 * If you're in a folder list or message list, select *Menu*, *More*, *Settings*, then *Account Settings* to get to the settings for the current account.
 
+To add a new account:
+* Go to the message list and tap the K-9 mail icon at the upper left (in the action bar)
+* You should be now in folders list, press again the K-9 mail icon to get to the accounts list.
+* Press in the accounts list the Menu key (left bottom) and select Add account.
+
 ## General Settings
 
 
