@@ -1,14 +1,27 @@
 #Release Notes
 
-Change Logs are available for each of the code branches under active development.  These logs are automatically updated with each release, and they may be viewed at the following links:
+##Minimum Android version compatibility:
+* K-9 Mail Version 4.802+: Android 2.2+ (Froyo, API 8)
+* 4.800-4.801: Android 4.4+ (KitKat, API 19)
+* 4.503-4.7xx: Android 2.2+ (Froyo, API 8)
+* 4.501-4.502: Android 2.1+ (Eclair, API 7)
+* 4.393-4.4xx: Android 2.2+ (Froyo, API 8)
+* 4.1xx-4.392: Android 2.1+ (Eclair, API 7)
+* 3.990-4.0xx: Android 1+ (Base, API 3)
+* 3.907-3.913: Android 2.1+ (Eclair, API 7)
+* 3.906 and below: Android 1+ (Base, API 3)
 
-* [Master (unstable) Development Branch (4.700+)](http://k9mail.org/k-9/changelog_master_branch.xml)
+## Change Logs:
+Change Logs are available for each of the code branches under active development.  These logs are automatically updated with each release, and they may be viewed at the following links  (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
+:
 
-* [4.8xx Branch](http://k9mail.org/k-9/changelog_4.8-MAINT_branch.xml) _**Note:** The initial releases on this branch will [only install and run on Android 4.4 (KitKat)](https://plus.google.com/114221735215588688400/posts/TBN86GgAAoX).  Installation will fail on earlier versions of Android._
+* [Master (unstable) Development Branch](http://k9mail.org/k-9/changelog_master_branch.xml)
 
-* [4.590+ Branch (this branch will progress toward the next major 4.6 stable release)](http://k9mail.org/k-9/changelog_4.6-MAINT_branch.xml)
+* [4.8xx Branch](http://k9mail.org/k-9/changelog_4.8-MAINT_branch.xml)
 
- (*Note: if you are using the NoScript Firefox add-on, you must "allow" these pages in order for them to display properly*)
+     **Note:** The first two releases on this branch (4.800 & 4.801) will [_only install and run on Android 4.4 (KitKat)_](https://plus.google.com/114221735215588688400/posts/TBN86GgAAoX).  Installation will fail on earlier versions of Android.  Later releases (4.802+) are compatible with Android 2.2+ (Froyo).
+
+* [4.590+ Branch](http://k9mail.org/k-9/changelog_4.6-MAINT_branch.xml)
 
 Release notes for earlier versions of K-9 Mail (including the current 4.4xx stable version) can be found below.
 # K-9 Mail 4.409
