@@ -203,15 +203,69 @@ Please see the section [Configuring the outgoing server](Manual-AccountSetup#con
 
 
 ## Folders
+
 ### Auto-expand folder
+The folder you specify here will be opened when you click on an account in the account list. Set to *-NONE-* when clicking an account should open the folder list.
+
 ### Folders to display
+Here you can specify what folder classes should be displayed in the folder list. This can also be changed from the *Show folders...* sub-menu in the folder list.
+
+Available options are:
+
+* All
+* Only 1st Class folders
+* 1st and 2nd Class folders
+* All except 2nd Class folders
+
+To learn more about folder classes, read the page [How to use K-9's folder class system](WorkingWithClasses).
+
 ### Move/copy destination folders
+This setting specifies which folders are displayed when you're asked to pick a destination folder for copy and move operations.
+
+Available options are:
+
+* All
+* Only 1st Class folders
+* 1st and 2nd Class folders
+* All except 2nd Class folders
+
+To learn more about folder classes, read the page [How to use K-9's folder class system](WorkingWithClasses).
+
 ### Folders to search
+Here you specify what folders are searched when you start a search from the folder list or the account list. Searches from a message list only search messages in that list.
+
+Available options are:
+
+* All
+* Displayable (only folders matching *Folders to display*)
+* None
+
 ### Archive folder
+Here you can designate an archive folder. Messages will be moved there when the *Archive* action is used. Selecting *-NONE-* disables the archive functionality for this account.
+
+**Note:** This setting is not available for POP3 accounts.
+
 ### Drafts folder
+This specifies which folder is used to save message drafts. Select *-NONE-* to disable saving drafts.
+
+**Note:** This setting is not available for POP3 accounts.
+
 ### Sent folder
+A copy of sent messages is uploaded to this folder. Select *-NONE-* to disable this functionality. Please note that your mail server might save a copy of outgoing messages regardless.
+
+**Note:** This setting is not available for POP3 accounts.
+
 ### Spam folder
+Here you can designate a spam folder. Messages will be moved there when the *Spam* action is used. Selecting *-NONE-* disables this functionality.
+
+Please note that K-9 Mail does not have a spam filter included. Moving messages to a special spam folder will often train the spam filter on your mail server. If your server doesn't support this, you might as well disable this functionality and just delete messages.
+
+**Note:** This setting is not available for POP3 accounts.
+
 ### Trash folder
+Messages you delete in K-9 Mail are moved to the folder you specify here. If you select *-NONE-* K-9 Mail will delete messages instead of moving them to a trash folder.
+
+**Note:** This setting is not available for POP3 accounts.
 
 
 ## Storage
@@ -222,24 +276,84 @@ Note that this is different to storing the app in external storage. See [What ab
 
 
 ## Notifications
+Here you can specify whether and how you want to be notified of certain events.
+
 ### New mail notifications
+Enable this if you want K-9 Mail to create a notification each time a new (unread) message is downloaded.
+
 ### Include outgoing mail
+If this is unchecked K-9 Mail will not create notifications for downloaded messages that were sent by an address from one of your configured identities.
+
 ### New mail ringtone
+Specify the ringtone for the notification.
+
 ### Vibrate
+Check this to enable vibration when new mail arrives.
+
+**Note:** Even with this setting unchecked a notification can cause a vibration when you configured a ringtone and your device is switched to vibrate. This is controlled by Android, not K-9 Mail.
+
 ### Vibrate patterns
+Here you can select a vibration pattern for notifications.
+
+Available options:
+
+* default (300ms off, 200ms on)
+* pattern 1 (100ms off, 200ms on)
+* pattern 2 (100ms off, 500ms on)
+* pattern 3 (200ms off, 200ms on)
+* pattern 4 (200ms off, 500ms on)
+* pattern 5 (500ms off, 500ms on)
+
 ### Repeat vibration
+This setting specifies how often the vibration pattern is repeated. Available options are 1-10.
+
 ### Blink LED
+Check this to blink the LED when new mail arrives.
+
+**Note:** Not all devices have a notification LED. Unfortunately, there is no way for an app to find out if that's the case. So this setting is always visible, even when you can't use it.
+
 ### Notification LED color
+Here you can select the color the notification LED should blink in.
+
+**Note:** Not all devices allow you to specify arbitrary colors.
+
 ### Sync notifications
+If this is checked K-9 Mail will display a notification in the status bar as long as it is checking for new mail.
+
 ### Notification opens unread messages
+When this is enabled and there is more than one new message, K-9 Mail will display a message list containing all unread messages in this account (except those in the *Trash*, *Drafts*, *Spam*, *Outbox*, and *Sent* folders).
 
 
 ## Search
+In this section you can enable and configure the behavior of server-side search.
+
+**Note:** This is only available for IMAP accounts.
+
 ### Enable server search
+Enable this setting to be able to search messages on the server.
+
+Right now K-9 Mail only allows you to perform a remote search after doing a local search in a folder, i.e. starting a search from the folder list or the account list won't let you search the server.
+
+**Note:** Currently only the subject and sender of remote messages are searched.
+
 ### Server search limit
+Here you can specify how many search results are downloaded.
+
+K-9 Mail will only download the headers of found messages. The message contents are only downloaded after the messasge is opened for viewing.
+
+Available options are: 10, 25, 50, 100, 250, 500, 1000, All.
 
 
 ## Cryptography
+This section allows you to select a crypto provider that allows you to encrypt/decrypt and sign/verify messages using the OpenPGP standard.
+
+**Note:** Currently only [APG](https://play.google.com/store/apps/details?id=org.thialfihar.android.apg) (Android Privacy Guard) is supported as crypto provider. Check the [APG](Manual-APG) chapter in this user manual for details on how to use it.
+
 ### OpenPGP Provider
+This allows you to select the crypto provider to use. Right now the only options are *None* and *APG*.
+
 ### Auto-sign
+Enable this if you want to sign all messages sent with K-9 Mail. You will still be able to override this on a case-by-case basis in the screen to compose a message.
+
 ### Auto-encrypt
+Enable this if you want to encrypt all messages sent to a contact you have a public key for. You will still be able to override this on a case-by-case basis in the screen to compose a message.
