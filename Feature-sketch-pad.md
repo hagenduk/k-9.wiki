@@ -82,12 +82,6 @@ Integrate AOSP code.
 
 # Saved searches / "Virtual folders"
 
-# Message grouping / threading
-
-* The core computation was implemented as part of the issue258 branch but doesn't save its result
-
-# Import/export account settings
-
 # Support for proxy servers
 
 * This will enable users to e.g. use TOR ([Orbot](https://www.torproject.org/docs/android.html.en))
