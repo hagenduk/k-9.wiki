@@ -8,9 +8,9 @@ Table of contents:
 * [Installing K-9 Mail](Installing-K-9-Mail)
 * Accounts
   * [Setting up an email account](Manual-AccountSetup)
-      * IMAP
-      * POP3
-      * WebDAV (Exchange)
+      * [IMAP](Manual-AccountSetup#wiki-imap)
+      * [POP3](Manual-AccountSetup#wiki-pop3)
+      * [WebDAV (Exchange)](Manual-AccountSetup#wiki-webdav-exchange)
       * Security
   * [Deleting an email account](Delete email account)
 * [Managing your mail](Manual-ManagingMail)
