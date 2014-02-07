@@ -8,19 +8,19 @@ For each mailbox you want to attach to, you'll need to know the type (POP3, IMAP
 
 When starting K-9 Mail for the first time you are greeted with a welcome screen. Click "Next" to start the account creation wizard.
 
-[[/screenshots/smaller/welcome_screen.png|align=left]]
+![Welcome screen](screenshots/smaller/welcome_screen.png)
 
 Alternatively, if you've already set up K-9 Mail, and you want to add an additional mailbox account, go to the [Home Screen](Manual-HomeScreen), tap the menu button and select "Add account"
 
-[[/screenshots/smaller/account_list_add_account.png|align=left]]
+![Add another account](screenshots/smaller/account_list_add_account.png)
 
 First you are asked for your email address and password.
 
-[[/screenshots/smaller/account_setup_step1_empty.png|align=left]]
+![Screen to enter email address and password](screenshots/smaller/account_setup_step1_empty.png)
 
 The buttons "Manual setup" and "Next" become only activated after a correctly formatted email address and a password have been typed in. This email address is **not necessarily** the email address that you use for email; you will be able to set that separately later.
 
-[[/screenshots/smaller/account_setup_step1_filled_in.png|align=left]]
+![Email address and password filled in](screenshots/smaller/account_setup_step1_filled_in.png)
 
 If you choose "Next" and the domain part of your email address is known to K-9 Mail, the connection settings for the incoming and outgoing server are automatically set up for you. This is the case for some large email providers, e.g. Gmail, Yahoo!, and AOL
 
@@ -28,7 +28,7 @@ If you choose "Next" and the domain part of your email address is known to K-9 M
 
 If the domain is unknown to K-9 Mail or the "Manual setup" button is used, you have to manually enter your server settings. But first you are asked for the account type. Available options are POP3, IMAP, and WebDAV (supported by Exchange versions up to 2007).
 
-[[/screenshots/smaller/account_setup_step2_account_type_selection.png|align=left]]
+![Account type selection](screenshots/smaller/account_setup_step2_account_type_selection.png)
 
 All of these are names of protocols to access your mailbox. If your email provider supports it, we strongly recommend you use [IMAP](Manual-WhyIMAP?). It is superior to the others and well supported by K-9 Mail.
 
@@ -38,8 +38,9 @@ The following chapters describe the steps necessary to set up an account using t
 
 The following two images show all the IMAP related settings. Later we describe them in detail.  Note that on a smartphone, your popped-up soft keyboard may be covering some of these entry fields; don't forget to scroll.
 
-[[/screenshots/smaller/account_setup_step3_imap_incoming_server_1.png|float|align=left]]
-[[/screenshots/smaller/account_setup_step3_imap_incoming_server_2.png|align=left]]
+![Incoming server settings (part 1)](screenshots/smaller/account_setup_step3_imap_incoming_server_1.png)
+&nbsp;
+![Incoming server settings (part 2)](screenshots/smaller/account_setup_step3_imap_incoming_server_2.png)
 
 **Username**: This is the username that's needed to authenticate to the IMAP server. The field is initialized with the user part of your email address.  Some servers are ok with this; some, generally those which support multiple domains, require that you fill in your entire email address here. In this case,if you entered the entire email address on the provious screen, you will need to re-enter the hostname part here, as K-9 Mail doesn't know whether you need it and assumes you don't.
 
@@ -55,7 +56,7 @@ The following two images show all the IMAP related settings. Later we describe t
 * TLS (if available): The STARTTLS method is used if available; the certificate isn't checked. If STARTTLS is not available, no encryption is used at all and email will be moved in the clear.
 * **TLS (always)**: The STARTTLS method is used and the certificate is checked for validity.
 
-*Note*: Avoid using the options *"None"*, *"SSL (if available)"*, and *"TLS (if available)"* if you can. Check the chapter [[Security|Manual-Security]] for more information on this.
+*Note*: Avoid using the options *"None"*, *"SSL (if available)"*, and *"TLS (if available)"* if you can. Check the chapter [Security](Manual-Security) for more information on this.
 
 **Authentication type**: This specifies which authentication method to use after you have a valid, hopefully encrypted, connection. Available options are:
 
@@ -70,7 +71,8 @@ The following two images show all the IMAP related settings. Later we describe t
 
 After clicking "Next" K-9 Mail tries to connect to the server to verify the settings. This means you need to have a working network connection to continue the setup.
 
-[[/screenshots/smaller/account_setup_step3.5_imap_checking_incoming_server_settings.png|align=left]]
+![Checking incoming server settings](screenshots/smaller/account_setup_step3.5_imap_checking_incoming_server_settings.png)
+
 Skip down now to *Configuring the outgoing server*.
 
 ### POP3
@@ -89,8 +91,9 @@ To be able to send mail K-9 Mail needs to know the settings to your provider's S
 
 Because of the nature of email service, you often (if not always, these days) send outgoing mail to one server, but pick up incoming mail from a separate one; this is why many of the items below say "this is often, but not always, the same as the setting for incoming mail".  Additionally, you can sometimes use one outgoing mail server (often a private or corporate one) for *all* outgoing mail, even for multiple accounts, bypassing the standard outbound mail servers which you'd otherwise use for a given mailbox.  We won't get too deeply into these cases; if you can do this, you probably already know how.
 
-[[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_1.png|float|align-left]]
-[[/screenshots/smaller/account_setup_step4_smtp_outgoing_server_2.png|align=left]]
+![Outgoing server settings (part 1)](screenshots/smaller/account_setup_step4_smtp_outgoing_server_1.png)
+&nbsp;
+![Outgoing server settings (part 2)](screenshots/smaller/account_setup_step4_smtp_outgoing_server_2.png)
 
 **SMTP server**: This is the hostname or IP address of your SMTP server.  As discussed above under **IMAP Server**, this name or IP must be accessible from any network from which you may want to send mail, whether your cellular carrier's WAN or a private LAN via wifi.  See below for more details if you have trouble.
 
@@ -117,13 +120,13 @@ Because of the nature of email service, you often (if not always, these days) se
 
 To complete the outgoing server configuration click "Next". And again, K-9 Mail tries to connect to the server to verify the settings you just entered.
 
-[[/screenshots/smaller/account_setup_step4.5_smtp_checking_outgoing_server_settings.png|align=left]]
+![Checking outgoing server settings](screenshots/smaller/account_setup_step4.5_smtp_checking_outgoing_server_settings.png)
 
 ## Account options
 
 After successfully setting up the incoming and outgoing servers, you can now configure some basic settings on how often K-9 Mail checks for new messages, if you want to be notified of new mail, etc.  These settings are specific to each account/mailbox you configure; you can set them differently for different mailboxes.
 
-[[/screenshots/smaller/account_setup_step5_account_options.png|align=left]]
+![Account options](screenshots/smaller/account_setup_step5_account_options.png)
 
 **Folder poll frequency**: Here you specify in what interval K-9 Mail should check the incoming server to see if there are new messages. Available options are:
 
@@ -152,9 +155,9 @@ After successfully setting up the incoming and outgoing servers, you can now con
 * 1000 messages
 * all messages
 
-Higher values have some performance implications. Read the description of the setting *Local folder size* in chapter [[Account settings|Manual-AccountSettings]] for more information.
+Higher values have some performance implications. Read the description of the setting *Local folder size* in chapter [Account settings](Manual-AccountSettings) for more information.
 
-**Notify me when mail arrives**: If this is checked you are notified when a new message was downloaded in this mailbox. Notification type (LED, vibration) and ringtone can be configured later. See *Notifications* in chapter [[Account settings|Manual-AccountSettings]].
+**Notify me when mail arrives**: If this is checked you are notified when a new message was downloaded in this mailbox. Notification type (LED, vibration) and ringtone can be configured later. See *Notifications* in chapter [Account settings](Manual-AccountSettings).
 
 **Notify me while mail is being checked**: If this option is enabled K-9 Mail will inform the user when an account is being synchronized by displaying a message in the Android title bar.
 
@@ -162,7 +165,7 @@ Higher values have some performance implications. Read the description of the se
 
 To complete the account creation you have to fill out the following two fields:
 
-[[/screenshots/smaller/account_setup_step6_account_name.png|align=left]]
+![Screen to enter account name and your display name](screenshots/smaller/account_setup_step6_account_name.png)
 
 **Give this account a name** (optional): This is the name of the account that will be displayed in the account list. If you leave this field empty the email address associated with this account will be used.
 
