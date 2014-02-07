@@ -91,9 +91,7 @@ To be able to send mail K-9 Mail needs to know the settings to your provider's S
 
 Because of the nature of email service, you often (if not always, these days) send outgoing mail to one server, but pick up incoming mail from a separate one; this is why many of the items below say "this is often, but not always, the same as the setting for incoming mail".  Additionally, you can sometimes use one outgoing mail server (often a private or corporate one) for *all* outgoing mail, even for multiple accounts, bypassing the standard outbound mail servers which you'd otherwise use for a given mailbox.  We won't get too deeply into these cases; if you can do this, you probably already know how.
 
-![Outgoing server settings (part 1)](screenshots/smaller/account_setup_step4_smtp_outgoing_server_1.png)
-&nbsp;
-![Outgoing server settings (part 2)](screenshots/smaller/account_setup_step4_smtp_outgoing_server_2.png)
+![Outgoing server settings](screenshots/smaller/account_setup_step4_smtp_outgoing_server.png)
 
 **SMTP server**: This is the hostname or IP address of your SMTP server.  As discussed above under **IMAP Server**, this name or IP must be accessible from any network from which you may want to send mail, whether your cellular carrier's WAN or a private LAN via wifi.  See below for more details if you have trouble.
 
