@@ -27,8 +27,8 @@ Table of contents:
   * [Account settings](Manual-AccountSettings)
   * [Folder settings](Manual-FolderSettings)
 * [Community](Manual-Community)
-  * Mailing list
-  * IRC
+  * [Mailing list](Manual-Community#mailing-list)
+  * [IRC](Manual-Community#irc)
 * Debugging
   * [Recording a debug log](LoggingErrors)
   * Getting the message source
