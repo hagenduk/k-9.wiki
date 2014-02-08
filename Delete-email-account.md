@@ -1,7 +1,8 @@
-On the account screen
+To remove an email account from K-9 Mail do the following:
 
-Long press the account name. A menu pops up. 
+1. Go to the [home screen](Manual-homescreen)
+1. Long-press the name of the account you want to remove. A menu pops up.
+1. Select the option "Remove account"
+1. You're asked to confirm the removal of the account. Click "OK" to confirm.
 
-Choose the option at the bottom, "Advanced".
-
-On the next menu popup, click "Remove account". 
+[!['Remove account' in account options menu](screenshots/smaller/account_remove_account.png)](screenshots/account_remove_account.png)
