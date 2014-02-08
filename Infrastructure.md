@@ -81,3 +81,8 @@ This page tries to list the current 'infrastructure' available to the project al
 
 ### Bot (k9notify)
 * Owner: Ashley
+
+## Transifex
+* Link: https://www.transifex.com/projects/p/k9mail/
+* Maintainers:
+  * cketti
