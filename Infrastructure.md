@@ -1,3 +1,5 @@
+This page tries to list the current 'infrastructure' available to the project along with the persons who have privileged access to those services. If you want to help out in any area, feel free to contact the respective owner/manager/administrator.
+
 ## Github Organization
 * Link: https://github.com/k9mail
 * Managers:
