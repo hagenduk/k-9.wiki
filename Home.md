@@ -1,6 +1,4 @@
-#Home
-
-##Welcome to the K-9 Mail wiki!
+#Welcome to the K-9 Mail wiki!
 
 K-9 Mail is an open source email client focused on making it easy to chew through large volumes of email.
 
@@ -11,14 +9,14 @@ K-9 Mail is an open source email client focused on making it easy to chew throug
 
 Need help using or setting up K-9?
 * [Support Forum/Mailing List](http://groups.google.com/group/k-9-mail)
-* [Chat](http://webchat.freenode.net/?channels=#k-9)
+* [Chat](http://webchat.freenode.net/?channels=%23k-9)
 
 Found a bug?
 * [[Learn how to report it|LoggingErrors]]
 
 ##Contributing to K-9 Mail
 
-[Patches](https://github.com/k9mail/), [bug reports](http://code.google.com/p/k9mail/issues/), and questions (via [email](http://groups.google.com/group/k-9-mail) or [chat](http://webchat.freenode.net/?channels=#k-9)) are always welcome.  If you feel like contributing financially, please make a donation to the local SPCA, or buy [Kaiten Mail](https://play.google.com/store/apps/details?id=com.kaitenmail) from the market.
+[Patches](https://github.com/k9mail/), [bug reports](http://code.google.com/p/k9mail/issues/), and questions (via [email](http://groups.google.com/group/k-9-mail) or [chat](http://webchat.freenode.net/?channels=%23k-9)) are always welcome.  If you feel like contributing financially, please make a donation to the local SPCA, or buy [Kaiten Mail](https://play.google.com/store/apps/details?id=com.kaitenmail) from the market.
 
 * [[TestingK9]] describes how anyone can run the K-9 tests on their device
 * [[BuildingK9]] describes how to build the project
@@ -30,4 +28,4 @@ If you're having trouble with K-9, have a look at [[LoggingErrors]] to learn how
 
 A number of other projects are [[BasedOnK9]], and lots of other software [[Works With K-9]].
 
-Developers: Join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9).
+Developers: Join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=%23k-9).
