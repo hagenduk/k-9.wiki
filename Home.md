@@ -31,13 +31,3 @@ If you're having trouble with K-9, have a look at [[LoggingErrors]] to learn how
 A number of other projects are [[BasedOnK9]], and lots of other software [[Works With K-9]].
 
 Developers: Join us on IRC on #k-9 on irc.freenode.net, or [via webchat](http://webchat.freenode.net/?channels=#k-9).
-
-
-----
-Download K-9 Mail from the Android Market: 
-
-![download qr code](http://chart.apis.google.com/chart?cht=qr&chs=100x100&chl=market%3A//details%3Fid%3Dcom.fsck.k9&force-image.png)
-
-Or from the Google Code page:
-
-![link to google code download](http://chart.apis.google.com/chart?cht=qr&chs=100x100&chl=http://code.google.com/p/k9mail/downloads/list&force-image.png)
