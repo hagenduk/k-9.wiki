@@ -1,9 +1,8 @@
 Table of contents:
 
-* Introduction
-  * [What is K-9 Mail](What-is-K-9-Mail)?
-  * History
+* [Introduction](Introduction)
   * [Features](FeatureList)
+  * History
   * [Contributors](Contributors)
 * [Installing K-9 Mail](Installing-K-9-Mail)
 * Accounts
@@ -17,8 +16,8 @@ Table of contents:
   * Reading messages
   * Deleting messages
   * Moving messages
-* [Working with folder classes](WorkingWithClasses)
 * Composing messages
+* [Working with folder classes](WorkingWithClasses)
 * Encrypting your email
   * [APG (GPG for Android)](Manual-APG)
 * Integration with Android
@@ -33,7 +32,7 @@ Table of contents:
   * [Recording a debug log](LoggingErrors)
   * Getting the message source
   * Reporting a bug
-* Development
+* Contribute
   * [How to build K-9 Mail](BuildingK9)
   * [Code style](CodeStyle)
   * [Git Guide](GitGuide)
