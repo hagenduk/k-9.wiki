@@ -25,6 +25,7 @@ Table of contents:
   * [Global settings](Manual-GlobalSettings)
   * [Account settings](Manual-AccountSettings)
   * [Folder settings](Manual-FolderSettings)
+  * [Settings Import & Export](Manual-Settings-ImportExport)
 * [Community](Manual-Community)
   * [Mailing list](Manual-Community#mailing-list)
   * [IRC](Manual-Community#irc)
