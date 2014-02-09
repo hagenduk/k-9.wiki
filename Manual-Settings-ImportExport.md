@@ -29,7 +29,7 @@ When starting a newly installed copy of K-9 Mail you can import previously expor
 You can also start the import process when you have already set up K-9 Mail. In that case follow the instructions listed under [Export](#export), but in the last step select "Import settings" rather than "Export settings and accounts".
 
 
-You will then be asked to select the file to import. For that to work you need to have a supported file manager installed. We highly recommend [OI File Manager](https://play.google.com/store/apps/details?id=org.openintents.filemanager).
+You will then be asked to select the file to import. For that to work you need to have a supported file manager installed. We highly recommend [OI File Manager](https://play.google.com/store/apps/details?id=org.openintents.filemanager) (also [available on F-Droid](https://f-droid.org/repository/browse/?fdid=org.openintents.filemanager)).
 
 After selecting a valid settings file you can choose whether or not you want to import the stored global settings, and which of the accounts stored in that file should be imported.
 
