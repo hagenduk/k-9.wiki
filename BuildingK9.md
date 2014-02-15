@@ -4,20 +4,19 @@
 
 K-9 Mail targets Java 1.5 (but we're using Java 1.6 `@Override` annotations, so a Java 1.6 compiler is needed).
 
-The current development version of K-9 Mail runs on Android 2.2 (Froyo) and newer versions. Currently, SDK 4.2.2 (API 17) is needed to build the code.
+The current development version of K-9 Mail runs on Android 4.0.3 (API level 15) and newer versions. Currently, SDK 19 is needed to build the code.
 
 This document covers several alternatives for building K-9 Mail:
 
-* [Building with ant](BuildingK9#building-with-ant)
-* [Building with Eclipse](BuildingK9#building-with-eclipse)
-* [Building with IntelliJ IDEA](BuildingK9#building-with-intellij-idea)
+* [Building with ant](#building-with-ant)
+* [Building with Eclipse](#building-with-eclipse)
+* [Building with IntelliJ IDEA](#building-with-intellij-idea)
 
 # Building with ant
 
 ## To build
 
-    android update project --path . --subprojects --target android-17
-    android update lib-project -p plugins/Android-PullToRefresh/library/ --target android-17
+    android update project --path . --subprojects --target android-19
     ant debug
 
 ## To install on your simulator or local device
@@ -104,7 +103,7 @@ If you've never done Android development in IntelliJ before, you'll need to add 
 0. Click the **+** on top to add a new platform and select Android SDK.
 0. Specify the path to your SDK root.  You don't need to navigate to the specific platform you want; just the root is fine.
 0. Select your preferred 1.6 or 1.7 JDK.  If you're on 64bit Windows, it's still recommended you select a 32bit SDK, since some of the Android toolchain is still 32 bit.
-0. Select **Android 4.1.2** or higher as your platform.  This is android-16, the minimum platform we require.
+0. Select **Android 4.4** or higher as your platform.  This is android-19, the minimum platform we require.
 
 To configure K-9 to use your new SDK, select **Project** under **Project Settings**, and choose your Android SDK under **Project SDK**.  You'll need to do this even if you already have an Android SDK configured in IntelliJ since different projects can use different SDKs..
 
