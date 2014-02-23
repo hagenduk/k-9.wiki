@@ -14,6 +14,7 @@ This page tries to list the current 'infrastructure' available to the project al
   * Jesse
   * Ashley
   * Andrew (achen)
+  * cketti
 * Committers (moderators for the bug tracker):
   * See https://code.google.com/p/k9mail/people/list
 
