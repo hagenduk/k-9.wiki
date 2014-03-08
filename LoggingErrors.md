@@ -27,7 +27,7 @@ To fetch the debug log you can either attach the device to your PC and use the t
 
 * **Using `aLogcat` (from Google Play)**
 
-    **Important note for Android 4.1+**: `aLogCat` does not work under android 4.1+ without root [(info)](http://nolanlawson.com/2012/09/02/catlog-jives-with-jelly-bean-goes-open-source/).
+    0. Make sure your Android version is supported by `aLogCat`. The app **WON'T work with Android 4.1 and newer**. If you have root see here: [CatLog](http://nolanlawson.com/2012/09/02/catlog-jives-with-jelly-bean-goes-open-source/).
     0. Install the application [aLogcat](https://play.google.com/store/apps/details?id=org.jtb.alogcat) via Google Play.
     0. In aLogcat press the menu button and select _"Filter"_. Enter `(k9|AndroidRuntime)`, check `Apply as a regular expression?`, and press _"Okay"_.
     0. Make sure that _"Level"_ is set to _"Verbose"_ (default setting). It's also usually useful to set _"Format"_ to _"Time"_ if logging something that happens over time instead of at some particular moment.
