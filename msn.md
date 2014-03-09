@@ -1,4 +1,5 @@
 **Apps, die Exchange ActiveSync unterstützen**
+
 Mit EAS können Sie Ihre E-Mails sofort abrufen und sämtliche Ordner, Kalender und Kontakte werden an einem zentralen Ort angezeigt. Wenn Ihre E-Mail-App Exchange ActiveSync unterstützt und eine manuelle Konfiguration erforderlich ist, verwenden Sie die folgenden Einstellungen.
 
     Serveradresse: s.outlook.com
@@ -11,6 +12,7 @@ Mit EAS können Sie Ihre E-Mails sofort abrufen und sämtliche Ordner, Kalender 
 
     TLS/SSL-Verschlüsselung erforderlich: Ja
 **Apps that support IMAP and SMTP**
+
 If your email app doesn’t support Exchange ActiveSync, it might use IMAP. Unlike POP, which only syncs your inbox, IMAP syncs all your email folders.
 Use the following settings in your email app.
 
@@ -31,6 +33,7 @@ Use the following settings in your email app.
     Password: Your password
 
 **Apps that support POP3 and SMTP**
+
 If your email app doesn’t support Exchange ActiveSync or IMAP, but supports POP3, first turn on POP for your Outlook.com account.
     Sign in to your Outlook.com account.
     Click the Options icon Options icon, and then click More mail settings or Options.
