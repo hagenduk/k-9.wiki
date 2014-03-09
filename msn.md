@@ -57,6 +57,7 @@ Then use the following settings in your email app.
 >If you don’t want email to be deleted from your Outlook.com inbox after it’s downloaded to your email app, select the Leave a copy of messages on the server option.
 Even if you accidentally set up POP3 to delete messages after downloading them, Outlook.com will save a copy of the mail in a folder called POP until you verify the POP3 delete command.
 Verify the POP3 delete command
+
     Sign in to your Outlook.com account
     Click the Options icon Options icon, and then click More mail settings or Options.
     Under Managing Your Account, click Connect devices and apps with POP.
@@ -65,5 +66,6 @@ Verify the POP3 delete command
     – Or –
     Select Do what the device or app says … to allow devices and apps to delete messages from the inbox.
     Click Save.
-Note
-    This setting applies to all POP email apps that you might be using with your Outlook.com account.
+
+**Note**
+>This setting applies to all POP email apps that you might be using with your Outlook.com account.
