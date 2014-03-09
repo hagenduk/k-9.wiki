@@ -20,7 +20,7 @@
     Requires SSL: Yes
     Requires authentication: Yes
 
-Login info - Requires authentication
+**Login info - Requires authentication**
 
     Email address: Your full email address (name@domain.com)
     Password: Your account's password
@@ -43,8 +43,9 @@ Login info - Requires authentication
     Requires SSL: Yes
     Requires authentication: Yes
 
-If your POP client doesn't offer TLS, you'll still be able to use SSL.
-Login info - Requires authentication
+>If your POP client doesn't offer TLS, you'll still be able to use SSL.
+
+**Login info - Requires authentication**
 
     Email address: Your full email address (name@domain.com.)
     Password: Your account's password.
