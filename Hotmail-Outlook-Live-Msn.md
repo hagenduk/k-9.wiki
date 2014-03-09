@@ -1,5 +1,5 @@
 ***
-[|<manual](manual)
+[|<manual](manual)  
 [^common settings](presets)  
 [>yahoo](yahoo)
 ***
@@ -77,7 +77,7 @@ Verify the POP3 delete command
 >This setting applies to all POP email apps that you might be using with your Outlook.com account.
 
 ***
-[|<manual](manual)
+[|<manual](manual)  
 [^common settings](presets)  
 [>yahoo](yahoo)
 ***
