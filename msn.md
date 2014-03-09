@@ -72,6 +72,7 @@ Verify the POP3 delete command
 
 **Note**
 >This setting applies to all POP email apps that you might be using with your Outlook.com account.
+
 ***
 [^common settings](presets)  
 [>yahoo](yahoo)
