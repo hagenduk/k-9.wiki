@@ -50,6 +50,7 @@ Login info - Requires authentication
     Password: Your account's password.
 
 >For additional assistance, or complete instructions on setting up POP, review the help pages for your email client or mobile device.
+
 ***
 [|<toc](manual)  
 [<Hotmail/Outlook/Live/MSN](msn)  
