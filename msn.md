@@ -14,10 +14,13 @@
 Use the following settings in your email app.
 
 **Incoming (IMAP) Server**
+
         Server address: imap-mail.outlook.com
         Port: 993
         Encrypted Connection: SSL
+
 **Outgoing (SMTP) Server**
+
         Server address: smtp-mail.outlook.com
         Port: 25 (or 587 if 25 is blocked)
         Authentication: Yes
