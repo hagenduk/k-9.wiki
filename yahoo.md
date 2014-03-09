@@ -1,12 +1,15 @@
 **IMAP server settings**
+
 Want to access Yahoo Mail from a mobile device's mail app or an email program like Outlook? Here's the settings you'll need.
 
 **Incoming Mail (IMAP) Server - Requires SSL**
+
     Server: imap.mail.yahoo.com
     Port: 993
     Requires SSL: Yes
 
 **Outgoing Mail (SMTP) Server - Requires SSL**
+
     Server: smtp.mail.yahoo.com
     Port: 465 or 587
     Requires SSL: Yes
@@ -20,14 +23,17 @@ Login info - Requires authentication
 For additional assistance or complete instructions on setting up IMAP, review the help pages for your email client or mobile device.
 
 **POP server settings**
+
 Want to access Yahoo Mail from an email program like Outlook or Mac Mail? Here's the settings you'll need.
 
 **Incoming Mail (POP) Server - Requires SSL**
+
     Server: pop.mail.yahoo.com
     Port: 995
     Requires SSL: Yes
 
 **Outgoing Mail (SMTP) Server - Requires TLS**
+
     Server: smtp.mail.yahoo.com
     Port: 465 or 587
     Requires SSL: Yes
