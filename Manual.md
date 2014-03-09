@@ -12,6 +12,7 @@ Table of contents:
       * [WebDAV (Exchange)](Manual-AccountSetup#wiki-webdav-exchange)
       * Security
   * [Deleting an email account](Delete email account)
+  * [common settings](presets)
 * [Managing your mail](Manual-ManagingMail)
   * Reading messages
   * Deleting messages
