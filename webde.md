@@ -11,12 +11,14 @@ Per IMAP können Sie mit einem Programm Ihrer Wahl in Echtzeit auf Ihr Postfach 
 In vielen E-Mail-Programmen können Sie die IMAP-Ordner mit den Ordnern in Ihrem WEB.DE Postfach nicht richtig verknüpfen, weil die jeweiligen Programme eigene Ordnernamen verwenden und diese sich nicht ändern lassen (zum Beispiel "Trash" statt "Papierkorb"). Mit den E-Mail-Programmen Apple Mail, Windows Live Mail oder Thunderbird können Sie alle Ordner verknüpfen.
 
 **Posteingang:**
+
         Server: imap.web.de
         Port: 993
         Verschlüsselung: SSL-Verschlüsselung
 >(Steht in einem Programm "SSL" nicht zur Verfügung, genügt es, die Option "Verschlüsselung" zu aktivieren.)
 
 **Postausgang:**
+
         Server: smtp.web.de
         Port: 587
         Verschlüsselung: STARTTLS
@@ -26,12 +28,14 @@ In vielen E-Mail-Programmen können Sie die IMAP-Ordner mit den Ordnern in Ihrem
 >steht für die englische Abkürzung "Post Office Protocol Version 3". Per POP3 werden E-Mails von einem Server in ein E-Mail-Programm übertragen und gleichzeitig vom jeweiligen Server gelöscht.
 
 **Posteingang:**
+
         Server: pop3.web.de
         Port: 995
         Verschlüsselung: SSL-Verschlüsselung
 >(Steht in einem Programm "SSL" nicht zur Verfügung, genügt es, die Option "Verschlüsselung" zu aktivieren.)
 
 **Postausgang:**
+
         Server: smtp.web.de
         Port: 587
         Verschlüsselung: STARTTLS
