@@ -13,11 +13,11 @@ Table of contents:
       * Security
   * [Deleting an email account](Delete email account)
   * [common settings](presets)
-      * [Hotmail/Outlook/Live/MSN]
-      * [yahoo]
-      * [AOL/CompuServe/aim]
-      * [gmail]
-      * [web.de]
+      * [Hotmail/Outlook/Live/MSN](msn)
+      * [yahoo](yahoo)
+      * [AOL/CompuServe/aim](aim)
+      * [gmail](gmail)
+      * [web.de](webde)
 * [Managing your mail](Manual-ManagingMail)
   * Reading messages
   * Deleting messages
