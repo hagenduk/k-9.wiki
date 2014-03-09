@@ -1,4 +1,4 @@
-#[<](gmail) [^](presets) [>](Manual-ManagingMail)#
+#[<prev](gmail) [^up](presets) [next>](Manual-ManagingMail)#
 **IMAP**
 
 steht Ihnen nur im WEB.DE Club zur Verfügung
