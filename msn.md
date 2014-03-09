@@ -1,6 +1,6 @@
 ###[^common settings](presets) [yahoo>](yahoo)###
 **Apps, die Exchange ActiveSync unterstützen**
-Mit EAS können Sie Ihre E-Mails sofort abrufen und sämtliche Ordner, Kalender und Kontakte werden an einem zentralen Ort angezeigt. Wenn Ihre E-Mail-App Exchange ActiveSync unterstützt und eine manuelle Konfiguration erforderlich ist, verwenden Sie die folgenden Einstellungen.
+>Mit EAS können Sie Ihre E-Mails sofort abrufen und sämtliche Ordner, Kalender und Kontakte werden an einem zentralen Ort angezeigt. Wenn Ihre E-Mail-App Exchange ActiveSync unterstützt und eine manuelle Konfiguration erforderlich ist, verwenden Sie die folgenden Einstellungen.
 
     Serveradresse: s.outlook.com
 
