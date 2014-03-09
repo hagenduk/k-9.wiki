@@ -1,7 +1,7 @@
 [^common settings](presets)  
 [>yahoo](yahoo)  
 **Apps, die Exchange ActiveSync unterstützen**
->Mit EAS können Sie Ihre E-Mails sofort abrufen und sämtliche Ordner, Kalender und Kontakte werden an einem zentralen Ort angezeigt. Wenn Ihre E-Mail-App Exchange ActiveSync unterstützt und eine manuelle Konfiguration erforderlich ist, verwenden Sie die folgenden Einstellungen.
+>Mit EAS können Sie Ihre E-Mails sofort abrufen und sämtliche Ordner, Kalender und Kontakte werden an einem zentralen Ort angezeigt. Wenn Ihre E-Mail-App Exchange ActiveSync unterstützt und eine manuelle Konfiguration erforderlich ist, verwenden Sie die folgenden Einstellungen.  
     Serveradresse: s.outlook.com
     Domäne: <frei lassen>
     Benutzername: Ihre E-Mail-Adresse
@@ -9,7 +9,7 @@
     TLS/SSL-Verschlüsselung erforderlich: Ja
 **Apps that support IMAP and SMTP**
 >If your email app doesn’t support Exchange ActiveSync, it might use IMAP. Unlike POP, which only syncs your inbox, IMAP syncs all your email folders.
-Use the following settings in your email app.
+Use the following settings in your email app.  
 **Incoming (IMAP) Server**
         Server address: imap-mail.outlook.com
         Port: 993
