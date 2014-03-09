@@ -38,13 +38,13 @@ Use the following settings in your email app.
     Click Save.
 Then use the following settings in your email app.
 
-    **Incoming (POP3) Server**
+**Incoming (POP3) Server**
 
         Server address: pop-mail.outlook.com
         Port: 995
         Encrypted Connection: SSL
 
-    **Outgoing (SMTP) Server**
+**Outgoing (SMTP) Server**
 
         Server address: smtp-mail.outlook.com
         Port: 25 (or 587 if 25 is blocked)
@@ -54,7 +54,7 @@ Then use the following settings in your email app.
     User name: Your email address
     Password: Your password
 
-    If you don’t want email to be deleted from your Outlook.com inbox after it’s downloaded to your email app, select the Leave a copy of messages on the server option.
+>If you don’t want email to be deleted from your Outlook.com inbox after it’s downloaded to your email app, select the Leave a copy of messages on the server option.
 Even if you accidentally set up POP3 to delete messages after downloading them, Outlook.com will save a copy of the mail in a folder called POP until you verify the POP3 delete command.
 Verify the POP3 delete command
     Sign in to your Outlook.com account
