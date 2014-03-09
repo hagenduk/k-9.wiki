@@ -1,6 +1,6 @@
 [^common settings](presets)  
 [>yahoo](yahoo)
-
+***
 **Apps, die Exchange ActiveSync unterstützen**
 >Mit EAS können Sie Ihre E-Mails sofort abrufen und sämtliche Ordner, Kalender und Kontakte werden an einem zentralen Ort angezeigt. Wenn Ihre E-Mail-App Exchange ActiveSync unterstützt und eine manuelle Konfiguration erforderlich ist, verwenden Sie die folgenden Einstellungen.
 
@@ -72,6 +72,6 @@ Verify the POP3 delete command
 
 **Note**
 >This setting applies to all POP email apps that you might be using with your Outlook.com account.
-
+***
 [^common settings](presets)  
 [>yahoo](yahoo)
