@@ -61,7 +61,7 @@ You might be prompted to select either IMAP or POP. AOL Mail supports both. What
 In that program's POP settings, make sure "Leave messages on server" is selected. That keeps the messages in your AOL inbox as well as importing them to wherever else you view them.
 For Outlook, here's what that looks like. You can find this option on the Advanced tab of 'Internet E-mail Settings' after clicking More Settings... in the Add New E-mail Account tool:
 
-!(http://help.aol.com/Platform/Publishing/images/mail%20pop.gif)
+![mail pop](http://help.aol.com/Platform/Publishing/images/mail%20pop.gif)
 
 >In whatever program you're using, check the box to "Leave a copy of messages on the server."
 
