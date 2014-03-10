@@ -1,7 +1,7 @@
 ***
 [|<toc](manual)
 ***
-* [common settings](presets)
+* [common settings]
     * [Hotmail/Outlook/Live/MSN](msn)
     * [yahoo](yahoo)
     * [AOL/CompuServe/aim](aim)
