@@ -43,18 +43,18 @@ If your POP settings are turned off, the status will indicate that POP is disabl
 
 **Standard configuration instructions:**
 
-   Incoming Mail (POP3) Server - requires SSL: 	pop.gmail.com
-   Use SSL: Yes
-   Port: 995
-   Outgoing Mail (SMTP) Server - requires TLS or SSL: 	smtp.gmail.com
-   Use Authentication: Yes
-   Port for TLS/STARTTLS: 587
-   Port for SSL: 465
-   Server timeouts 	Greater than 1 minute, we recommend 5
-   Full Name or Display Name: 	[your name]
-  Account Name or User Name: 	your full email address (including @gmail.com or @your_domain.com)
-  Email Address: 	your email address (username@gmail.com or username@your_domain.com)
-   Password: 	your Gmail password
+    Incoming Mail (POP3) Server - requires SSL: 	pop.gmail.com
+    Use SSL: Yes
+    Port: 995
+    Outgoing Mail (SMTP) Server - requires TLS or SSL: 	smtp.gmail.com
+    Use Authentication: Yes
+    Port for TLS/STARTTLS: 587
+    Port for SSL: 465
+    Server timeouts 	Greater than 1 minute, we recommend 5
+    Full Name or Display Name: 	[your name]
+    Account Name or User Name: 	your full email address (including @gmail.com or @your_domain.com)
+    Email Address: 	your email address (username@gmail.com or username@your_domain.com)
+    Password: 	your Gmail password
 
 >Unless you're using recent mode to download mail to multiple clients, make sure you've opted not to leave messages on the server. Your POP settings in Gmail settings are what determines whether or not messages stay on the server, so this setting in your client won't affect how Gmail handles your mail.
 If your client does not support SMTP authentication, you won't be able to send mail through your client using your Gmail address.
