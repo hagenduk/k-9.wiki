@@ -42,6 +42,7 @@ Here's how to enable POP in Gmail:
 If your POP settings are turned off, the status will indicate that POP is disabled.
 
 **Standard configuration instructions:**
+
    Incoming Mail (POP3) Server - requires SSL: 	pop.gmail.com
    Use SSL: Yes
    Port: 995
