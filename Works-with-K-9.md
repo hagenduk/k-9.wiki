@@ -18,3 +18,4 @@ Notification:
 * [Email Popup](https://market.android.com/details?id=com.blntsoft.emailpopup) - Popup dialog notification on incoming message
 * [MetaWatch Community Edition](https://play.google.com/store/apps/details?id=org.metawatch.communityedition) - Displays received emails on the watch screen, along with an unread count widget
 * [K-9 Mail for SmartWatch](https://play.google.com/store/apps/details?id=de.cketti.smartwatch.k9)
+* [Apex Notifier](https://play.google.com/store/apps/details?id=com.anddoes.notifier) - Displays unread mail counter on a home screen. Also it integrates with DashClock Widget, so the unread count can be shown on the lock screen.
