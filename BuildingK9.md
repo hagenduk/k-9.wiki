@@ -49,7 +49,7 @@ You will also need to download the K-9 Mail source repository [using Git](GitGui
 
 ## Set up a new workspace
 
-As part of the setup, you will be creating 6 different K-9 Mail related projects inside Eclipse.  Because it will be easier to adjust preferences for these projects if they are kept separate from any other projects, you should create a new workspace for use with K-9 Mail.
+As part of the setup, you will be creating 7 different K-9 Mail related projects inside Eclipse.  Because it will be easier to adjust preferences for these projects if they are kept separate from any other projects, you should create a new workspace for use with K-9 Mail.
 
 Start Eclipse.  A dialog will likely pop up asking that you select a workspace.  If that doesn't happen, then once Eclipse has started, use **File -> Switch Workspace -> Other...** to bring up the selection dialog.  In the dialog, use the **Browse** button to navigate and make a new folder (somewhere outside of your K-9 Mail source tree) where the new workspace will reside.  If Eclipse opens a Welcome window, simply close it to see the workspace windows behind it.
 
