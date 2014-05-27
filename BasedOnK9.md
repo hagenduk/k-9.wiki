@@ -11,4 +11,4 @@
 * [mail.com Mail](https://market.android.com/details?id=com.mail.mobile.android.mail)
 * [1&1 Mail](https://play.google.com/store/apps/details?id=de.eue.mobile.android.mail)
 * [Multimedia Email Client](https://market.android.com/details?id=com.appletfounder.multimediaemail) - "Multimedia Email is an email client. [...] It supports multimedia. It can use phone camera to take an image/video as an attachment."; displays advertisements
-* [ECSMail for Android](https://play.google.com/store/apps/details?id=com.chiaramail.chiaramailforandroid) - ECSMail is an implementation of Envelope-Content Splitting for the Android platform and is one of several ECS-enabling extensions offered by [ChiaraMail Corp.](http://www.chiaramail.com)
+* [ChiaraMail for Android](https://play.google.com/store/apps/details?id=com.chiaramail.chiaramailforandroid) - ChiaraMail for Android is an implementation of Envelope-Content Splitting for the Android platform and is one of several ECS-enabling extensions offered by [ChiaraMail Corp.](http://www.chiaramail.com)
