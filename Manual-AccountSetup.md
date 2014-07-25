@@ -173,7 +173,7 @@ After successfully setting up the incoming and outgoing servers, you can now con
 * Every 12 hours
 * Every 24 hours
 
-**Enable push mail for this account**: This option is only available for IMAP accounts. When it is enabled a long-lived connection to the IMAP server is established so K-9 Mail can be notified by the server when a new message has arrived. When this is set, you do not need to select a poll frequency, because you do not poll. This generally decreases power consumption in addition to decreasing delivery notification delay, and is a good enough thing that it can be worth selecting a mailbox on the ground that the provider supports IMAP IDLE.
+**Enable push mail for this account**: This option is only available for IMAP accounts. When it is enabled a long-lived connection to the IMAP server is established so K-9 Mail can be notified by the server when a new message has arrived. When this is set, you do not need to select a poll frequency, because you do not poll. This generally decreases power consumption in addition to decreasing delivery notification delay, and is a good enough thing that it can be worth selecting a mailbox on the ground that the provider supports IMAP IDLE. Please note that Push might require multiple connections to the IMAP server which might not be supported or undesired by the server administration.
 
 **Number of messages to display**: This value determines how many messages are kept locally cached and displayed. Available options are:
 
