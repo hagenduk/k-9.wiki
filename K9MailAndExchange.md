@@ -6,7 +6,7 @@ K-9 uses WebDAV to communicate with Exchange. As of Exchange 2010, WebDAV is no 
 
 These instructions apply to K-9 version 3.401 and later. Please see below for the original instructions that apply to versions prior to 3.400. Versions prior to 3.401 are known to have issues with Exchange.
 
-The parts of K-9 that connect and authenticate with Exchange where rewritten in version 3.400. These changes where tested with Exchange 2007 using form-based authentication. The following is a basic description of these options. For a more in depth discussion of how K-9 communicates with Exchange, see the following [blog post](http://codethis.wordpress.com/2011/01/07/an-inside-look-at-exchange-support-in-k-9-mail/).
+The parts of K-9 that connect and authenticate with Exchange were rewritten in version 3.400. These changes were tested with Exchange 2007 using form-based authentication. The following is a basic description of these options. For a more in depth discussion of how K-9 communicates with Exchange, see the following [blog post](http://codethis.wordpress.com/2011/01/07/an-inside-look-at-exchange-support-in-k-9-mail/).
 
 ## Configuring K-9 Mail
 
