@@ -18,12 +18,11 @@ Do whatever causes the problem/error.
 ## Step 3: Get Debug Log
 To fetch the debug log you can either attach the device to your PC and use the tool `adb` from the Android SDK or you can use the application `aLogcat` to display the debug log on the device.
 
-* **Using `adb` (Android SDK)**
-  0. Install the [Android SDK](http://developer.android.com/sdk/index.html) if not already installed. Follow these [installation instructions](http://developer.android.com/sdk/installing.html). Step 3 (_Installing the ADT Plugin for Eclipse_) and above can be skipped.
-  0. Change to the directory: `/<path to android sdk>/tools/`
-  0. Attach your device via USB or fire up the emulator using the command `emulator`. If you're using a hardware device you have to enable _USB debugging_. Go into _"Settings"_, _"Applications"_, _"Development"_, and enable the _"USB debugging"_ option. 
-  0. To show the debug log enter the command: `adb logcat k9:V *:S AndroidRuntime:E`
-  0. Press Ctrl-C to exit `adb`
+* **Using `adb`**
+  0. Follow [[these instructions|Installing-adb]] to install adb and to connect your device.
+  0. To capture the debug log in a file named `k9-log.txt`, enter the command:
+
+             adb logcat -d -v time k9:V '*:S' AndroidRuntime:E > k9-log.txt
 
 * **Using `aLogcat` (from Google Play)**
 
