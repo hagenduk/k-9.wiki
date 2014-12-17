@@ -2,7 +2,7 @@ If you want to help us test new stable releases before everyone else gets them, 
  
 To be able to check out the latest features as soon as possible, consider becoming an [alpha tester](AlphaTester).
 
-## How to become an beta tester
+## How to become a beta tester
 1. Join the [K-9 Mail Google+ community](https://plus.google.com/communities/109228641058741937099)
 1. Click [Become a Tester](https://play.google.com/apps/testing/com.fsck.k9)
 1. [Download K-9 Mail](https://play.google.com/store/apps/details?id=com.fsck.k9) from the Play Store
