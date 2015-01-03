@@ -9,6 +9,7 @@ The current development version of K-9 Mail runs on Android 4.0.3 (API level 15)
 This document covers several alternatives for building K-9 Mail:
 
 * [Building with ant](#building-with-ant)
+* [Building with gradle wrapper](#building-with-gradle-wrapper)
 * [Building with Eclipse](#building-with-eclipse)
 * [Building with IntelliJ IDEA](#building-with-intellij-idea)
 
@@ -19,7 +20,7 @@ This document covers several alternatives for building K-9 Mail:
     android update project --path . --subprojects --target android-19
     ant debug
 
-# Building with gradle wrappper
+# Building with gradle-wrappper
 
 ## To build
 
