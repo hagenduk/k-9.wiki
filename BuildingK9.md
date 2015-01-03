@@ -20,7 +20,7 @@ This document covers several alternatives for building K-9 Mail:
     android update project --path . --subprojects --target android-19
     ant debug
 
-# Building with gradle-wrappper
+# Building with gradle wrapper
 
 ## To build
 
