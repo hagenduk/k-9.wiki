@@ -19,6 +19,12 @@ This document covers several alternatives for building K-9 Mail:
     android update project --path . --subprojects --target android-19
     ant debug
 
+# Building with gradle wrappper
+
+## To build
+
+    ./gradlew build --debug
+
 ## To install on your simulator or local device
 
 `adb install -r bin/K9-debug.apk`
