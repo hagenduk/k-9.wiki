@@ -54,26 +54,7 @@ Now any changes you make will be isolated to this branch. Running `$ git branch`
 
 ###Compiling and installing
 
-You **do** have the [Android SDK](http://developer.android.com/sdk/) already, don't you?
-
-To compile K-9 enter
-
-    $ ant debug
-
-If it compiles, you can install it with
-
-    $ adb install bin/K9-debug.apk
-
-or reinstall it with
-
-    $ adb install -r bin/K9-debug.apk
-
-You'll need to make sure your Android device is set to USB debugging (Settings -> Applications -> Development -> USB debugging).
-
-If you've made any changes to files outside of `src/` then you probably need to `$ ant clean` before you can compile it (definitely true for changes to files in `res/`)
-
-Note: Android apps are signed by the publisher (in K-9's case, [obra](https://github.com/obra)), and the K9-debug.apk is not signed by him, so an install of your build will fail if a released version of K-9 is installed. You can use an emulator, or remove K-9 from your phone first (and probably all of it's data). If you have root on your phone then you can backup your data which is in `/data/data/com.fsck.k9`.
-Now you can (re)install your own builds of K-9. Alternatively, you can install a completely separate version of K-9 by always doing `./tools/build-beta debug` instead of `ant debug` (requires perl to be installed in your path).
+Check the [build instructions](https://github.com/k9mail/k-9/wiki/BuildingK9).
 
 ###Committing changes
 
