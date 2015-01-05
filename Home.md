@@ -18,7 +18,6 @@ Found a bug?
 
 [Pull requests](https://github.com/k9mail/k-9/pulls), [bug reports](http://code.google.com/p/k9mail/issues/), and questions (via [email](http://groups.google.com/group/k-9-mail) or [chat](http://webchat.freenode.net/?channels=%23k-9)) are always welcome.  If you feel like contributing financially, please make a donation to the local SPCA, or buy [Kaiten Mail](https://play.google.com/store/apps/details?id=com.kaitenmail) from the market.
 
-* [[TestingK9]] describes how anyone can run the K-9 tests on their device
 * [[BuildingK9]] describes how to build the project
 * [[Manual]] contains the beginnings of a user manual. If you know things, please add to it.
 * [[GitGuide]] describes how to set up and use Git and GitHub for K-9 (has some useful information even if you're familiar with GitHub)
