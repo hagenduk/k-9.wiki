@@ -1,4 +1,4 @@
-# PGP/MIME in K-9 Mail
+# PGP/MIME
 
 This project adds PGP/MIME support to K-9 Mail as requested [here](https://github.com/k9mail/k9mail`pgp`mime/wiki). The changes described in the following sections were made to K-9 Mail to encrypt and decrypt PGP/MIME messages using the APG and OpenPGP API.
 
