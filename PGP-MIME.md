@@ -90,3 +90,8 @@ It's required to create a PGP/MIME message containing the encrypted data (see Ex
 
 
 ## Decryption
+
+PGP/MIME messages were not supported. This means that when a PGP/MIME message was opened the error message "pgp mime is not supported yet" was displayed and the content of the encrypted mail was stored in an attachment.
+
+## Step 1: Retrieve the encrypted content
+At first the method `getTextForDisplay` from the class `LocalMessage` in `LocalStore` is called in the method `setMessage` in the class `SingleMessageView`. This method extracts the body of the message. In case that the message is encrypted with PGP/MIME all methods fail because the messagebody is empty. All data is stored in the attachment namend `encrypted.asc`. If no information was gathered and the message has two attachments the function `retrieveAttachmentContent` in `LocalMessage` is called. This method accesses the SQL-Lite Database (Table `messages`) to determine the unique ID of the message and then accesses the Database again (Table `attachments`) to retrieve the uri (field `content_uri`) to the second attachment wich is namend encrypted.asc. (TODO: maybe implement a check that assures that this attachment is really namend encrypted.asc?). Then the content resolver is used to open the file and read in the inputstream that is then passed back as the result of the `getTextForDisplay` method. Now the encrypted message is displayed.
