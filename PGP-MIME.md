@@ -103,4 +103,12 @@ To trigger the decryption of a message the decrypt button has to be pressed. Thi
 The APG app decrypts the message with the key and password the user provides. Then the `OnDecryptActivityResult` method is triggered in the `APG` class. This writes the decrypted message to the `PgpData` object and causes the `SingleMessageView`/`MessageCryptoView` to run the `updateLayout` method. The decrypted content is a new PGP/MIME message as string.
 
 ### Step 4: Show the decrypted content
-The next step is to display the decrypted content in the `SingleMessageView`.
+The next step is to display the decrypted content. After the decryption the process is returned back to the method `setMessage` in the class `SingleMessageView`. There are two different scenarios. If the message was encrypted as PGP/INLINE message, the decrypted text ll be directly displayed and the message attachments ll be rendered in the method `renderAttachments`. Otherway it should be a PGP/MIME message. In this case a new MIME message will be created from the decrypted text using `IOUtils` methods. The first body part of this message represents a message text. The further body parts are attachments. The text will be displayed through its passing to the method `loadBodyFromText`.
+
+### Step 5: Show the attachments
+In the K-9 project the attachments are represented through 'LocalAttachmentBodyPart'. So body parts of the new created MIME message, that attachments are, must be converted in this type. This occurs in the method `setMessage` in the class `SingleMessageView` and additionally to each converted part are added necessary MIME headers (HEADER_CONTENT_TYPE, HEADER_CONTENT_TRANSFER_ENCODING, HEADER_CONTENT_DISPOSITION, HEADER_CONTENT_ID). After the converting process the MIME message is passed to `AttachmentView`, that is responsible for displaying of list of attachments. 
+
+_However there is a big difference by working with attachments. The original K-9 project does not support encryption/decryption of attachments. So by the receiving of PGP/INLINE encrypted messages attachments are not encrypted and will be saved locally. But in our case by the receiving of PGP/MIME encrypted messages attachments with text are encrypted and after the decryption, pursuing security policies, the encrypted text and attachments must not be persistent._ 
+
+### Step 6: Open the attachments
+By clickling on any attachment to open it the process will be delegated to the method `onViewButtonClicked` in `AttachmentView`. If the attachments belongs to a PGP/MIME message, so it will be saved to a temporary file and send to 'ShowAttachmentActivity', that was implemented to display a content of temporary files. Right now only text files and images are supported. 
