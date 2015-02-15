@@ -84,7 +84,7 @@ Here is an example of a MIME message created by this method:
 
 The next step is to encrypt the result string of the `createPGPMessageString()` call. This is done by calling the encryption method of the APG provider (`Cryptoprovier.encrypt(Activity activity, String data, PgpData pgpData)`) or the OpenPGP provider (`executeOpenPgpMethod(Intent intent)`). Afterwards the `mPGPData` variable will be set with the encrypted content.
 
-#### 3. Create a PGP/MIME messsage with encrypted content
+#### 3. Create a PGP/MIME message with encrypted content
 
 It's required to create a PGP/MIME message containing the encrypted data (see Example Message). This is done by calling the `createMessage(boolean isDraft, boolean isPGPMime)` method again without the `isPGPMime` flag set. This time all required header information like sender and recipients are set. The Method `createPGPMimeMultipart()` is called which creates a MimeMultipart containing the two body parts for version information and encrypted data from the `mPGPData` variable. For this MimeMultipart the correct content type must be set (Content-Type: multipart/encrypted; protocol="application/pgp-encrypted"). To set the protocol, an additional variable was added to the MimeMultipart class. This content type also requires 7-bit encoding that is selected by calling `getEncodingforType(String type)` in `MimeUtility`. The MimeMultipart is the body part of the PGP/MIME message that can be sent by calling the `performSend()` method.
 
